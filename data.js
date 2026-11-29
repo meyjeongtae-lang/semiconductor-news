@@ -1,6 +1,56 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-11-28T03:43:03.720Z",
+  "fetchedAt": "2026-11-29T02:49:00.422Z",
   "items": [
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제 20261129-AI-01호] 2026년 11월 5주차 글로벌 반도체산업 관련 기사 분석",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C-20261129-ai-01%ED%98%B8-2026%EB%85%84-11%EC%9B%94-5%EC%A3%BC%EC%B0%A8-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EC%82%AC-%EB%B6%84%EC%84%9D",
+      "date": "Sun, 29 Nov 2026 02:01:33 GMT",
+      "desc": "AI 반도체 호황의 이면, 메모리 고점론과 공급망 재편의 충돌…반도체 산업의 새로운 경쟁축은 '기술·전력·지정학' 글쓴이: 이종욱 2026년 11월 5주차 글로벌 반도체산업의 핵심 흐름은 AI 인프라 투자가 촉발한 반도체 시장의 성장세가 지속되는 가운",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "인력 판 다시 짜는 글로벌 IT…어떤 직무에 힘 싣나",
+      "link": "https://zdnet.co.kr/view/?no=20261128125236",
+      "date": "Sun, 29 Nov 2026 10:34:07 +0900",
+      "desc": "[지디넷코리아]글로벌 IT 기업들이 인공지능(AI) 도입에 맞춰 인력 배치를 바꾸고 있다. 기존 제품 개발과 고객 지원 인력을 줄이는 대신 고객사 AI 구축과 반도체·보안 같은 성장 분야로 인력을 옮기거나 새로 뽑는 방식이다. 일부 기업은 재배치와 함",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+      "link": "https://zdnet.co.kr/view/?no=20261129025205",
+      "date": "Sun, 29 Nov 2026 09:12:32 +0900",
+      "desc": "[지디넷코리아]\"엔비디아 GPU가 중국으로 우회반출 됐다는 증거는 없다. 그레이스 블랙웰 시스템은 거의 2톤이다. 그런 것을 주머니나 백팩에 넣고 다닐 수는 없다(2025년 5월, 타이베이).\"\"데이터센터용 GPU 시스템은 무게는 2톤에 부품 150만",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "PER 3배의 반도체… \"메모리 사이클은 더 가파르고 더 길다\" [2027년 대전망]",
+      "link": "https://www.hankyung.com/article/202611274833i",
+      "date": "Sun, 29 Nov 2026 09:00:04 +0900",
+      "desc": "",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "\"밀반입 어렵다\"던 블랙웰 서버…앨리스 황 연계 中데이터센터서 발견",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66037",
+      "date": "2026-11-28 18:48:36",
+      "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 중국으로 밀반입하기 어렵다고 주장했던 최첨단 인공지능(AI) 반도체 블랙웰과 블랙웰 울트라를 탑재한 서버가 불륜 상대였던 앨리스 황과 연계된 중국 데이터센터에서 발견됐다.황 CEO가 경영에 복귀한 지 일주일도 안",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
     {
       "source": "EE Times",
       "type": "intl",
