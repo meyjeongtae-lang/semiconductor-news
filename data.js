@@ -1,6 +1,46 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-11-29T02:49:00.422Z",
+  "fetchedAt": "2026-11-30T03:08:00.412Z",
   "items": [
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "반도체·로봇 선별 매수…초고수들, SK하이닉스·삼현 쓸어담아",
+      "link": "https://www.hankyung.com/article/202611308363i",
+      "date": "Mon, 30 Nov 2026 11:01:35 +0900",
+      "desc": "",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "[신간] '패권 인문학' 후퇴하는 美·초조한 中…패권 균열서 '돈의 길' 읽는다",
+      "link": "https://www.etnews.com/20261130000128",
+      "date": "Mon, 30 Nov 2026 10:07:43 +0900",
+      "desc": "미국과 중국의 패권 경쟁, 우크라이나·중동 전쟁, 반도체·희토류 자원 쟁탈전을 역사와 인문학의 시선으로 풀어내 투자 기회를 짚은 책이 나왔다. 심호남 중앙대 교양대학 교수는 신간 '패권 인문학'에서 오늘날 국제정세를 '강대국의 욕망'이라는 관점으로 해",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261129-TI-01호] 2026년 11월 29일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261129-ti-01%ED%98%B8-2026%EB%85%84-11%EC%9B%94-29%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 30 Nov 2026 01:06:37 GMT",
+      "desc": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나 (2026년 11월 29일, 연합뉴스, 강태우 기자) 원문보기: https://www.yna.co.kr/view/AKR20261127101700003?input=1195m [핵심 요약]",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK, K-AI 얼라이언스 회원사 100곳으로 확대 추진",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66039",
+      "date": "2026-11-29 20:29:47",
+      "desc": "SK가 인공지능(AI) 기업 연합체인 K-AI 얼라이언스 회원사를 현재 54곳에서 100곳까지 늘린다. 기업 협력을 확대해 기업가치 100조원 규모의 생태계를 조성한다는 목표를 세웠다.SK AI위원회는 지난 27일 서울 광진구 워커힐호텔에서 'K-AI",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "SPTA TIMES",
       "type": "digest",
@@ -44,7 +84,7 @@ window.NEWS_DATA = {
     {
       "source": "디일렉",
       "type": "kr",
-      "title": "\"밀반입 어렵다\"던 블랙웰 서버…앨리스 황 연계 中데이터센터서 발견",
+      "title": "\"밀반입 어렵다\"던 블랙웰 서버…앨리스 황 연관 中데이터센터서 발견",
       "link": "https://www.thelec.kr/news/articleView.html?idxno=66037",
       "date": "2026-11-28 18:48:36",
       "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 중국으로 밀반입하기 어렵다고 주장했던 최첨단 인공지능(AI) 반도체 블랙웰과 블랙웰 울트라를 탑재한 서버가 불륜 상대였던 앨리스 황과 연계된 중국 데이터센터에서 발견됐다.황 CEO가 경영에 복귀한 지 일주일도 안",
