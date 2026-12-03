@@ -1,6 +1,256 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-02T17:14:56.105Z",
+  "fetchedAt": "2026-12-03T21:20:15.014Z",
   "items": [
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Let’s Get Physical (AI) with Humanoid Robotics",
+      "link": "https://www.eetimes.com/lets-get-physical-ai-with-humanoid-robotics/",
+      "date": "Thu, 03 Dec 2026 21:16:52 +0000",
+      "desc": "Physical AI is moving from factory automation to autonomous robots as edge AI, sensors, and automotive tech converge. The post Let’s Get Phy",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "젠슨 황 \"AI 에이전트, 실제 투입 전 가상공간서 검증해야\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66310",
+      "date": "2026-12-03 17:47:18",
+      "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 인공지능(AI) 에이전트의 검증 필요성을 강조했다. 실제 환경에 투입하기에 앞서 가상공간에서 안전성을 살펴야 한다는 게 핵심이다.3일 엔비디아에 따르면 황 CEO는 2일(현지시간) 미국 워싱턴 D.C.에서 열린 ",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "\"메모리 공급난 2028년까지 간다\"…사스포칼립소 비껴간 스노우플레이크[박신영의 개장전 요것만]",
+      "link": "https://www.hankyung.com/article/202612048544i",
+      "date": "Fri, 04 Dec 2026 00:44:42 +0900",
+      "desc": "",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스 새 CTO에 김종환…美에 빅테크 고객 전담 조직 마련",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66315",
+      "date": "2026-12-03 15:05:49",
+      "desc": "SK하이닉스가 미래기술연구원의 연구 범위를 첨단 패키징까지 확대하고 새 연구원장(CTO)에 김종환 D램개발 부문장을 승진 보임했다. 미국에는 빅테크 고객 전담 조직을 신설해 맞춤형 메모리를 기획 단계부터 고객과 함께 개발한다.SK하이닉스는 차세대 기술",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "텔레칩스, 한규한 前 삼성전기 부사장 COO 영입",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66291",
+      "date": "2026-12-03 14:39:03",
+      "desc": "텔레칩스가 삼성전자와 삼성전기에서 35년간 근무한 한규한 전 삼성전기 부사장을 최고운영책임자(COO)로 영입했다. 해외 매출 비중이 빠르게 높아지는 상황에서 글로벌 영업과 사업 운영을 강화하기 위한 인사다.텔레칩스는 지난 2일 한 COO를 영입했다고 ",
+      "category": "labor",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "퀄컴, 아태 스타트업 15곳 엣지 AI 개발 지원",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66301",
+      "date": "2026-12-03 13:33:21",
+      "desc": "퀄컴이 한국, 일본, 싱가포르의 스타트업 15곳을 대상으로 엣지 인공지능(AI) 기술 개발과 상용화를 지원했다.퀄컴은 일본 도쿄에서 '퀄컴 AI 이노베이터 프로그램 2026 – APAC 데모 데이'를 열고 참가 스타트업들이 개발한 엣지 AI 솔루션을 ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "AMD, HPE와 랙 스케일 AI 협력 확대",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66297",
+      "date": "2026-12-03 13:33:06",
+      "desc": "AMD가 HPE와 인공지능(AI) 인프라 분야 협력을 서버에서 랙 스케일 시스템까지 확대한다. 양사는 AMD의 AI 랙 시스템 '헬리오스' 기능을 강화하고 에이전틱 AI용 랙 시스템도 개발한다.AMD는 HPE와 클라우드 사업자와 기업의 대규모 AI 인",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "WSTS \"내년 반도체 시장 44% 성장, 2조6000억달러 육박\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66303",
+      "date": "2026-12-03 13:31:55",
+      "desc": "세계 반도체 시장이 메모리와 로직 반도체를 중심으로 내년에도 높은 성장세를 이어갈 것이라는 전망이 나왔다. 다만 작년 대비 두 배 이상 성장한 올해와 비교하면 성장률 자체는 낮아질 것으로 보인다.세계반도체무역통계기구(WSTS)는 지난 1일 내년 세계 ",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "'삼성 D램 기술 CXMT 유출 혐의' 2명, 징역 10년·7년 구형",
+      "link": "https://zdnet.co.kr/view/?no=20261203183606",
+      "date": "Thu, 03 Dec 2026 22:07:16 +0900",
+      "desc": "[지디넷코리아]공소청이 삼성전자 D램 반도체 기술을 유출한 혐의를 받는 중국 창신메모리테크놀로지(CXMT) 전직 직원들에게 중형을 구형했다. 이들은 모두 삼성전자 출신이다. 3일 서울중앙지방법원 형사합의32부(부장판사 류경진) 심리로 열린 결심공판에서",
+      "category": "legal",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "李대통령 \"반도체 등 호황업종, 자발적 상생 모델 마련해야\"",
+      "link": "https://www.hankyung.com/article/2026120383971",
+      "date": "Thu, 03 Dec 2026 21:08:37 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Waldom Electronics Expands Its Distributor-to-Distributor Model",
+      "link": "https://www.eetimes.com/waldom-electronics-expands-its-distributor-to-distributor-model/",
+      "date": "Thu, 03 Dec 2026 11:37:16 +0000",
+      "desc": "Waldom expands its distributor-to-distributor model, using shared inventory to help distributors fill orders without holding stock. The post",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "젠슨 황 \"AI 반도체 수출통제 준수 강화하겠다\"",
+      "link": "https://zdnet.co.kr/view/?no=20261203191843",
+      "date": "Thu, 03 Dec 2026 19:31:08 +0900",
+      "desc": "[지디넷코리아]젠슨 황 엔비디아 CEO가 3일(현지시간) 미 상원 은행위원회 공개청문회를 앞두고 \"미국 정부의 대중국 반도체 수출통제 준수를 위해 내부 통제를 강화하겠다\"고 밝혔다.젠슨 황 CEO는 미 상원 은행위원회가 2일 사전 공개한 세 페이지 분",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Quantum Goes Looking for Customers in Cannes",
+      "link": "https://www.eetimes.com/quantum-goes-looking-for-customers-in-cannes/",
+      "date": "Thu, 03 Dec 2026 09:02:11 +0000",
+      "desc": "Two articles explore topics discussed at the Cannes festival: Valuing quantum businesses and finding benefits before quantum hardware is rea",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "생명연, 미생물 세포공장서 '비사볼올' 만들어 독일에 이전",
+      "link": "https://zdnet.co.kr/view/?no=20261203175220",
+      "date": "Thu, 03 Dec 2026 17:52:20 +0900",
+      "desc": "[지디넷코리아]한국생명공학연구원(KRIBB)은 이대희 합성생물학연구센터장과 이승구 국가바이오파운드리사업단장 연구팀이 개발한 '비사볼올'을 독일 바이오 소재 기업 ‘인셈프라’에 이전했다고 3일 밝혔다.‘비사볼올'은 캐모마일 꽃에 함유된 성분이다. 피부 ",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Designing Automotive SoCs For The AI-Defined Vehicle",
+      "link": "https://semiengineering.com/designing-automotive-socs-for-the-ai-defined-vehicle/",
+      "date": "Thu, 03 Dec 2026 08:06:29 +0000",
+      "desc": "Moving beyond traditional CNNs toward bird's-eye-view fusion, transformer architectures, and vision-language-action models. The post Designi",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Securing Ethernet All The Way To The Automotive Edge",
+      "link": "https://semiengineering.com/securing-ethernet-all-the-way-to-the-automotive-edge/",
+      "date": "Thu, 03 Dec 2026 08:05:01 +0000",
+      "desc": "Extending trusted Ethernet to the edge without making security itself too expensive for the nodes it is intended to reach. The post Securing",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Building A Stronger Foundation For Chiplet Innovation With UCIe 4.0",
+      "link": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
+      "date": "Thu, 03 Dec 2026 08:04:06 +0000",
+      "desc": "A rich set of building blocks for specialized components for high-performance computing and AI applications. The post Building A Stronger Fo",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "The Peripheral Challenge Of Physical AI",
+      "link": "https://semiengineering.com/the-peripheral-challenge-of-physical-ai/",
+      "date": "Thu, 03 Dec 2026 08:03:36 +0000",
+      "desc": "Preserving the meaning and timing of physical information as it moves into the system, through preprocessing and inference, and back out as ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Data Center Power Systems Become A Cybersecurity Battleground",
+      "link": "https://semiengineering.com/data-center-power-systems-become-a-cybersecurity-battleground/",
+      "date": "Thu, 03 Dec 2026 08:02:58 +0000",
+      "desc": "Programmable power controls and AI-driven efficiency are expanding attack surfaces from chip-level voltage regulators to the electrical grid",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+      "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+      "date": "Thu, 03 Dec 2026 08:01:51 +0000",
+      "desc": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framew",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Are Automobiles Physical AI?",
+      "link": "https://semiengineering.com/are-automobiles-physical-ai/",
+      "date": "Thu, 03 Dec 2026 08:01:48 +0000",
+      "desc": "Some automotive functions already qualify as physical AI, but expanding autonomy raises new challenges for chip design, verification, and fu",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Accelerating High-Reliability PoL Converter Design",
+      "link": "https://semiengineering.com/accelerating-high-reliability-pol-converter-design/",
+      "date": "Thu, 03 Dec 2026 08:01:32 +0000",
+      "desc": "A design aid to quickly evaluate a rad-hard point-of-load converter design and review its expected performance. The post Accelerating High-R",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
+      "link": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
+      "date": "Thu, 03 Dec 2026 08:01:21 +0000",
+      "desc": "Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world a",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261202-TE-01호] 2026년 12월 2일 반도체 장비 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261202-te-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-2%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9E%A5%EB%B9%84-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 03 Dec 2026 01:22:48 GMT",
+      "desc": "삼성, 베라 루빈 겨냥 ‘4㎿급 냉각장치’ 내년 양산 (2026년 12월 2일, 서울경제, 김윤수 기자) 원문보기: https://www.sedaily.com/article/20121972?ref=naver [핵심 요약] [1] 플랙트그룹의 4메가와트",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261202-TI-01호] 2026년 12월 2일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261202-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-2%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 03 Dec 2026 01:19:51 GMT",
+      "desc": "삼전닉스 내년 영업이익 1000조 돌파 (2026년 12월 2일, 한국경제, 김채연 기자) 원문보기: https://www.hankyung.com/article/2026120253791 [핵심 요약] [1] 삼성전자와 SK하이닉스 내년 합산 영업이익 ",
+      "category": "earnings",
+      "domain": "business"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -20,6 +270,16 @@ window.NEWS_DATA = {
       "desc": "엔비디아가 세레브라스와 인공지능(AI) 에이전트용 추론 시스템을 개발한다. 프롬프트 처리와 토큰 생성을 각각 다른 시스템이 맡는 분리형 추론 방식이다.엔비디아는 세레브라스와 자사 가속 컴퓨팅, 추론 소프트웨어 다이나모, 세레브라스의 웨이퍼 스케일 엔진",
       "category": "ai-compute",
       "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "The Secret Sauce: Why Amazon Is Paying $7.5B for Decart",
+      "link": "https://www.eetimes.com/the-secret-sauce-why-amazon-is-paying-7-5b-for-decart/",
+      "date": "Wed, 02 Dec 2026 19:31:29 +0000",
+      "desc": "Amazon's $7.5 billion acquisition of Decart underscores the growing importance of software optimization as it prepares to sell Trainium chip",
+      "category": "deals",
+      "domain": "business"
     },
     {
       "source": "디일렉",
