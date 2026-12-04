@@ -1,6 +1,176 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-03T21:20:15.014Z",
+  "fetchedAt": "2026-12-04T10:55:24.758Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "인텔, 초대형 AI 반도체 패키지 생산 돌입",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66414",
+      "date": "2026-12-04 17:00:00",
+      "desc": "인텔이 가로, 세로 각각 약 12cm 크기의 초대형 인공지능(AI) 반도체 패키지 초도 생산에 돌입했다. 이 제품에 들어갈 메모리 제조사 3곳의 고대역폭메모리(HBM) 검증도 마쳤다. 지난 6월 인텔로 돌아온 이석희 수석부사장은 복귀 후 처음으로 언론",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "테크인사이츠 \"내년도 첨단 패키징 공급 부족...PLP 2029년 이후 양산\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66378",
+      "date": "2026-12-04 16:08:35",
+      "desc": "인공지능(AI) 반도체 첨단 패키징 공급 부족이 내년에도 이어질 것이라는 전망이 나왔다.패키지가 커지면서 웨이퍼 한 장에서 생산할 수 있는 수가 줄고 있기 때문이다. 대안으로 차세대 기술인 '패널레벨패키징'(PLP)이 꼽히지만 대량 양산은 2029년 ",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "2027 반도체 12대 핵심 기술 전망 콘퍼런스 안내 : 12월 17일 포스코타워역삼",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66401",
+      "date": "2026-12-04 15:48:52",
+      "desc": "고가의 인공지능(AI) 연산 칩과 고대역폭메모리(HBM)가 각각 검사를 통과해도 둘을 한데 묶는 과정에서 불량이 생기면 패키지 전체를 못 쓰게 될 수 있습니다.칩을 얼마나 정밀하게 붙일 수 있는지, 붙이고 나서 내부 결함을 얼마나 일찍 찾아낼 수 있는",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "시높시스, 엔비디아 AI로 칩 검증 토큰 효율 11배 향상",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66357",
+      "date": "2026-12-04 13:02:58",
+      "desc": "시높시스가 엔비디아와 인공지능(AI)을 활용한 반도체 설계·검증과 시뮬레이션 기술 협력을 확대하고 있다. 엔비디아 '네모트론' 모델을 사후 학습해 칩 검증 작업에 적용한 결과 프런티어 모델 대비 토큰 효율을 11배 높였다고 밝혔다.시높시스는 미국 워싱",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "딥엑스, 국내 NPU 기업 최초 '200만불 수출의 탑'",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66371",
+      "date": "2026-12-04 12:59:49",
+      "desc": "딥엑스가 국내 신경망처리장치(NPU) 전문기업 가운데 처음으로 '200만불 수출의 탑'을 받았다. 양산을 시작한 지 1년여 만에 수출액은 500% 증가했다.딥엑스는 4일 서울 코엑스에서 열린 제63회 무역의 날 기념식에서 200만불 수출의 탑을 수상했",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "라닉스, 매출 줄고 현금 반토막…관리종목 지정 위기",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66299",
+      "date": "2026-12-04 12:59:14",
+      "desc": "차량용 시스템반도체 팹리스 라닉스가 관리종목으로 지정될 위기에 놓였다. 주력 사업인 자동차용 통신반도체 매출이 감소하는 가운데 자율주행 등 신사업의 수익화도 더디다. 영업적자가 이어지면서 보유 현금은 지난해 말 대비 절반 이하로 줄었다.3일 금융감독원",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "\"AIDC 세액공제, 반도체 수준으로 높여야\"",
+      "link": "https://zdnet.co.kr/view/?no=20261204172653",
+      "date": "Fri, 04 Dec 2026 18:12:50 +0900",
+      "desc": "[지디넷코리아]AI 데이터센터(AIDC) 구축 경쟁이 본격화하는 가운데 한국이 투자를 유치하려면 세액공제율을 반도체 수준으로 높이고, 코로케이션 AIDC에도 지원을 확대해야 한다는 주장이 나왔다. 대규모 AIDC에 전력을 안정적으로 공급할 수 있도록 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "[토요칼럼] 반도체 착시, 30년 전에도 그랬다",
+      "link": "https://www.hankyung.com/article/2026120405971",
+      "date": "Fri, 04 Dec 2026 17:50:05 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Clouds Over Quantum Security: The Dutch Bid to Make Satellite QKD Useful",
+      "link": "https://www.eetimes.com/clouds-over-quantum-security-the-dutch-bid-to-make-satellite-qkd-useful/",
+      "date": "Fri, 04 Dec 2026 08:39:28 +0000",
+      "desc": "Experts from TNO and SES offer perspectives on satellite quantum key distribution. Security, cost, and customer demand remain open questions",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261204-TI-01호] 2026년 12월 4일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261204-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-4%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 04 Dec 2026 08:19:59 GMT",
+      "desc": "AI칩 성능 경쟁, 메모리·비메모리 경계 허문다 (2026년 12월 4일, 조선일보, 최인준 기자) 원문보기: https://www.chosun.com/economy/tech_it/2026/12/04/7V35SYD34BGVNCMUGHLB2GQF6U/?",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261204-TT-01호] 2026년 12월 4일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261204-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-4%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 04 Dec 2026 08:19:37 GMT",
+      "desc": "인텔 파운드리, 대형 AI 패키지 로드맵 발표 \"비교 대상 없다\" (2026년 12월 4일, 이코노믹리뷰, 양정민 기자) 원문보기: https://www.econovill.com/news/articleView.html?idxno=759647 [핵심 요",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
+      "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
+      "date": "Fri, 04 Dec 2026 08:01:51 +0000",
+      "desc": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framew",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Chip Industry Week In Review",
+      "link": "https://semiengineering.com/chip-industry-week-in-review-166/",
+      "date": "Fri, 04 Dec 2026 08:01:46 +0000",
+      "desc": "Mr. Nvidia goes to Washington; high-NA EUV advances; fab and materials capacity expansions; new AI inference architectures; optical intercon",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
+      "link": "https://zdnet.co.kr/view/?no=20261204143035",
+      "date": "Fri, 04 Dec 2026 17:00:01 +0900",
+      "desc": "[지디넷코리아]인텔이 대면적 인공지능(AI) 반도체를 위한 최첨단 패키징 'EMIB-T'의 첫 고객사 설계를 마치고, 내년 본격적인 양산에 나선다. 삼성전자·SK하이닉스·마이크론 등 메모리 3사와의 고대역폭메모리(HBM) 검증도 이미 완료한 상황이다.",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
+      "link": "https://zdnet.co.kr/view/?no=20261204153156",
+      "date": "Fri, 04 Dec 2026 16:38:24 +0900",
+      "desc": "[지디넷코리아]젠슨 황 엔비디아 최고경영자(CEO)가 미국 연방 상원 청문회에서 첨단 인공지능(AI) 칩의 중국 우회 반입과 보안 절차 위반 논란으로 추궁을 받았으나, 국내 AI 반도체 업계와의 협력 기조에는 당장 큰 차질이 없을 것이라는 전망이 나온",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "정원엔시스, 김태권 대표 선임...\"AI·로봇 융합 사업 본격화\"",
+      "link": "https://zdnet.co.kr/view/?no=20261204163630",
+      "date": "Fri, 04 Dec 2026 16:36:30 +0900",
+      "desc": "[지디넷코리아]정원엔시스가 김태권 이사회 의장을 대표로 선임하고 인공지능(AI)·로봇 중심의 미래 성장 전략을 강화한다. 4일 회사에 따르면, 김 신임 대표는 AI 인프라·솔루션과 피지컬 AI 등 신규 사업과 전사 전략기획을 총괄한다. 한덕희 대표도 ",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261203-TI-01호] 2026년 12월 3일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261203-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-3%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 04 Dec 2026 00:32:15 GMT",
+      "desc": "'젠슨 황 스캔들' 후폭풍 어디까지…中에 닥친 '뜻밖의 위기' (2026년 12월 3일, 한국경제, 손주형 기자) 원문보기: https://www.hankyung.com/article/2026120382231 [핵심 요약] [1] 미국의 첨단 반도체 ",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "EE Times",
       "type": "intl",
@@ -194,16 +364,6 @@ window.NEWS_DATA = {
     {
       "source": "Semiconductor Engineering",
       "type": "intl",
-      "title": "Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems",
-      "link": "https://semiengineering.com/verifying-ucie-mem-a-scalable-framework-for-chiplet-based-compute-and-memory-systems/",
-      "date": "Thu, 03 Dec 2026 08:01:51 +0000",
-      "desc": "A flexible verification framework that accommodates different levels of UCIe.mem integration. The post Verifying UCIe.mem: A Scalable Framew",
-      "category": "security",
-      "domain": "tech"
-    },
-    {
-      "source": "Semiconductor Engineering",
-      "type": "intl",
       "title": "Are Automobiles Physical AI?",
       "link": "https://semiengineering.com/are-automobiles-physical-ai/",
       "date": "Thu, 03 Dec 2026 08:01:48 +0000",
@@ -227,7 +387,7 @@ window.NEWS_DATA = {
       "title": "Medical Chips Move Beyond Monitoring Into AI, Automation, Brain Interfaces",
       "link": "https://semiengineering.com/medical-chips-move-beyond-monitoring-into-ai-automation-brain-interfaces/",
       "date": "Thu, 03 Dec 2026 08:01:21 +0000",
-      "desc": "Aging populations, healthcare workforce shortages, and the need for continuous monitoring are accelerating medtech research and real-world a",
+      "desc": "Advances in semiconductors, sensors, and AI are expanding what medical technology can accomplish. The post Medical Chips Move Beyond Monitor",
       "category": "etc",
       "domain": "etc"
     },
@@ -2040,16 +2200,6 @@ window.NEWS_DATA = {
       "desc": "에이직랜드가 고성능 메모리 컨트롤러 양산 공급 계약을 따냈다. 첫 발주서(PO) 기준 계약 규모는 1047만달러(약 139억원)다.에이직랜드는 20일 고성능 메모리 컨트롤러 신규 양산 공급 계약을 체결했다고 밝혔다. 계약 종료일은 내년 4월 30일이다",
       "category": "memory",
       "domain": "tech"
-    },
-    {
-      "source": "Semiconductor Engineering",
-      "type": "intl",
-      "title": "Chip Industry Week In Review",
-      "link": "https://semiengineering.com/chip-industry-week-in-review-165/",
-      "date": "Fri, 20 Nov 2026 08:01:14 +0000",
-      "desc": "Intel's first 18A-P external customer; Siemens buys Breker; backside clock distribution; Microsoft taps EMIB; export controls tighten around",
-      "category": "deals",
-      "domain": "business"
     },
     {
       "source": "SPTA TIMES",
