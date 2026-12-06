@@ -1,6 +1,36 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-05T03:20:26.785Z",
+  "fetchedAt": "2026-12-06T02:57:59.534Z",
   "items": [
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "'OLED 소재업체' 에스켐, 3분기 반도체 공정 첨가제 매출 첫 발생",
+      "link": "https://zdnet.co.kr/view/?no=20261205232938",
+      "date": "Sat, 05 Dec 2026 23:34:08 +0900",
+      "desc": "[지디넷코리아]유기발광다이오드(OLED) 소재 합성·정제가 주력인 에스켐이 3분기 처음으로 반도체 공정 소재 매출을 올렸다. 5일 업계에 따르면 에스켐은 3분기 보고서에서 반도체 공정 첨가제 '스핀온 하드마스크'(Spin-on Hardmask, SOH",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "삼성, 하만 넘는 '역대 최대 M&A' 임박…美 냉각기업 모덱서스 인수 막바지",
+      "link": "https://www.etnews.com/20261205000074",
+      "date": "Sat, 5 Dec 2026 14:34:22 +0900",
+      "desc": "삼성전자가 미국 데이터센터 냉각시스템 기업 모덱서스 솔루션스 인수를 위한 막바지 협상을 벌이고 있다. 거래가 성사되면 2017년 하만(80억달러) 인수를 넘어 삼성전자 역대 최대 규모 인수합병(M&A)이 될 전망이다. 메모리 중심 사업 구조에서 벗어나",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "SK하이닉스 솔리다임, 美뉴욕 59조 낸드 공장 건설계획 철회",
+      "link": "https://zdnet.co.kr/view/?no=20261205120307",
+      "date": "Sat, 05 Dec 2026 12:47:09 +0900",
+      "desc": "[지디넷코리아]SK하이닉스의 미국 손자회사 솔리다임이 뉴욕주에 450억 달러(약 59조 3775억원)를 투입해 낸드플래시 메모리 반도체 공장을 건설하려던 계획을 전격 철회했다. 낸드플래시 업황 둔화와 중국 다롄 공장의 미국산 장비 반입 승인을 둘러싼 ",
+      "category": "equipment",
+      "domain": "tech"
+    },
     {
       "source": "ZDNet Korea",
       "type": "kr",
