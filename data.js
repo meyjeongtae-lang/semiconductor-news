@@ -1,6 +1,66 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-06T02:57:59.534Z",
+  "fetchedAt": "2026-12-07T02:59:45.729Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스 손자회사 솔리다임, 美 뉴욕 공장 건설 계획 철회",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66431",
+      "date": "2026-12-07 11:27:58",
+      "desc": "SK하이닉스 손자회사 솔리다임이 미국 뉴욕주에서 추진하던 450억달러 규모의 낸드플래시 공장 건설 계획을 철회했다고 로이터가 4일(현지시간) 보도했다. 솔리다임은 중국 다롄 공장의 낸드 생산을 늘려 뉴욕에 공장 두 곳을 지을 자금을 마련하려 했다. 그",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "샌디스크, 영상보안용 저장장치 '가디언 시리즈' 공개",
+      "link": "https://zdnet.co.kr/view/?no=20261207100113",
+      "date": "Mon, 07 Dec 2026 10:01:32 +0900",
+      "desc": "[지디넷코리아]샌디스크가 영상보안용 메모리카드 브랜드 '가디언 시리즈'를 공개하고 관련 제품 국내 공급에 나섰다.가디언 시리즈는 24시간 기록이 필요한 감시 카메라, 차량용 블랙박스 등을 고려해 내구도를 높였다.작동 온도는 영하 25도에서 85도로 야",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261206-TI-01호] 2026년 12월 6일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261206-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-6%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 07 Dec 2026 00:47:36 GMT",
+      "desc": "삼성·SK하닉, 범용 메모리 기판값 올린다…낙수효과 확산 (2026년 12월 6일, 전자신문, 박유민 기자) 원문보기: https://www.etnews.com/20261204000269 [핵심 요약] [1] 삼성전자와 SK하이닉스의 범용 메모리 기판",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261206-TT-01호] 2026년 12월 6일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261206-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-6%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 07 Dec 2026 00:47:11 GMT",
+      "desc": "삼성전자 차세대 낸드 '원가 절감형' 패키징…실리콘 인터포저 빼고 '오가닉 기판' 승부수 (2026년 12월 6일, 전자신문, 이형두 기자) 원문보기: https://www.etnews.com/20261204000207 [핵심 요약] [1] 고가 실리",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261206-TM-01호] 2026년 12월 6일 반도체 제조 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261206-tm-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-6%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%9C%EC%A1%B0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 07 Dec 2026 00:46:40 GMT",
+      "desc": "하이닉스, 고용량 모바일 D램 생산않기로 (2026년 12월 6일, 매일경제, 이덕주 기자, 이승윤 기자) 원문보기: https://www.mk.co.kr/news/business/12227201 [핵심 요약] [1] SK하이닉스 내년 24GB 모바일",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "최태원표 사회성과 보상 모델, 중국 텐센트 행사서 소개",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66421",
+      "date": "2026-12-06 19:47:23",
+      "desc": "최태원 SK그룹 회장이 제안한 사회적 가치 측정과 보상 모델이 중국과 교류를 확대한다. SK가 설립한 사회적가치연구원(CSES)이 중국 텐센트 행사에서 사회성과인센티브(SPC) 운영 성과를 소개했다.CSES는 지난 3~4일 중국 베이징에서 열린 텐센트",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "ZDNet Korea",
       "type": "kr",
