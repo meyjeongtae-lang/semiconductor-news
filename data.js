@@ -1,6 +1,146 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-07T02:59:45.729Z",
+  "fetchedAt": "2026-12-08T07:25:14.088Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "가온칩스, 폐쇄망 AI 에이전트 설계 업무 적용",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66495",
+      "date": "2026-12-08 15:06:23",
+      "desc": "가온칩스가 사내 폐쇄망에 인공지능(AI) 에이전트 환경을 구축하고 반도체 설계 업무를 자동화한다. 기존 엔지니어가 수작업으로 약 1주일 걸리던 검증, 디버깅, 리포팅 작업을 1시간 안에 처리할 수 있도록 했다.가온칩스는 폐쇄망 기반 AI 에이전트를 설",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "AMD, 로봇 시뮬레이션 업체 로보텍AI 인수",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66509",
+      "date": "2026-12-08 15:06:11",
+      "desc": "AMD가 로봇, 자율시스템 시뮬레이션 업체 로보텍AI를 인수했다. 로봇과 자율주행 시스템을 실제 환경에 적용하기 전에 가상 환경에서 시험할 수 있는 기술을 확보해 피지컬 인공지능(AI) 사업을 확대한다.AMD는 8일 \"로보텍AI를 인수해 로봇과 자율시",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성 감사에 적발됐던 파운드리 협력사 위더맥스, 결국 파산",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66496",
+      "date": "2026-12-08 14:35:13",
+      "desc": "삼성전자 감사에서 용역비 부당 청구 사실이 적발됐던 반도체 설계업체 위더맥스가 파산했다.적발 이후인 지난해 초 삼성 파운드리의 공식 설계 솔루션 파트너(DSP)로 선정됐던 회사다. 한때 180여명에 달했던 임직원 상당수는 회사가 파산하면서 대부분 경쟁",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "\"반도체 고점\" vs \"지금 담아라\"…운명의 9일이 온다",
+      "link": "https://www.hankyung.com/article/202612086671i",
+      "date": "Tue, 08 Dec 2026 14:23:10 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "로옴, AI 서버 광 트랜시버용 초소형 실리콘 캐패시터 개발",
+      "link": "https://zdnet.co.kr/view/?no=20261208111006",
+      "date": "Tue, 08 Dec 2026 14:06:20 +0900",
+      "desc": "[지디넷코리아]반도체 기업 로옴(ROHM)이 인공지능(AI) 서버 등 고속 데이터 처리에 쓰이는 광 트랜시버의 전원 노이즈를 줄여주는 초소형 실리콘 캐패시터(Si-Cap)를 개발했다.로옴 주식회사는 광전자 융합 기술 발전에 맞춰 고속 광 트랜시버의 전",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "TV 출하 5% 줄었는데…미니 LED는 162%↑ '질주'",
+      "link": "https://www.etnews.com/20261208000276",
+      "date": "Tue, 8 Dec 2026 13:49:30 +0900",
+      "desc": "3분기 글로벌 TV 출하량이 전년 동기 대비 5% 줄었다. 월드컵 특수 이후 수요 부진이 이어진 데다 메모리 가격 상승까지 겹치면서 제조사들이 출하를 줄였다. 반면, 미니 LED TV 출하량은 2.6배로 늘어 시장 비중이 17%까지 커졌다. 시장조사업",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "KT, 엔비디아와 '6G 동맹'…통신국사에 GPU 넣는다",
+      "link": "https://www.hankyung.com/article/202612086022g",
+      "date": "Tue, 08 Dec 2026 13:00:12 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "파이오링크-망고부스트, 'AI 팩토리 보안' 협력",
+      "link": "https://zdnet.co.kr/view/?no=20261208125705",
+      "date": "Tue, 08 Dec 2026 12:57:05 +0900",
+      "desc": "[지디넷코리아]파이오링크(대표 조영철)와 망고부스트(대표 김장우)가 AI 인프라 보안 강화 및 공동 사업 확대를 위한 업무협약(MOU)을 체결했다.최근 기업과 공공기관의 AI 도입이 확대하면서 고성능 인프라뿐 아니라 이를 안전하고 안정적으로 운영하기 ",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "'최원준호' 삼성 MX, 내년 스마트폰 2.3억대 목표...10월 계획보다 2600만대↓",
+      "link": "https://zdnet.co.kr/view/?no=20261208105828",
+      "date": "Tue, 08 Dec 2026 12:10:31 +0900",
+      "desc": "[지디넷코리아]삼성전자 스마트폰(MX)사업부가 내년에 스마트폰을 2억 3000만대 출하한다는 계획을 세웠다. 지난 10월 수립했던 2억 5600만대보다 2600만대 적다. 중저가 제품 물량을 줄였다. 내년에도 메모리 반도체 가격이 높은 수준에서 유지될",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261207-TI-01호] 2026년 12월 7일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261207-ti-02%ED%98%B8-2026%EB%85%84-12%EC%9B%94-7%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Tue, 08 Dec 2026 00:32:34 GMT",
+      "desc": "삼성전자, 4분기에도 D램 가격 20% 올렸다… AI 인프라 투자 수요 견조 (2026년 12월 7일, 전자신문, 권동준 기자) 원문보기: https://www.etnews.com/20261207000341 [핵심 요약] [1] 삼성전자 4분기 D램 ",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Silicon 100: 20 AI Accelerator Startups to Watch in 2027",
+      "link": "https://www.eetimes.com/silicon-100-20-ai-accelerator-startups-to-watch-in-2027/",
+      "date": "Mon, 07 Dec 2026 19:00:00 +0000",
+      "desc": "Explore EE Times’ Silicon 100 picks for 20 AI accelerator startups shaping data center and edge AI—download the report now. The post Silicon",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "More Power, Less Current: Why Automakers Are Exploring 48V Architectures",
+      "link": "https://www.eetimes.com/more-power-less-current-why-automakers-are-exploring-48v-architectures/",
+      "date": "Mon, 07 Dec 2026 13:32:48 +0000",
+      "desc": "Automakers are testing 48V systems to cut current, wiring weight, and losses while keeping 12V for smaller loads. The post More Power, Less ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "샌디스크, '가디언 시리즈' 2종 공개",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66433",
+      "date": "2026-12-07 12:51:06",
+      "desc": "샌디스크가 가정용 보안 카메라와 블랙박스, 내장형 모니터링 시스템 등에 사용할 수 있는 고내구성 스토리지 '샌디스크 가디언 시리즈' 2종을 공개했다고 7일 밝혔다.회사는 가정과 차량 등을 모니터링하기 위한 카메라 활용이 확대되면서 24시간 연속 녹화를",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "파네시아, 김병수 전 KETI 센터장 CPO 영입",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66435",
+      "date": "2026-12-07 12:48:15",
+      "desc": "파네시아가 한국전자기술연구원(KETI) 시스템반도체연구센터장 출신 김병수 박사를 최고제품책임자(CPO)로 영입했다고 7일 밝혔다.김 CPO가 제품 전략과 로드맵을 총괄한다. 김 CPO는 KETI에서 10년 이상 근무했다. 2023년 연구원 내 최연소 ",
+      "category": "labor",
+      "domain": "business"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -10,6 +150,46 @@ window.NEWS_DATA = {
       "desc": "SK하이닉스 손자회사 솔리다임이 미국 뉴욕주에서 추진하던 450억달러 규모의 낸드플래시 공장 건설 계획을 철회했다고 로이터가 4일(현지시간) 보도했다. 솔리다임은 중국 다롄 공장의 낸드 생산을 늘려 뉴욕에 공장 두 곳을 지을 자금을 마련하려 했다. 그",
       "category": "memory",
       "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Why SK Hynix Shelved Plan to Build NAND Fab in New York",
+      "link": "https://www.eetimes.com/why-sk-hynix-shelved-plan-to-build-nand-fab-in-new-york/",
+      "date": "Mon, 07 Dec 2026 08:52:07 +0000",
+      "desc": "Memory market dynamics and geopolitics seem to have played a vital role in the cancellation of a $45 billion memory fab project. The post Wh",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Speculative Decoding In AI Chips",
+      "link": "https://semiengineering.com/speculative-decoding-in-ai-chips/",
+      "date": "Mon, 07 Dec 2026 08:01:49 +0000",
+      "desc": "Maximizing throughput and efficiency in AI ICs. The post Speculative Decoding In AI Chips appeared first on Semiconductor Engineering .",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "What Happened To High-Level Synthesis?",
+      "link": "https://semiengineering.com/what-happened-to-high-level-synthesis/",
+      "date": "Mon, 07 Dec 2026 08:01:02 +0000",
+      "desc": "Not all technologies have the impact initially expected, so will AI-generated HLS have more success than the first? The post What Happened T",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "'2년 연속 3.5% 이상' 16년만의 고성장…반도체 걷어내면 '반토막'",
+      "link": "https://www.etnews.com/20261207000288",
+      "date": "Mon, 7 Dec 2026 13:58:41 +0900",
+      "desc": "반도체 호황에 힘입어 내년 우리나라 경제가 3.9% 성장할 것이라는 전망이 나왔다. 2년 연속 3.5%를 웃도는 성장은 16년 만이다. 하지만, 반도체를 제외하면 성장률은 1.6%에 그쳐 쏠림이 한층 심해질 것으로 분석됐다. 한국경제인협회 한국경제연구",
+      "category": "etc",
+      "domain": "etc"
     },
     {
       "source": "ZDNet Korea",
