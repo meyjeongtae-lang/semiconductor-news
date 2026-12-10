@@ -1,6 +1,236 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-09T06:25:55.881Z",
+  "fetchedAt": "2026-12-10T10:08:58.517Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "파네시아, 美 OSS와 AI 데이터센터용 CXL 스위치 트레이 개발",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66661",
+      "date": "2026-12-10 17:48:19",
+      "desc": "파네시아가 미국 고성능컴퓨팅 기업 OSS와 인공지능(AI) 데이터센터용 CXL 스위치 트레이를 공동 개발한다.파네시아는 10일 자체 개발한 'PCIe 6.4-CXL 3.2 퓨전 스위치'를 OSS의 확장 시스템 설계·제조 기술과 결합해 스위치 트레이를 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "에이직랜드, 디노티시아와 1650만달러 AI 반도체 개발 계약",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66651",
+      "date": "2026-12-10 13:57:12",
+      "desc": "에이직랜드가 디노티시아와 1650만달러(약 218억원) 규모의 인공지능(AI) 반도체 개발 계약을 맺었다.에이직랜드는 10일 디노티시아와 고성능 AI 인프라용 반도체 개발 계약을 체결했다고 공시했다. 계약기간은 이날부터 2028년 12월 29일까지다.",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "딥엑스, CES서 로봇 AI 플랫폼 'DX-뉴턴' 첫 선",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66649",
+      "date": "2026-12-10 13:56:04",
+      "desc": "딥엑스가 내년 1월 미국 라스베이거스에서 열리는 CES 2027에서 로봇용 인공지능(AI) 소프트웨어 플랫폼 'DX-뉴턴'을 처음 공개한다. 삼성전자 파운드리 2나노 공정으로 개발 중인 차세대 AI 반도체 'DX-M2'도 소개한다.딥엑스는 내년 1월 ",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "에이디테크놀로지, 삼성 투자 유럽 AI 팹리스서 274억 수주",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66635",
+      "date": "2026-12-10 09:43:55",
+      "desc": "에이디테크놀로지가 삼성전자가 투자한 네덜란드 인공지능(AI) 반도체 스타트업 유클리드로부터 274억원 규모의 주문형 반도체(ASIC) 개발 사업을 수주했다.에이디테크놀로지는 10일 유클리드와 273억원 규모의 ASIC 개발 계약을 체결했다고 공시했다.",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "칩스앤미디어, AI 화질개선 IP 'PIE' 공개",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66633",
+      "date": "2026-12-10 09:43:18",
+      "desc": "칩스앤미디어가 인공지능(AI)을 활용해 영상 화질을 높이는 반도체 설계자산(IP) 'PIE'를 공개했다. 기존 비디오 코덱을 수정하지 않고 영상 입력 단계에서 화질을 개선하는 방식이다.칩스앤미디어는 10일 AI 기반 화질개선 IP 'PIE(Percep",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Google to Install Quantum Computer at MIT in 2028",
+      "link": "https://www.eetimes.com/google-to-install-quantum-computer-at-mit-in-2028/",
+      "date": "Thu, 10 Dec 2026 09:29:43 +0000",
+      "desc": "Google will install its first university-based quantum computing system in MIT’s new Quantum Systems Laboratory by 2028. The post Google to ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "이모션웨이브, 브라질 콘텐츠 시장 공략…생성형 AI 기술 실증 추진",
+      "link": "https://zdnet.co.kr/view/?no=20261210182018",
+      "date": "Thu, 10 Dec 2026 18:20:18 +0900",
+      "desc": "[지디넷코리아]인공지능(AI) 인프라 전문기업 이모션웨이브가 브라질 미디어·콘텐츠 기업들과 협력해 남미 시장 진출을 본격화한다. 자체 AI 인프라 플랫폼을 기반으로 현지 기업의 콘텐츠 제작 자동화와 다국어 현지화 등을 지원하고 상용 공급 기회를 확보한",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "\"M&A·해외투자로 반도체 호황 이후 대비를\"",
+      "link": "https://www.hankyung.com/article/2026121027071",
+      "date": "Thu, 10 Dec 2026 18:00:46 +0900",
+      "desc": "",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "The Future Of Memory: Where HBM Goes Next",
+      "link": "https://semiengineering.com/the-future-of-memory-where-hbm-goes-next/",
+      "date": "Thu, 10 Dec 2026 08:08:02 +0000",
+      "desc": "cHBM, SPHBM, zHBM and ZAM point to a future where memory is no longer a commodity part, but a co-designed element of the AI system. The post",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Closing The Silicon Photonics Verification Gap",
+      "link": "https://semiengineering.com/closing-the-silicon-photonics-verification-gap/",
+      "date": "Thu, 10 Dec 2026 08:06:36 +0000",
+      "desc": "Recognizing structures in final polygon data lets established DRC and LVS checks verify geometric path length, bend radius, and width. The p",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "A Little AI Goes A Long Way",
+      "link": "https://semiengineering.com/a-little-ai-goes-a-long-way/",
+      "date": "Thu, 10 Dec 2026 08:04:39 +0000",
+      "desc": "Everyone is staring at the 1,000 TOPS end of the AI spectrum. The bigger opportunity, and very likely your next design win, is at the other ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Scaling Data Centers Exposes An Interconnect Gap",
+      "link": "https://semiengineering.com/scaling-data-centers-exposes-an-interconnect-gap/",
+      "date": "Thu, 10 Dec 2026 08:02:49 +0000",
+      "desc": "Expanding scale-up domains are driving new connectivity options where copper and optics overlap, with competing tradeoffs in power, reach, b",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Introduction To FP8 Formats: Part 2",
+      "link": "https://semiengineering.com/introduction-to-fp8-formats-part-2/",
+      "date": "Thu, 10 Dec 2026 08:02:49 +0000",
+      "desc": "8-bit floating-point instructions, from conversion and scaling to dot products, matrix multiplication, and outer products. The post Introduc",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Moving Compute To The Data",
+      "link": "https://semiengineering.com/moving-compute-to-the-data/",
+      "date": "Thu, 10 Dec 2026 08:01:36 +0000",
+      "desc": "Processing within or near sensors, memory, storage, and networks could reduce power consumption and improve performance, but challenges abou",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Demystifying Downstream Port Containment (DPC) In PCIe",
+      "link": "https://semiengineering.com/demystifying-downstream-port-containment-dpc-in-pcie/",
+      "date": "Thu, 10 Dec 2026 08:01:28 +0000",
+      "desc": "Preventing corrupted traffic from spreading through the rest of the system. The post Demystifying Downstream Port Containment (DPC) In PCIe ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Designing For Less Memory",
+      "link": "https://semiengineering.com/designing-for-less-memory/",
+      "date": "Thu, 10 Dec 2026 08:01:25 +0000",
+      "desc": "Memory selection, design, and interfacing are major architectural trade-offs, especially when prices are high and supply is constrained. How",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261209-TI-01호] 2026년 12월 9일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261209-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-9%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 10 Dec 2026 00:47:49 GMT",
+      "desc": "\"AI발 메모리 슈퍼사이클 균열\"…1년내 가격 정점 전망에 목표가 하향 (2026년 12월 9일, 뉴스1, 신기림 기자) 원문보기: https://www.news1.kr/world/international-economy/6380754 [핵심 요약] [",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261209-TE-01호] 2026년 12월 9일 반도체 장비 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261209-te-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-9%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9E%A5%EB%B9%84-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 10 Dec 2026 00:47:31 GMT",
+      "desc": "중국산 장비 안의 부품은 어디산인가…반도체 장비 국산화의 다음 승부처 [세미콘 재팬 2026] (2026년 12월 9일, 이투데이, 이수진 기자) 원문보기: https://www.etoday.co.kr/news/view/2658736 [핵심 요약] [",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스, 말레이시아에 대규모 후공정 거점 짓는다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66621",
+      "date": "2026-12-09 23:34:39",
+      "desc": "SK하이닉스가 말레이시아에 대규모 메모리 후공정 거점을 짓는다.2027년 이후 늘어나는 웨이퍼 생산에 대응해 후공정 생산능력을 대폭 확충하기 위해서다. 중국에 집중된 해외 범용 메모리 후공정 역량을 동남아시아로 분산하려는 움직임이기도 하다. SK하이닉",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "25억달러 엔비디아 AI칩 밀반출… 中 군부 연계 기업도 고객",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66627",
+      "date": "2026-12-09 22:46:06",
+      "desc": "미국의 수출 통제 대상인 엔비디아의 첨단 인공지능(AI) 반도체가 중국으로 흘러 들어간 구체적인 경위가 드러났다. 싱가포르 클라우드 업체 메가스피드가 미국 서버 제조업체 경영진과 중국인 사업가 등을 통해 AI 반도체를 조달하고, 중국 군부와 연계된 기",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Tesla & SpaceX: It Made (Almost) Perfect Sense",
+      "link": "https://www.eetimes.com/tesla-spacex-it-made-almost-perfect-sense/",
+      "date": "Wed, 09 Dec 2026 22:00:00 +0000",
+      "desc": "SpaceX and Tesla called off their merger over valuation. However, from a chip perspective, the case for combining them still holds, and it w",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "[HP AI 전략] HP, 메모리 '장기공급계약' 전환…中 반도체 조달도 검토",
+      "link": "https://www.etnews.com/20261209000303",
+      "date": "Thu, 10 Dec 2026 03:45:00 +0900",
+      "desc": "HP가 메모리 반도체 조달 전략을 바꾼다. 기존 현물시장 중심 구매에서 장기공급계약(LTA) 위주로 전환하고, 중국 메모리 반도체 조달도 검토한다. 인공지능(AI) 데이터센터 투자 확대에 따른 메모리 반도체 수급 불안이 장기화하자 안정적인 부품 확보를",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "가온칩스, KAI·수퍼게이트와 방산용 AI 반도체 개발",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66594",
+      "date": "2026-12-09 17:07:12",
+      "desc": "가온칩스가 한국항공우주산업(KAI), 수퍼게이트와 항공우주 및 방산용 인공지능(AI) 반도체를 공동 개발한다.가온칩스는 9일 KAI, 수퍼게이트와 항공우주, 방산용 AI 시스템반도체 개발을 위한 업무협약(MOU)을 체결했다고 밝혔다. 3사는 산업통상부",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -9,6 +239,16 @@ window.NEWS_DATA = {
       "date": "2026-12-09 14:39:05",
       "desc": "미세 입자(파티클) 제어가 고대역폭메모리(HBM)의 하이브리드 본딩(Hybrid Bonding) 적용을 늦추는 핵심 문제로 부상했다. 당초 HBM4부터 적용할 것으로 예상됐던 하이브리드 본딩이 수율과 생산성 문제로 양산 도입 시점이 계속해 늦어지고 있",
       "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Your AI Inference Architecture Is Probably Built for the Wrong Workload",
+      "link": "https://www.eetimes.com/your-ai-inference-architecture-is-probably-built-for-the-wrong-workload/",
+      "date": "Wed, 09 Dec 2026 13:43:03 +0000",
+      "desc": "Audit latency-sensitive AI workloads before buying GPUs; memory placement can drive faster, cheaper inference. The post Your AI Inference Ar",
+      "category": "ai-compute",
       "domain": "tech"
     },
     {
@@ -32,12 +272,52 @@ window.NEWS_DATA = {
       "domain": "tech"
     },
     {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "BMO Demonstrates Quantum Utility in Machine Learning Feature Selection",
+      "link": "https://www.eetimes.com/bmo-demonstrates-quantum-utility-in-machine-learning-feature-selection/",
+      "date": "Wed, 09 Dec 2026 08:40:04 +0000",
+      "desc": "BMO Financial Group reports quantum utility in machine learning, requiring up to 100× fewer samples than classical methods. The post BMO Dem",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Signal And Power Integrity In The Era Of AI And Chiplets",
+      "link": "https://semiengineering.com/signal-and-power-integrity-in-the-era-of-ai-and-chiplets/",
+      "date": "Wed, 09 Dec 2026 08:03:20 +0000",
+      "desc": "Addressing SI/PI challenges in chiplet-based AI systems, including crosstalk, capacitive loading, impedance discontinuities, signal loss, ti",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Rethinking Humanoid Control",
+      "link": "https://semiengineering.com/rethinking-humanoid-control/",
+      "date": "Wed, 09 Dec 2026 08:02:43 +0000",
+      "desc": "Learn how Menlo Research runs humanoid robot control and AI inference on one Arm Linux system, coordinating 25 motors within a clear 5 ms co",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "[삼성전자, 모덱서스 인수] 칩보다 뜨거운 '열' 전쟁…글로벌 전자·공조 공룡, AI 냉각 쟁탈전",
+      "link": "https://www.etnews.com/20261209000179",
+      "date": "Wed, 9 Dec 2026 16:00:00 +0900",
+      "desc": "AI 데이터센터 냉각 시장을 둘러싼 글로벌 전자·공조 기업 주도권 다툼이 격화되고 있다. 그래픽처리장치(GPU) 집적도가 높아지면서 열을 얼마나 효율적으로 처리하느냐가 데이터센터 성능과 운영비를 좌우하는 변수로 떠올랐다. 삼성전자가 9일 145억달러(",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
       "source": "전자신문",
       "type": "kr",
       "title": "[삼성전자, 모덱서스 인수]냉각설비부터 AI 인프라까지…삼성 'DX 2막' 승부수",
       "link": "https://www.etnews.com/20261209000329",
       "date": "Wed, 9 Dec 2026 14:28:15 +0900",
-      "desc": "삼성전자가 공조사업에 과감한 베팅을 단행했다. 독일 플랙트그룹에 이어 미국 모덱서스까지 인수, 유럽과 북미를 양대 축으로 하는 글로벌 데이터센터 냉각사업 기반을 단숨에 확보하게 됐다. 미국 AI 인프라 기업 헬릭스 투자와 연계해 개발부터 냉각설비 공급",
+      "desc": "삼성전자가 공조사업에 과감한 베팅을 단행했다. 독일 플랙트그룹에 이어 미국 모덱서스까지 인수, 유럽과 북미를 양대 축으로 하는 글로벌 데이터센터 냉각사업 기반을 단숨에 확보하게 됐다. 미국 AI 인프라 기업 헬릭스와 연계해 개발부터 냉각설비 공급·운영",
       "category": "deals",
       "domain": "business"
     },
