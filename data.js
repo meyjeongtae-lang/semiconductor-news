@@ -1,6 +1,46 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-11T11:23:25.785Z",
+  "fetchedAt": "2026-12-12T11:43:00.167Z",
   "items": [
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261211-TI-01호] 2026년 12월 11일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261211-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-11%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 11 Dec 2026 23:50:44 GMT",
+      "desc": "AP값 치솟자… 삼성 엑시노스 '귀한 몸' (2026년 12월 11일, 머니투데이, 김아영 기자) 원문보기: https://www.mt.co.kr/industry/2026/12/11/2026121019333317383 [핵심 요약] [1] 퀄컴과 미디",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261210-TE-01호] 2026년 12월 10일 반도체 장비 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261210-te-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-10%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9E%A5%EB%B9%84-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 11 Dec 2026 23:50:26 GMT",
+      "desc": "‘日 독점’ 반도체 유리병…SK하이닉스가 국산화 (2026년 12월 10일, 서울경제, 김태호 기자) 원문보기: https://www.sedaily.com/article/20125335?ref=naver [핵심 요약] [1] 노광 공정용 특수 유리 용",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261210-TI-01호] 2026년 12월 10일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261210-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-10%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 11 Dec 2026 23:50:08 GMT",
+      "desc": "미국도, 중국도 아니었다…메모리 수요 폭발에 SK하닉 '결단' (2026년 12월 10일, 한국경제, 원종환 기자) 원문보기: https://www.hankyung.com/article/2026121027881 [핵심 요약] [1] 말레이시아에 첫 범",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Canada’s Dual-Use Chip Push Hinges on Turning Tests into Orders",
+      "link": "https://www.eetimes.com/canadas-dual-use-chip-push-hinges-on-turning-tests-into-orders/",
+      "date": "Fri, 11 Dec 2026 23:00:00 +0000",
+      "desc": "Conference panelists say homegrown innovators need real customers and clear mission requirements, not just public funding, to win military b",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -10,6 +50,16 @@ window.NEWS_DATA = {
       "desc": "후성이 세계 1위 고순도 불화수소 업체인 일본 스텔라케미파에 무수불산(AHF:Anhydrous Hydrogen Fluoride)을 5년간 공급하기로 했다. 2019년 일본 정부가 한국 수출을 규제했던 불화수소의 원료를 일본의 대표 업체가 한국서 사가는",
       "category": "etc",
       "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Sabi and AMD Control AI with Your Thoughts",
+      "link": "https://www.eetimes.com/sabi-and-amd-control-ai-with-your-thoughts/",
+      "date": "Fri, 11 Dec 2026 15:07:30 +0000",
+      "desc": "Sabi's vision is a direct interface between the user's brain and an AI model. The post Sabi and AMD Control AI with Your Thoughts appeared f",
+      "category": "ai-compute",
+      "domain": "tech"
     },
     {
       "source": "디일렉",
