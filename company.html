@@ -7,6 +7,7 @@
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23B0692C%22/><rect x=%2228%22 y=%2228%22 width=%2244%22 height=%2244%22 rx=%228%22 fill=%22%23F5F2EA%22/></svg>">
 <script src="jobs-data.js"></script>
 <script src="companies-data.js"></script>
+<script src="company-info.js"></script>
 <script src="data.js"></script>
 <link rel="stylesheet" href="jobs.css">
 </head>
@@ -45,7 +46,8 @@
   const NEWS = (window.NEWS_DATA && window.NEWS_DATA.items) || [];
 
   // 공고에 적힌 이름과 관심기업 목록 이름이 다른 경우
-  const ALIAS = { 'PSK': '피에스케이', 'PSK그룹': '피에스케이', '머크': '머크 퍼포먼스머티리얼즈', 'ASML Korea': 'ASML코리아', 'ASML': 'ASML코리아' };
+  const INFO = window.COMPANY_INFO || {};
+  const ALIAS = { '아이에스시(SK계열사)': '아이에스시', 'Axcelis': '엑셀리스코리아', 'PSK': '피에스케이', 'PSK그룹': '피에스케이', '머크': '머크 퍼포먼스머티리얼즈', 'ASML Korea': 'ASML코리아', 'ASML': 'ASML코리아' };
   // 뉴스 제목에서 찾을 때 너무 흔한 말이라 엉뚱한 기사가 걸리는 이름
   const TOO_COMMON = new Set(['디바이스', '모레', '서광', '쎄크', '크몽', '제우스', '머크']);
 
@@ -87,9 +89,16 @@
         </div>
         <p class="section-note">규모·매출·직원 수는 관심기업 페이지와 같은 자료(2025년 DART 공시, 일부 2024년)예요.${h.url ? ` <a href="${esc(h.url)}" target="_blank" rel="noopener">회사 채용 페이지 ↗</a>` : ''}</p>
         ${search}`;
+    } else if (INFO[NAME]) {
+      const info = INFO[NAME];
+      document.getElementById('coSub').textContent = info.size || '커뮤니티에 공고가 공유된 회사예요.';
+      card.innerHTML = `<p>${esc(info.desc)}</p>
+        <div class="facts"><div class="fact"><div class="k">규모·형태</div><div class="v">${esc(info.size || '-')}</div></div></div>
+        <p class="section-note">회사 소개는 기업정보 사이트와 기사를 바탕으로 짧게 정리했어요.${info.src ? ` <a href="${esc(info.src)}" target="_blank" rel="noopener">참고한 자료 ↗</a>` : ''} 매출·직원 수 같은 자세한 숫자는 아래 사이트에서 확인하세요.</p>
+        ${search}`;
     } else {
       document.getElementById('coSub').textContent = '커뮤니티에 공고가 공유된 회사예요.';
-      card.innerHTML = `<p>아직 회사 소개를 정리하지 않은 회사예요. 아래 사이트에서 회사 규모와 평판을 확인할 수 있어요.</p>${search}`;
+      card.innerHTML = `<p>회사 소개를 찾지 못한 회사예요. 아래 사이트에서 회사 규모와 평판을 확인할 수 있어요.</p>${search}`;
     }
   }
 
