@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>채용 달력 · 반도체 뉴스 브리핑</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23B0692C%22/><rect x=%2228%22 y=%2228%22 width=%2244%22 height=%2244%22 rx=%228%22 fill=%22%23F5F2EA%22/></svg>">
+<script src="jobs-data.js"></script>
+<link rel="stylesheet" href="jobs.css">
+</head>
+<body>
+<div class="page-frame">
+<header>
+  <div class="header-inner">
+    <span class="eyebrow"><span class="dot"></span>SEMICONDUCTOR NEWS · CAREER RADAR</span>
+    <h1>채용 달력</h1>
+    <p class="sub">반도체 취업 커뮤니티에 공유된 채용 공고의 마감일을 달력에 모았어요. 회사 이름을 누르면 회사 정보, 이 회사의 공고, 관련 뉴스를 볼 수 있어요.</p>
+    <div class="sitenav">
+      <a href="index.html">뉴스</a>
+      <a href="companies.html">관심기업</a>
+      <a href="jobs.html" class="active">채용 달력</a>
+    </div>
+    <div class="stat-row" id="statRow"></div>
+  </div>
+</header>
+<div class="wrap">
+  <section class="cal-card">
+    <div class="cal-head">
+      <button class="cal-nav" id="prevMonth" aria-label="이전 달">‹</button>
+      <h2 id="monthTitle"></h2>
+      <button class="cal-nav" id="nextMonth" aria-label="다음 달">›</button>
+      <button class="cal-today" id="thisMonth">이번 달</button>
+    </div>
+    <div class="cal-grid cal-dow"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div>
+    <div class="cal-grid" id="calGrid"></div>
+  </section>
+
+  <h2 class="sec-title">마감 임박 순</h2>
+  <div id="upcomingList"></div>
+
+  <details class="fold">
+    <summary>마감일이 정해지지 않은 공고 <span id="noDateCount"></span></summary>
+    <p class="section-note">"채용시마감"은 지원자가 차면 마감하는 공고, "마감일 미확인"은 공유된 글에 마감일이 없던 공고예요. 이미 닫혔을 수 있어요.</p>
+    <div id="noDateList"></div>
+  </details>
+
+  <details class="fold">
+    <summary>마감이 지난 공고 <span id="pastCount"></span></summary>
+    <div id="pastList"></div>
+  </details>
+
+  <p class="section-note">공고는 커뮤니티에 공유된 글을 바탕으로 회사·직무·마감일·최소 학력만 정리했어요. 마감일이 바뀌거나 일찍 닫히는 경우가 있으니 지원 전에 꼭 회사 채용 페이지에서 다시 확인하세요. <span id="genAt"></span></p>
+</div>
+<footer>반도체 취업 커뮤니티에 공유된 공고를 날마다 모아 정리합니다.</footer>
+</div>
+
+<script>
+  const JOBS = (window.JOBS_DATA && window.JOBS_DATA.jobs) || [];
+  const pad = n => String(n).padStart(2, '0');
+  const kstNow = new Date(Date.now() + (new Date().getTimezoneOffset() + 540) * 60000);
+  const TODAY = `${kstNow.getFullYear()}-${pad(kstNow.getMonth() + 1)}-${pad(kstNow.getDate())}`;
+  let view = { y: kstNow.getFullYear(), m: kstNow.getMonth() };
+
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const coLink = name => `company.html?name=${encodeURIComponent(name)}`;
+  function dday(d) {
+    const diff = Math.round((new Date(d + 'T00:00:00') - new Date(TODAY + 'T00:00:00')) / 86400000);
+    return diff === 0 ? 'D-DAY' : diff > 0 ? `D-${diff}` : `D+${-diff}`;
+  }
+  const DOW = ['일', '월', '화', '수', '목', '금', '토'];
+  function dateLabel(d) {
+    const dt = new Date(d + 'T00:00:00');
+    return `${dt.getMonth() + 1}월 ${dt.getDate()}일 (${DOW[dt.getDay()]})`;
+  }
+
+  const upcoming = JOBS.filter(j => j.deadline && j.deadline >= TODAY);
+  const past = JOBS.filter(j => j.deadline && j.deadline < TODAY).sort((a, b) => a.deadline < b.deadline ? 1 : -1);
+  const noDate = JOBS.filter(j => !j.deadline).sort((a, b) => a.company.localeCompare(b.company, 'ko'));
+  const byDate = {};
+  JOBS.filter(j => j.deadline).forEach(j => (byDate[j.deadline] = byDate[j.deadline] || []).push(j));
+
+  function renderStats() {
+    const week = upcoming.filter(j => dday(j.deadline).match(/^D-(DAY|[0-7])$/)).length;
+    const cos = new Set(JOBS.filter(j => !j.deadline || j.deadline >= TODAY).map(j => j.company)).size;
+    document.getElementById('statRow').innerHTML = [
+      [upcoming.length, '마감 전 공고'], [week, '7일 안에 마감'], [noDate.length, '마감일 미정'], [cos, '열린 공고 회사']
+    ].map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${l}</div></div>`).join('');
+  }
+
+  function renderCalendar() {
+    document.getElementById('monthTitle').textContent = `${view.y}년 ${view.m + 1}월`;
+    const first = new Date(view.y, view.m, 1).getDay();
+    const days = new Date(view.y, view.m + 1, 0).getDate();
+    let html = '';
+    for (let i = 0; i < first; i++) html += '<div class="cal-cell empty"></div>';
+    for (let d = 1; d <= days; d++) {
+      const key = `${view.y}-${pad(view.m + 1)}-${pad(d)}`;
+      const list = byDate[key] || [];
+      const cls = ['cal-cell'];
+      if (key === TODAY) cls.push('today');
+      if (key < TODAY) cls.push('past');
+      const dow = (first + d - 1) % 7;
+      const names = [...new Set(list.map(j => j.company))];
+      const chips = names.map((n, i) => `<a class="chip${i >= 3 ? ' extra' : ''}" href="${coLink(n)}" title="${esc(list.filter(j => j.company === n).map(j => j.role).join(' / '))}">${esc(n)}</a>`).join('');
+      const more = names.length > 3 ? `<button class="more" data-more>+${names.length - 3}</button>` : '';
+      html += `<div class="${cls.join(' ')}"><div class="dnum${dow === 0 ? ' sun' : dow === 6 ? ' sat' : ''}">${d}</div>${chips}${more}</div>`;
+    }
+    const grid = document.getElementById('calGrid');
+    grid.innerHTML = html;
+    grid.querySelectorAll('[data-more]').forEach(b => b.addEventListener('click', () => { b.parentElement.classList.add('open'); b.remove(); }));
+  }
+
+  function jobRow(j, showDday) {
+    const tag = j.deadline ? (showDday ? `<span class="dd${dday(j.deadline).match(/^D-(DAY|[0-3])$/) ? ' hot' : ''}">${dday(j.deadline)}</span>` : '') : `<span class="dd none">${esc(j.deadlineText)}</span>`;
+    const edu = j.edu ? `<span class="edu">${esc(j.edu)}</span>` : '';
+    const src = j.url ? `<a class="src" href="${esc(j.url)}" target="_blank" rel="noopener">원문 ↗</a>` : '';
+    return `<div class="job">${tag}<div class="job-main"><a class="co" href="${coLink(j.company)}">${esc(j.company)}</a><div class="role">${esc(j.role)}</div></div><div class="job-side">${edu}${src}</div></div>`;
+  }
+  function grouped(list, showDday) {
+    const g = {};
+    list.forEach(j => (g[j.deadline] = g[j.deadline] || []).push(j));
+    return Object.keys(g).map(d => `<div class="day-group"><div class="day-label">${dateLabel(d)}</div>${g[d].map(j => jobRow(j, showDday)).join('')}</div>`).join('');
+  }
+
+  function renderLists() {
+    document.getElementById('upcomingList').innerHTML = upcoming.length ? grouped(upcoming, true) : '<p class="section-note">마감 전 공고가 없어요.</p>';
+    document.getElementById('noDateList').innerHTML = noDate.map(j => jobRow(j)).join('');
+    document.getElementById('pastList').innerHTML = grouped(past, false);
+    document.getElementById('noDateCount').textContent = `(${noDate.length})`;
+    document.getElementById('pastCount').textContent = `(${past.length})`;
+    const g = window.JOBS_DATA && window.JOBS_DATA.generatedAt;
+    if (g) { const t = new Date(g); document.getElementById('genAt').textContent = `마지막 갱신: ${t.getMonth() + 1}월 ${t.getDate()}일.`; }
+  }
+
+  document.getElementById('prevMonth').onclick = () => { view.m--; if (view.m < 0) { view.m = 11; view.y--; } renderCalendar(); };
+  document.getElementById('nextMonth').onclick = () => { view.m++; if (view.m > 11) { view.m = 0; view.y++; } renderCalendar(); };
+  document.getElementById('thisMonth').onclick = () => { view = { y: kstNow.getFullYear(), m: kstNow.getMonth() }; renderCalendar(); };
+
+  renderStats(); renderCalendar(); renderLists();
+</script>
+</body>
+</html>

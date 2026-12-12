@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>회사 정보 · 반도체 뉴스 브리핑</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2222%22 fill=%22%23B0692C%22/><rect x=%2228%22 y=%2228%22 width=%2244%22 height=%2244%22 rx=%228%22 fill=%22%23F5F2EA%22/></svg>">
+<script src="jobs-data.js"></script>
+<script src="companies-data.js"></script>
+<script src="data.js"></script>
+<link rel="stylesheet" href="jobs.css">
+</head>
+<body>
+<div class="page-frame">
+<header>
+  <div class="header-inner">
+    <span class="eyebrow"><span class="dot"></span>SEMICONDUCTOR NEWS · CAREER RADAR</span>
+    <h1 id="coName">회사 정보</h1>
+    <p class="sub" id="coSub"></p>
+    <div class="sitenav">
+      <a href="index.html">뉴스</a>
+      <a href="companies.html">관심기업</a>
+      <a href="jobs.html" class="active">채용 달력</a>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <a class="back" href="jobs.html">‹ 채용 달력으로</a>
+  <section class="info-card" id="infoCard"></section>
+
+  <h2 class="sec-title">이 회사 공고</h2>
+  <div id="jobList"></div>
+
+  <h2 class="sec-title">관련 뉴스</h2>
+  <p class="section-note" id="newsNote" style="margin-top:0;margin-bottom:10px"></p>
+  <div id="newsList"></div>
+</div>
+<footer>반도체 취업 커뮤니티에 공유된 공고와 뉴스 사이트의 기사를 회사별로 모아 보여줍니다.</footer>
+</div>
+
+<script>
+  const NAME = new URLSearchParams(location.search).get('name') || '';
+  const JOBS = (window.JOBS_DATA && window.JOBS_DATA.jobs) || [];
+  const CDATA = window.COMPANIES_DATA || { categories: {}, companies: [] };
+  const NEWS = (window.NEWS_DATA && window.NEWS_DATA.items) || [];
+
+  // 공고에 적힌 이름과 관심기업 목록 이름이 다른 경우
+  const ALIAS = { 'PSK': '피에스케이', 'PSK그룹': '피에스케이', '머크': '머크 퍼포먼스머티리얼즈', 'ASML Korea': 'ASML코리아', 'ASML': 'ASML코리아' };
+  // 뉴스 제목에서 찾을 때 너무 흔한 말이라 엉뚱한 기사가 걸리는 이름
+  const TOO_COMMON = new Set(['디바이스', '모레', '서광', '쎄크', '크몽', '제우스', '머크']);
+
+  const pad = n => String(n).padStart(2, '0');
+  const kstNow = new Date(Date.now() + (new Date().getTimezoneOffset() + 540) * 60000);
+  const TODAY = `${kstNow.getFullYear()}-${pad(kstNow.getMonth() + 1)}-${pad(kstNow.getDate())}`;
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = s => s.replace(/\(주\)|㈜|\s/g, '').toLowerCase();
+
+  const target = norm(ALIAS[NAME] || NAME);
+  const co = CDATA.companies.find(c => norm(c.name) === target);
+
+  function money(v) {
+    if (v == null) return '-';
+    if (v >= 1e12) return `약 ${(v / 1e12).toFixed(1)}조 원`;
+    return `약 ${Math.round(v / 1e8).toLocaleString()}억 원`;
+  }
+  const TIER = { large: '대기업', mid: '중견', small: '소규모', nodata: '정보 없음' };
+
+  function renderInfo() {
+    document.title = `${NAME} · 회사 정보`;
+    document.getElementById('coName').textContent = NAME || '회사 정보';
+    const q = encodeURIComponent(NAME);
+    const search = `<div class="links">
+      <a href="https://www.saramin.co.kr/zf_user/search?searchword=${q}" target="_blank" rel="noopener">사람인에서 찾기 ↗</a>
+      <a href="https://www.jobkorea.co.kr/Search/?stext=${q}" target="_blank" rel="noopener">잡코리아에서 찾기 ↗</a>
+      <a href="https://www.catch.co.kr/Search/SearchList?Keyword=${q}" target="_blank" rel="noopener">캐치에서 찾기 ↗</a>
+    </div>`;
+    const card = document.getElementById('infoCard');
+    if (co) {
+      document.getElementById('coSub').textContent = `${CDATA.categories[co.category] || ''} · 관심기업 목록에 있는 회사예요.`;
+      const h = co.hiring || {};
+      card.innerHTML = `<p>${esc(co.desc || '')}</p>
+        <div class="facts">
+          <div class="fact"><div class="k">분류</div><div class="v">${esc(CDATA.categories[co.category] || '-')}</div></div>
+          <div class="fact"><div class="k">규모</div><div class="v">${TIER[co.tier] || '-'}</div></div>
+          <div class="fact"><div class="k">매출</div><div class="v">${money(co.revenue)}</div></div>
+          <div class="fact"><div class="k">직원 수</div><div class="v">${co.employees ? co.employees.toLocaleString() + '명' : '-'}</div></div>
+        </div>
+        <p class="section-note">규모·매출·직원 수는 관심기업 페이지와 같은 자료(2025년 DART 공시, 일부 2024년)예요.${h.url ? ` <a href="${esc(h.url)}" target="_blank" rel="noopener">회사 채용 페이지 ↗</a>` : ''}</p>
+        ${search}`;
+    } else {
+      document.getElementById('coSub').textContent = '커뮤니티에 공고가 공유된 회사예요.';
+      card.innerHTML = `<p>아직 회사 소개를 정리하지 않은 회사예요. 아래 사이트에서 회사 규모와 평판을 확인할 수 있어요.</p>${search}`;
+    }
+  }
+
+  function renderJobs() {
+    const mine = JOBS.filter(j => norm(j.company) === norm(NAME));
+    const row = j => {
+      const open = !j.deadline || j.deadline >= TODAY;
+      const dl = j.deadline ? `${+j.deadline.slice(5, 7)}/${+j.deadline.slice(8)}` : j.deadlineText;
+      return `<div class="job"${open ? '' : ' style="opacity:.55"'}><span class="dd${j.deadline ? '' : ' none'}">${esc(dl)}</span>
+        <div class="job-main"><div class="role" style="margin:0;font-weight:600;color:var(--ink)">${esc(j.role)}</div>
+        <div class="role" style="font-size:12px">${open ? '' : '마감 · '}처음 공유된 날 ${+j.firstSeen.slice(5, 7)}/${+j.firstSeen.slice(8)}</div></div>
+        <div class="job-side">${j.edu ? `<span class="edu">${esc(j.edu)}</span>` : ''}${j.url ? `<a class="src" href="${esc(j.url)}" target="_blank" rel="noopener">원문 ↗</a>` : ''}</div></div>`;
+    };
+    document.getElementById('jobList').innerHTML = mine.length ? mine.map(row).join('') : '<p class="section-note">공유된 공고가 없어요.</p>';
+  }
+
+  function keywords() {
+    const set = new Set();
+    [NAME, co && co.name].filter(Boolean).forEach(n => {
+      const base = n.replace(/\(.*?\)/g, '').trim();
+      set.add(base);
+      const short = base.replace(/(테크놀로지스|테크놀로지|테크놀러지)?코리아$/, '').replace(/^한국/, '').trim();
+      set.add(short);
+    });
+    return [...set].filter(k => k.length >= 2 && !TOO_COMMON.has(k) && !(/^[A-Za-z]+$/.test(k) && k.length < 3));
+  }
+
+  function renderNews() {
+    const keys = keywords();
+    const note = document.getElementById('newsNote');
+    if (!keys.length) { note.textContent = '회사 이름이 너무 흔한 말이라 뉴스를 자동으로 찾지 않았어요.'; return; }
+    note.textContent = `기사 제목에 ${keys.map(k => `"${k}"`).join(', ')} 중 하나가 들어간 기사예요. 이름이 비슷한 다른 회사 기사가 섞일 수 있어요.`;
+    const hits = NEWS.filter(it => keys.some(k => (it.title || '').includes(k)))
+      .sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 30);
+    document.getElementById('newsList').innerHTML = hits.length ? hits.map(it => {
+      const d = new Date(it.date);
+      return `<a class="news" href="${esc(it.link)}" target="_blank" rel="noopener"><div class="t">${esc(it.title)}</div><div class="m">${esc(it.source)} · ${d.getFullYear()}.${pad(d.getMonth() + 1)}.${pad(d.getDate())}</div></a>`;
+    }).join('') : '<p class="section-note">모아 둔 기사 중에 이 회사가 제목에 나온 기사가 없어요.</p>';
+  }
+
+  renderInfo(); renderJobs(); renderNews();
+</script>
+</body>
+</html>
