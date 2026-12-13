@@ -1,6 +1,76 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-12T11:43:00.167Z",
+  "fetchedAt": "2026-12-13T09:25:54.826Z",
   "items": [
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "HP·레노버, 연말 PC 가격 또 올린다…메모리發 인상 장기화",
+      "link": "https://www.etnews.com/20261211000095",
+      "date": "Sun, 13 Dec 2026 16:00:00 +0900",
+      "desc": "HP와 레노버가 북미 시장에서 PC 가격을 추가 인상한다. 메모리 반도체 가격 급등에 대응해 올해 수차례 제품 가격을 올렸으나 원가 부담이 이어지고 있기 때문이다. 미국 정보기술(IT) 기기 유통업체 MCPC에 따르면 HP는 14일부터 PC 가격을 5",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "2년 만에 열리는 LNG열병합 본입찰…\"평택 반도체산단은 별도 트랙 전망\"",
+      "link": "https://www.hankyung.com/article/202612136507i",
+      "date": "Sun, 13 Dec 2026 15:02:34 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "[ET시선] 수출 1조 달러 잔치, 초대받은 기업은 단 10곳",
+      "link": "https://www.etnews.com/20261211000315",
+      "date": "Sun, 13 Dec 2026 15:00:00 +0900",
+      "desc": "올해 한국 수출이 미국·중국·독일에 이어 세계 네 번째로 1조달러 고지를 밟았다. 11월 한 달 수출은 1216억달러로 1년 전 두 배를 넘겼고, 두 달 만에 월간 최대 기록을 다시 썼다. 반도체를 뺀 수출도 35% 안팎 늘었고, 20대 주력 품목 가",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제 20261213-AI-01호] 2026년 12월 2주차 글로벌 반도체산업 관련 기사 분석",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C-20261213-ai-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-2%EC%A3%BC%EC%B0%A8-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EC%82%AC-%EB%B6%84%EC%84%9D",
+      "date": "Sun, 13 Dec 2026 01:43:04 GMT",
+      "desc": "AI 반도체 슈퍼사이클의 변곡점, 메모리 호황은 지속될 것인가? 글쓴이: 이종욱 2026년 12월 2주차 글로벌 반도체산업의 핵심 키워드는 AI 인프라 투자 지속, 메모리 가격 정점 논쟁, 중국의 독자 생태계 구축, 첨단공정 경쟁 심화, 그리고 반도체",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
+      "link": "https://zdnet.co.kr/view/?no=20261213090019",
+      "date": "Sun, 13 Dec 2026 09:26:19 +0900",
+      "desc": "[지디넷코리아]SK하이닉스가 10일(현지시간) 미국 캘리포니아주 산타클라라에서 열린 GSA 어워즈 2026에서 '우수 아시아 태평양 반도체 기업상'을 수상했다고 13일 밝혔다. 지난해에 이어 2년 연속 수상이다.세계반도체연맹(GSA)이 1996년부터 ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "엔비디아, AI 서버 안 팔고 빌려준다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66735",
+      "date": "2026-12-13 00:05:51",
+      "desc": "엔비디아가 일부 클라우드 기업에 인공지능(AI) 반도체를 판매하는 대신 이를 탑재한 서버를 빌려주는 방식으로 사업 모델을 바꾼다. 장비의 소유권을 직접 갖고 어디에서 누가 사용하는지 관리하겠다는 것이다.미국의 수출 규제에도 첨단 AI 반도체가 제3국을",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "삼성DX, “에이전틱 AI로 칩플레이션 돌파”…16일부터 글로벌 전략회의",
+      "link": "https://www.etnews.com/20261213000004",
+      "date": "Sun, 13 Dec 2026 08:46:05 +0900",
+      "desc": "삼성전자가 16일부터 '2026년 하반기 글로벌 전략협의회'를 열고 내년 사업 전략을 점검한다. 올해 메모리 가격 급등으로 수익성에 타격을 입은 디바이스경험(DX)부문은 인공지능(AI) 프리미엄 제품과 신성장 사업을 앞세워 내년 실적 반등에 나선다. ",
+      "category": "memory",
+      "domain": "tech"
+    },
     {
       "source": "SPTA TIMES",
       "type": "digest",
