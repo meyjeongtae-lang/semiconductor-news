@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "generatedAt": "2026-12-14T14:24:22.293Z",
+  "generatedAt": "2026-12-14T14:40:55.023Z",
   "jobs": [
     {
       "company": "테크윙",
@@ -182,6 +182,24 @@ window.JOBS_DATA = {
       "firstSeen": "2026-12-03"
     },
     {
+      "company": "위즈네트",
+      "role": "임베디드 펌웨어",
+      "deadline": "2026-12-11",
+      "deadlineText": "",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/CommunityBoard/view/2026/11/36204",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "앱스필",
+      "role": "수처리시스템 품질관리 담당자",
+      "deadline": "2026-12-12",
+      "deadlineText": "",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/CommunityBoard/view/2026/11/36526",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "company": "켐옵틱스",
       "role": "전자재료 공정개발, 연구개발",
       "deadline": "2026-12-13",
@@ -335,6 +353,24 @@ window.JOBS_DATA = {
       "firstSeen": "2026-12-03"
     },
     {
+      "company": "한국경남태양유전",
+      "role": "품질관리",
+      "deadline": "2026-12-16",
+      "deadlineText": "",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/board/11/view/2026/37450",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "포인트엔지니어링",
+      "role": "CE팀 QA",
+      "deadline": "2026-12-16",
+      "deadlineText": "",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/CommunityBoard/view/2026/11/36622",
+      "firstSeen": "2026-12-11"
+    },
+    {
       "company": "한국생산기술연구원",
       "role": "체험형인턴 (열유체, 연구개발보조)",
       "deadline": "2026-12-17",
@@ -351,6 +387,15 @@ window.JOBS_DATA = {
       "edu": "",
       "url": null,
       "firstSeen": "2026-12-10"
+    },
+    {
+      "company": "엘앤에프",
+      "role": "스마트혁신기술부문 공정기술 (신입/경력)",
+      "deadline": "2026-12-19",
+      "deadlineText": "",
+      "edu": "",
+      "url": "https://careerpick.kr/jobs/10841",
+      "firstSeen": "2026-12-12"
     },
     {
       "company": "에스앤에스텍",
@@ -387,6 +432,15 @@ window.JOBS_DATA = {
       "edu": "학사",
       "url": null,
       "firstSeen": "2026-12-03"
+    },
+    {
+      "company": "베슬에이아이",
+      "role": "Backend Engineer",
+      "deadline": "2026-12-21",
+      "deadlineText": "",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/board/11/view/2026/37454",
+      "firstSeen": "2026-12-11"
     },
     {
       "company": "키엔스코리아",
@@ -479,6 +533,15 @@ window.JOBS_DATA = {
       "firstSeen": "2026-12-07"
     },
     {
+      "company": "모두닥",
+      "role": "채용전환형 인턴 (Problem Solver 4개 포지션)",
+      "deadline": "2026-12-31",
+      "deadlineText": "",
+      "edu": "",
+      "url": "https://modoodoc.career.greetinghr.com/ko/o/237550",
+      "firstSeen": "2026-12-13"
+    },
+    {
       "company": "쎄코닉스",
       "role": "생산 및 제품 검사",
       "deadline": "2027-01-02",
@@ -504,6 +567,24 @@ window.JOBS_DATA = {
       "edu": "학사",
       "url": null,
       "firstSeen": "2026-12-04"
+    },
+    {
+      "company": "한국에바라정밀기계",
+      "role": "프로세스팀 (신입/경력 3년 이하)",
+      "deadline": "2027-01-03",
+      "deadlineText": "",
+      "edu": "학사",
+      "url": "https://m.saramin.co.kr/job-search/view?rec_idx=55816100",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "이엠테크",
+      "role": "설비 제작 및 셋업 A/S",
+      "deadline": "2027-01-11",
+      "deadlineText": "",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/board/11/view/2026/37462",
+      "firstSeen": "2026-12-11"
     },
     {
       "company": "엠엑스로보틱스",
@@ -1251,6 +1332,240 @@ window.JOBS_DATA = {
       "edu": "",
       "url": null,
       "firstSeen": "2026-12-10"
+    },
+    {
+      "company": "온세미컨덕터코리아",
+      "role": "SiC EPD Engineer",
+      "deadline": null,
+      "deadlineText": "채용시마감",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/board/11/view/2026/37452",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "케이씨파츠텍",
+      "role": "품질 엔지니어 (신입)",
+      "deadline": null,
+      "deadlineText": "채용시마감",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/board/11/view/2026/37455",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "에어퍼스트",
+      "role": "프로세스 엔지니어",
+      "deadline": null,
+      "deadlineText": "채용시마감",
+      "edu": "학사",
+      "url": "https://egongmoya.letuin.com/board/11/view/2026/37457",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "엠피에이지",
+      "role": "AI Researcher",
+      "deadline": null,
+      "deadlineText": "채용시마감",
+      "edu": "석사",
+      "url": "https://egongmoya.letuin.com/board/11/view/2026/37458",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "퀄리타스반도체",
+      "role": "Project Manager (신입)",
+      "deadline": null,
+      "deadlineText": "채용시마감",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430336",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "케이씨텍",
+      "role": "[경력] 반도체 Cleaning 설비 기구설계 (안성)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "한국에바라정밀기계",
+      "role": "영업팀 신입 및 경력",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "브루커코리아",
+      "role": "Service Engineer (계측장비/X-ray)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": null,
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "텔레픽스",
+      "role": "SAR Research Scientist",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/429707",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "보령",
+      "role": "분석연구 담당자 (신입/경력)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/428561",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "한국오츠카제약",
+      "role": "SM(학술담당)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/428807",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "SCL헬스케어",
+      "role": "질량분석 기반 생체시료 분석",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/428719",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "한화컴파운드",
+      "role": "2027 상반기 대졸 신입 (외주관리)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430078",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "한국펀드파트너스",
+      "role": "경영관리·펀드회계·인프라·SW 신입",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430066",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "엑셈",
+      "role": "Golang 개발자·Data Scientist",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430290",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "엑심베이",
+      "role": "KYC/AML·Fullstack Engineer",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430305",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "클라우드네트웍스",
+      "role": "AI 솔루션 엔지니어·마케터·영업 인턴",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430323",
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "company": "텔레픽스",
+      "role": "2027 동계 펠로십 (Space AI·Physical AI·위성 시스템)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430360",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "company": "유바이오로직스",
+      "role": "백신연구소 연구개발 (신입)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430379",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "company": "파인더갭",
+      "role": "보안 인턴·기술영업",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430385",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "company": "킨다그로스",
+      "role": "콘텐츠 마케팅·캠페인 AE 인턴",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430393",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "company": "ABL생명",
+      "role": "계리 인턴",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430402",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "company": "넥스트그라운드",
+      "role": "백엔드 개발자·그로스 마케터 (전환형 인턴)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430424",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "company": "레브잇",
+      "role": "Product Engineer 인턴·마케터·AI 오퍼레이션",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430443",
+      "firstSeen": "2026-12-12"
+    },
+    {
+      "company": "Sandisk",
+      "role": "Firmware Engineering 인턴 / PS FW Internship",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430463",
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "company": "Fitch Ratings",
+      "role": "Business Relationship Management 인턴 (6개월 계약)",
+      "deadline": null,
+      "deadlineText": "마감일 미확인",
+      "edu": "",
+      "url": "https://inthiswork.com/archives/430479",
+      "firstSeen": "2026-12-13"
     }
   ]
 };
