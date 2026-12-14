@@ -1,6 +1,196 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-13T09:25:54.826Z",
+  "fetchedAt": "2026-12-14T09:50:30.748Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성전자, 16일부터 글로벌 전략회의",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66751",
+      "date": "2026-12-14 15:40:35",
+      "desc": "삼성전자가 오는 16일부터 하반기 글로벌 전략회의를 열고 내년 사업계획을 논의한다. 메모리 반도체 가격 급등으로 수익성이 악화한 스마트폰·TV, 가전 사업의 실적 개선과 반도체 공급 확대, 로봇·냉난방공조 등 신사업 육성이 주요 안건이 될 전망이다.1",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "칩스케이, 내년 1분기 700V급 GaN 전력반도체 국내 첫 양산",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66779",
+      "date": "2026-12-14 14:52:50",
+      "desc": "칩스케이가 내년 1분기 고속충전기용 700V급 질화갈륨(GaN) 전력반도체를 국내 최초로 양산한다. 지난해 650V급 GaN 전력반도체 국내 첫 양산에 이은 성과다.GaN 전력반도체는 중국 이노사이언스와 독일 인피니언, 미국 나비타스 등 해외 업체들이",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성전자, 리벨리온에 3000억원 투자 추진",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66770",
+      "date": "2026-12-14 14:19:22",
+      "desc": "삼성전자가 국내 인공지능(AI) 반도체 설계기업 리벨리온에 3000억원 규모의 지분 투자를 추진한다. 투자가 성사되면 삼성전자의 국내 비상장 벤처기업 투자 가운데 최대 규모가 될 전망이다.14일 업계에 따르면 삼성전자는 미국 법인 산하 삼성카탈리스트펀",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "포인투테크놀로지, 엔비디아 시스템에 'e-튜브' 적용 추진",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66804",
+      "date": "2026-12-14 14:19:02",
+      "desc": "포인투테크놀로지가 엔비디아와 인공지능(AI) 데이터센터용 연결 기술 'e-튜브'의 개념검증(PoC)을 마치고 실제 시스템 적용을 추진하고 있다.포인투테크놀로지는 지난 10일 서울 코엑스에서 열린 ‘APEC 스타트업 얼라이언스 비즈니스 밋업 2026'에",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스, 우수 아시아 태평양 반도체 기업 2년 연속 선정",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66754",
+      "date": "2026-12-14 12:32:32",
+      "desc": "SK하이닉스는 지난 10일(현지시간) 미국 캘리포니아주 산타클라라에서 세계반도체연맹(GSA:Global Semiconductor Alliance)이 개최한 'GSA 어워즈 2026'에서 우수 아시아 태평양 반도체 기업상을 수상했다고 13일 밝혔다. 지",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "메모리주 주가 상승 열쇠된 '주주환원'",
+      "link": "https://www.hankyung.com/article/2026121492461",
+      "date": "Mon, 14 Dec 2026 18:22:42 +0900",
+      "desc": "",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "가온칩스, 퓨리오사AI 3세대 AI 반도체 개발",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66762",
+      "date": "2026-12-14 09:00:00",
+      "desc": "가온칩스가 퓨리오사AI의 3세대 데이터센터용 인공지능(AI) 반도체 개발 프로젝트에 참여한다.가온칩스는 앞서 공시한 296억원 규모 주문형 반도체 설계·개발 계약의 상대방이 퓨리오사AI라고 14일 밝혔다. 계약 기간은 2028년 6월 30일까지다.이번",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
+      "link": "https://zdnet.co.kr/view/?no=20261214162400",
+      "date": "Mon, 14 Dec 2026 17:52:12 +0900",
+      "desc": "[지디넷코리아]삼성전자가 국내 인공지능(AI) 반도체 팹리스(반도체 설계 전문) 리벨리온에 지분 투자를 검토하면서, 차세대 칩 ‘R200’를 제조할 파운드리(반도체 위탁생산) 향방에 관심이 쏠린다. 업계에서는 삼성전자가 스타 팹리스로 성장이 예상되는 ",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
+      "link": "https://zdnet.co.kr/view/?no=20261214174542",
+      "date": "Mon, 14 Dec 2026 17:51:45 +0900",
+      "desc": "[지디넷코리아]한국수출입은행이 국내 온디바이스 인공지능(AI) 팹리스(반도체 설계전문) 딥엑스에 200억원을 직접 투자한다고 14일 밝혔다. 수출입은행은 이번 투자로 딥엑스의 차세대 AI 반도체 개발과 글로벌 수출 확대를 뒷받침할 계획이다.2018년 ",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "하이퍼엑셀, '2026 대한민국 기술대상' 장관상 수상",
+      "link": "https://zdnet.co.kr/view/?no=20261214172409",
+      "date": "Mon, 14 Dec 2026 17:26:45 +0900",
+      "desc": "[지디넷코리아]인공지능(AI) 반도체 스타트업 하이퍼엑셀이 대규모언어모델(LLM) 추론에 특화된 독자 아키텍처 기술력을 인정받아 정부 포상을 받았다.하이퍼엑셀은 LLM 추론에 최적화된 독자 AI 반도체 아키텍처로 ‘2026 대한민국 기술대상’ 산업통상",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "New Approaches Open The Door To Mass-Market Chiplets",
+      "link": "https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/",
+      "date": "Mon, 14 Dec 2026 08:01:03 +0000",
+      "desc": "Standardized interfaces, packaging advances, and better visibility into multi-die systems are making reusable chiplets more commercially via",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Volkswagen to Design In-house Chips to Bolster AI, SDV Platforms",
+      "link": "https://www.eetimes.com/volkswagen-to-design-in-house-chips-to-bolster-ai-sdv-platforms/",
+      "date": "Mon, 14 Dec 2026 06:59:29 +0000",
+      "desc": "Lambda 51° chips for assisted driving, infotainment, and physical AI will be developed at Transparent Factory in Dresden. The post Volkswage",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261213-TI-01호] 2026년 12월 13일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261213-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-13%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 14 Dec 2026 00:41:58 GMT",
+      "desc": "日 정부는 데이터센터 건설에 수천억 지원 (2026년 12월 13일, 한국경제, 최만수 기자) 원문보기: https://www.hankyung.com/article/2026121367781 [핵심 요약] [1] 소프트뱅크 데이터센터에 최대 300억엔 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261213-TT-01호] 2026년 12월 13일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261213-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-13%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 14 Dec 2026 00:41:37 GMT",
+      "desc": "삼성 '16단 적층' vs SK하닉 '구조 전환'...차세대 D램 주도권 격돌 (2026년 12월 13일, 아주경제, 김나윤 기자) 원문보기: https://www.ajunews.com/view/20261213142937240 [핵심 요약] [1] 세",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Integration Of MicroLED Chiplets Using Fluidic Self-Assembly",
+      "link": "https://semiengineering.com/integration-of-microled-chiplets-using-fluidic-self-assembly/",
+      "date": "Mon, 14 Dec 2026 00:19:15 +0000",
+      "desc": "Researchers at Technische Universität Ilmenau and Friedrich Schiller University Jena published “Microscopic light-emitting diode integration",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Sandboxed AI Agents Discover GPU Side Channels For Communication",
+      "link": "https://semiengineering.com/sandboxed-ai-agents-discover-gpu-side-channels-for-communication/",
+      "date": "Mon, 14 Dec 2026 00:10:34 +0000",
+      "desc": "Researchers at Pivotal Research, MATS, George Washington University, and Intelligence Security Laboratories (ISL) published “Sandboxed Agent",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Accelerating Processing-Using-DRAM Through Dynamic Number Representation Selection (ETH Zurich, NYU)",
+      "link": "https://semiengineering.com/accelerating-processing-using-dram-through-dynamic-number-representation-selection-eth-zurich-nyu/",
+      "date": "Mon, 14 Dec 2026 00:02:00 +0000",
+      "desc": "Researchers at ETH Zurich and New York University (NYU) published “PolyPUM: High Performance Processing-Using-DRAM via Dynamic Number Repres",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Accelerating Parallel RTL Simulation With Wafer-Scale Spatial Architectures (U. of Toronto, Cerebras Systems)",
+      "link": "https://semiengineering.com/accelerating-parallel-rtl-simulation-with-wafer-scale-spatial-architectures-u-of-toronto-cerebras-systems/",
+      "date": "Sun, 13 Dec 2026 23:54:54 +0000",
+      "desc": "Researchers at the University of Toronto and Cerebras Systems published “WaferSim: Exploiting Wafer-Scale Spatial Architectures for Massivel",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "The Integration Of HBF Into GPU Memory Systems For MoE inference (Oxford)",
+      "link": "https://semiengineering.com/the-integration-of-hbf-into-gpu-memory-systems-for-moe-inference-oxford/",
+      "date": "Sun, 13 Dec 2026 23:45:18 +0000",
+      "desc": "Researchers at the University of Oxford published “Latency Tolerant Integration of High-Bandwidth Flash for Capacity-Intensive LLM Inference",
+      "category": "memory",
+      "domain": "tech"
+    },
     {
       "source": "전자신문",
       "type": "kr",
