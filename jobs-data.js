@@ -1,5 +1,5 @@
 window.JOBS_DATA = {
-  "generatedAt": "2026-12-12T12:53:13.765Z",
+  "generatedAt": "2026-12-14T14:24:22.293Z",
   "jobs": [
     {
       "company": "테크윙",
