@@ -1,6 +1,256 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-14T09:50:30.748Z",
+  "fetchedAt": "2026-12-15T15:55:17.390Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "인텔, 차세대 AI GPU로 국산 서버 개발한다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66872",
+      "date": "2026-12-15 19:16:33",
+      "desc": "인텔이 차세대 인공지능(AI) 반도체를 기반으로 국내 기업과 서버 하드웨어를 개발한다. 올해 국내 기업들과 추진한 기술 협력을 내년에는 실증과 제품화 단계로 확대할 계획이다.배태원 인텔코리아 대표는 15일 서울 여의도에서 열린 연말 미디어 브리핑에서 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성 준감위, 사업지원실과 첫 간담회...노조 문제와 주주환원 논의",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66890",
+      "date": "2026-12-15 19:15:20",
+      "desc": "삼성 준법감시위원회(준감위)와 삼성전자 사업지원실이 15일 간담회를 열고 노사 문제, 주주환원 정책, 지배구조 등 주요 현안을 논의했다.준감위와 기존 사업지원TF(태스크포스)가 매년 한 차례 진행해 온 정례 간담회의 일환이다. TF가 사업지원실로 격상",
+      "category": "labor",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "엔비디아 GPU 조달난에…박성현 리벨리온 대표 \"日·유럽서 러브콜\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66888",
+      "date": "2026-12-15 19:14:19",
+      "desc": "국내 인공지능(AI) 반도체 설계 기업 리벨리온이 일본과 중·동유럽 등에서 AI 반도체 도입 요청을 받고 있다. 엔비디아 그래픽처리장치(GPU) 조달에 어려움을 겪는 해외에서 국산 AI 반도체를 대안으로 검토하고 있는 것이다.박성현 리벨리온 대표는 1",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스, 고객 AI 시스템 최적화 메모리 개발 플랫폼 구축",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66877",
+      "date": "2026-12-15 19:11:00",
+      "desc": "SK하이닉스가 고객 인공지능(AI) 시스템에 최적화한 메모리 제품을 개발할 수 있는 통합 기술 플랫폼을 구축한다. 고객별 메모리 요구 사양이 다양해지는 데 대응하기 위해서다.15일 SK하이닉스는 손윤익 미래기술연구원 부사장이 14일(현지시간) 미국 샌",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스 용인 팹 4500억 규모 CCSS, 국내 4사가 싹쓸이",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=65744",
+      "date": "2026-12-15 17:00:23",
+      "desc": "SK하이닉스가 용인 반도체 클러스터에 짓고 있는 첫 번째 반도체 공장(팹)의 화학약품 공급설비 일감 4500억원가량을 국내 장비업체 4곳이 싹쓸이했다.SK하이닉스는 용인 팹 가동 일정을 앞당기면서 두 번째 클린룸에 설비를 반입하기도 전에 세 번째 클린",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "리벨리온, 국산 NPU 공공 인프라 적용 확대",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66861",
+      "date": "2026-12-15 16:20:48",
+      "desc": "리벨리온이 자체 개발한 신경망처리장치(NPU)의 공공 분야 적용을 확대하고 있다. 경남, 울산의 인공지능(AI) CCTV와 발전 공기업에 이어 한국전력공사의 변전소 영상분석 사업에도 NPU를 공급했다.리벨리온은 15일 서울드래곤시티에서 공공부문 AI ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "김동철 한전 사장 \"호남 반도체 클러스터 송전선로, 장록습지 합의 끝났다\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66869",
+      "date": "2026-12-15 16:20:01",
+      "desc": "삼성전자와 SK하이닉스가 추진하는 호남권 반도체 클러스터의 전력망 구축 과정에서 주요 걸림돌로 꼽혀온 장록습지 문제와 관련해 한국전력공사(한전)가 유관기관과 합의를 마쳤다.김동철 한전 사장은 15일 전남 나주 한전 전력연구원에서 호남권 반도체 클러스터",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "세미에이아이, 사외이사에 노종원 전 SK하이닉스 사장",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66866",
+      "date": "2026-12-15 15:05:29",
+      "desc": "세미에이아이가 노종원 전 SK하이닉스 사장을 사외이사로 영입했다. 반도체 산업과 투자 분야에 정통한 경영 전문가를 확보해 기술 상용화와 투자 유치에 속도를 낼 전망이다.15일 업계에 따르면 세미에이아이는 최근 노 전 사장을 사외이사로 선임했다. 노 사",
+      "category": "labor",
+      "domain": "business"
+    },
+    {
+      "source": "삼성 뉴스룸",
+      "type": "corp",
+      "title": "[CES 2027 혁신상 수상작] UFS 5.0: 업계 최초 온디바이스 AI에 최적화된 차세대 스토리지 솔루션",
+      "link": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-ufs-5-0-%ec%97%85%ea%b3%84-%ec%b5%9c%ec%b4%88-%ec%98%a8%eb%94%94%eb%b0%94%ec%9d%b4%ec%8a%a4-ai%ec%97%90-%ec%b5%9c%ec%a0%81%ed%99%94",
+      "date": "Tue, 15 Dec 2026 14:56:00 +0000",
+      "desc": "AI의 활동 무대가 거대한 데이터센터를 넘어 스마트폰과 PC 등 개인용 기기로 넓어지면서, 메모리에 요구되는 기준 역시 한층 세분화되고 있다. 특히 물리적 공간과 배터리 용량이 한정된 엣지 AI 환경에서는 초고성능은 물론, 저전력과 소형화라는 까다로운",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "EU Chips Act 2.0. Targets Demand and Supply Chain Gaps",
+      "link": "https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps/",
+      "date": "Tue, 15 Dec 2026 13:24:38 +0000",
+      "desc": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU bu",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "큐알티, 우주 데이터센터용 방사선 평가 기술 개발",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66844",
+      "date": "2026-12-15 10:52:50",
+      "desc": "큐알티가 우주 데이터센터용 인공지능(AI) 반도체 방사선 평가 기술을 개발하고 있다. 기존 우주용 반도체 평가에서 축적한 기술을 고성능 AI 반도체 분야로 확대해 우주 데이터센터 시장 개화에 대응한다.15일 업계에 따르면 큐알티는 AI 모듈카드의 단일",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "쓰리에이로직스, 듀얼밴드 태그 IC 양산 수율 97.96% 확보",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66848",
+      "date": "2026-12-15 10:50:21",
+      "desc": "쓰리에이로직스가 자체 개발한 듀얼밴드 태그 집적회로(IC)의 양산 수율 97.96%를 확보하고 의료기기 유통 현장에서 성능 검증을 마쳤다.쓰리에이로직스는 한스바이오메드와 수행한 'K-뷰티 브랜드 보호와 바이오·의료기기 전 주기 관리를 위한 듀얼밴드 태",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "동운아나텍, 삼성전자 출신 이창엽 부사장 영입",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66847",
+      "date": "2026-12-15 10:49:38",
+      "desc": "동운아나텍이 삼성전자 시스템LSI사업부에서 30년 넘게 근무한 이창엽 전 상무를 부사장으로 영입했다.동운아나텍은 15일 이 부사장이 반도체 사업 총괄을 맡아 국내외 영업과 마케팅, 개발, 응용기술, 생산, 품질 등 사업 전반을 이끈다고 밝혔다.이 부사",
+      "category": "labor",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "엔비디아, 결국 中시장 포기하나…수출허용 AI칩도 출하 중단",
+      "link": "https://www.hankyung.com/article/202612152106i",
+      "date": "Tue, 15 Dec 2026 19:38:42 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "닛케이 \"SK하이닉스, 日 반도체 후공정 공장 건설 추진\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66836",
+      "date": "2026-12-15 09:48:15",
+      "desc": "SK하이닉스가 일본 미야기현에 반도체 후공정 공장 건설을 추진한다는 현지 보도가 나왔다. 계획이 실현되면 투자규모는 최대 수천억엔에 달할 전망이다. 국내 반도체 기업이 일본에 구축하는 첫 제조 거점이 된다.15일 일본 닛케이에 따르면 SK하이닉스는 일",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "South Holland’s Quantum Ambition: Give the Science Room to Grow",
+      "link": "https://www.eetimes.com/south-hollands-quantum-ambition-give-the-science-room-to-grow/",
+      "date": "Tue, 15 Dec 2026 09:39:01 +0000",
+      "desc": "Talent, capital, and shared infrastructure underpin a regional effort to turn quantum research into an industry that matters to the Netherla",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "서울중앙지법 \"유진테크, 해리어-M 파트북 원본 제출하라\"",
+      "link": "https://zdnet.co.kr/view/?no=20261215182020",
+      "date": "Tue, 15 Dec 2026 18:24:27 +0900",
+      "desc": "[지디넷코리아]서울중앙지방법원이 유진테크에 반도체 공정 원자층증착(ALD) 장비 '해리어-M' 파트북 국문 원본 제출을 요청했다. 재판부는 특허침해소송을 제기한 일본 코쿠사이 특허와 유진테크 장비를 비교할 예정이다. 15일 서울중앙지법에서 열린 특허침",
+      "category": "legal",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "LG이노텍, FC-BGA에 3조원 추가투자…서버용 겨냥",
+      "link": "https://zdnet.co.kr/view/?no=20261215172527",
+      "date": "Tue, 15 Dec 2026 17:34:25 +0900",
+      "desc": "[지디넷코리아]LG이노텍이 2030년까지 고부가 반도체 기판 플립칩-볼그리드어레이(FC-BGA)에 3조원을 추가 투자한다고 15일 밝혔다. PC 중앙처리장치(CPU)에 이어 서버 CPU용 FC-BGA 시장에 진출하기 위한 결정이다. FC-BGA는 반도",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "What Comes After AXI Bridges",
+      "link": "https://semiengineering.com/what-comes-after-axi-bridges/",
+      "date": "Tue, 15 Dec 2026 08:15:33 +0000",
+      "desc": "Simplifying and speeding up data movement in multi-die assemblies. The post What Comes After AXI Bridges appeared first on Semiconductor Eng",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Chip Industry Technical Paper Roundup: Dec. 15",
+      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-15/",
+      "date": "Tue, 15 Dec 2026 08:01:52 +0000",
+      "desc": "Gain-cell memory for 2.5D AI accelerators; low-k boron nitride dielectrics; wafer-scale RTL simulation; HBF for LLM inference; faster proces",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "\"올 세계 반도체 장비 매출 244조원\"…역대 최대치 경신",
+      "link": "https://zdnet.co.kr/view/?no=20261215163052",
+      "date": "Tue, 15 Dec 2026 16:59:10 +0900",
+      "desc": "[지디넷코리아]올해 전 세계 반도체 제조 장비 매출이 지난해보다 35.1% 늘어난 약 1820억달러(244조원)에 달할 전망이다.15일 국제반도체장비재료협회(SEMI)에 따르면 세계 반도체 장비 매출은 2027년 2400억달러(322조원), 2028년",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261214-TI-01호] 2026년 12월 14일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261214-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-14%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Tue, 15 Dec 2026 00:47:25 GMT",
+      "desc": "쏟아지는 ‘메모리 정점론’… 삼전닉스 LTA 시험대 (2026년 12월 14일, 디지털타임스, 김지영 기자) 원문보기: https://www.dt.co.kr/article/12100586?ref=naver [핵심 요약] [1] 내년 하반기 시험대 오른",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "PCIM Asia New Delhi: AI Data Centers Drive Changes in Power Electronics Design",
+      "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-drive-changes-in-power-electronics-design/",
+      "date": "Mon, 14 Dec 2026 23:00:00 +0000",
+      "desc": "AI data centers are pushing SiC, GaN, and 800 V architectures into India’s power electronics race. The post PCIM Asia New Delhi: AI Data Cen",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Gain-Cell Memory For Energy-Efficient LLM Inference On 2.5D Chiplet Architectures (USC, Stanford, Yale)",
+      "link": "https://semiengineering.com/gain-cell-memory-for-energy-efficient-llm-inference-on-2-5d-chiplet-architectures-usc-stanford-yale/",
+      "date": "Mon, 14 Dec 2026 21:36:42 +0000",
+      "desc": "Researchers at University of Southern California (USC), Stanford University, and Yale University published “Let2Gain: Efficient LLM Inferenc",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Room-Temp Deposition Of Low-k Boron Nitride Dielectrics For Advanced Interconnects (UT Austin, TEL)",
+      "link": "https://semiengineering.com/room-temp-deposition-of-low-k-boron-nitride-dielectrics-for-advanced-interconnects-ut-austin-tel/",
+      "date": "Mon, 14 Dec 2026 21:11:08 +0000",
+      "desc": "Researchers at The University of Texas at Austin and Tokyo Electron published “Room-temperature plasma-enhanced growth of low-κ amorphous bo",
+      "category": "equipment",
+      "domain": "tech"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -40,6 +290,16 @@ window.NEWS_DATA = {
       "desc": "포인투테크놀로지가 엔비디아와 인공지능(AI) 데이터센터용 연결 기술 'e-튜브'의 개념검증(PoC)을 마치고 실제 시스템 적용을 추진하고 있다.포인투테크놀로지는 지난 10일 서울 코엑스에서 열린 ‘APEC 스타트업 얼라이언스 비즈니스 밋업 2026'에",
       "category": "security",
       "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Arm Challenges x86’s CPU Dominance in the Agentic AI Era",
+      "link": "https://www.eetimes.com/arm-challenges-x86-cpu-dominance-in-the-agentic-ai-era/",
+      "date": "Mon, 14 Dec 2026 13:47:25 +0000",
+      "desc": "Agentic AI is reviving CPU demand in data centers, giving Arm new opportunities to challenge x86 through power efficiency and licensing flex",
+      "category": "etc",
+      "domain": "etc"
     },
     {
       "source": "디일렉",
@@ -98,6 +358,16 @@ window.NEWS_DATA = {
       "link": "https://zdnet.co.kr/view/?no=20261214172409",
       "date": "Mon, 14 Dec 2026 17:26:45 +0900",
       "desc": "[지디넷코리아]인공지능(AI) 반도체 스타트업 하이퍼엑셀이 대규모언어모델(LLM) 추론에 특화된 독자 아키텍처 기술력을 인정받아 정부 포상을 받았다.하이퍼엑셀은 LLM 추론에 최적화된 독자 AI 반도체 아키텍처로 ‘2026 대한민국 기술대상’ 산업통상",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Architecting AI Factories: What The Next AI Stack Makes Possible",
+      "link": "https://semiengineering.com/architecting-ai-factories-what-the-next-ai-stack-makes-possible/",
+      "date": "Mon, 14 Dec 2026 08:01:43 +0000",
+      "desc": "As racks march toward one megawatt, token per dollar, performance per watt, and total cost of ownership depend on how well the whole system ",
       "category": "etc",
       "domain": "etc"
     },
