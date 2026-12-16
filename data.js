@@ -1,6 +1,116 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-15T15:55:17.390Z",
+  "fetchedAt": "2026-12-16T09:42:14.998Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "DB하이텍, 신사동 부지 취득 주체 펀드로 변경",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66943",
+      "date": "2026-12-16 17:45:26",
+      "desc": "DB하이텍이 서울 강남구 신사동 부지의 직접 매입 대신 부동산펀드를 통한 투자 방식으로 전환한다.DB하이텍은 16일 이사회를 열고 지난달 18일 결의한 신사동 부지 취득 주체를 회사에서 부동산 집합투자기구로 변경했다고 밝혔다.해당 부지는 한국투자리얼에",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "세미파이브 \"ASIC 설계 플랫폼으로 K-반도체 밸류체인 연결\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66932",
+      "date": "2026-12-16 16:05:56",
+      "desc": "세미파이브가 주문형반도체(ASIC) 설계 플랫폼을 기반으로 국내 반도체 설계자산(IP) 업체와 팹리스, 파운드리, 테스트, 패키지 기판 업체를 연결하는 사업을 확대하고 있다.세미파이브는 16일 서울 롯데호텔에서 열린 2026 인공지능반도체 미래기술 컨",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "한국공학한림원, 신임 회장에 오세철 삼성물산 고문 선임",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66931",
+      "date": "2026-12-16 16:03:26",
+      "desc": "한국공학한림원이 지난 15일 개최한 총회에서 오세철 삼성물산 고문을 차기 회장으로 승인했다고 16일 밝혔다. 부회장으로는 송재혁 삼성전자 고문, 명재민 연세대 교수, 윤병석 SK디스커버리 사장, 윤지웅 과학기술정책연구원장, 임혜숙 이화여대 교수 등이 ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스, TSMC 주도 EUV 포토마스크 대형화 컨소시엄 합류",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66902",
+      "date": "2026-12-16 13:57:01",
+      "desc": "SK하이닉스가 대만 TSMC와 네덜란드 ASML이 주도하는 차세대 고개구수(High-NA) 극자외선(EUV) 노광용 대형 포토마스크 개발 컨소시엄에 합류했다.16일 SK하이닉스는 대형 포토마스크 개발 컨소시엄(Large Size Mask Consort",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "딥엑스, 대학생 피지컬 AI 경진대회 개최",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66903",
+      "date": "2026-12-16 12:52:10",
+      "desc": "딥엑스가 대학생과 대학원생을 대상으로 국산 인공지능(AI) 반도체를 활용한 피지컬 AI 경진대회를 연다.딥엑스는 한국AI반도체팹리스산업협회, 서울대학교 AI반도체대학원사업단과 공동으로 '딥엑스 NPU 피지컬 AI 경진대회 2027'을 개최한다고 16일",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Dutch Photonic Memory Startup Raises Pre-Seed",
+      "link": "https://www.eetimes.com/dutch-photonic-memory-startup-raises-pre-seed/",
+      "date": "Wed, 16 Dec 2026 09:00:00 +0000",
+      "desc": "The potential for a photonic memory is huge, especially when combined with photonic compute platforms for AI. The post Dutch Photonic Memory",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Unlocking Z-Pitch Scaling For Next-Generation 3D NAND Flash",
+      "link": "https://semiengineering.com/unlocking-z-pitch-scaling-for-next-generation-3d-nand-flash/",
+      "date": "Wed, 16 Dec 2026 08:01:28 +0000",
+      "desc": "Reducing oxide/word-line layer thicknesses to stack more layers at a manageable cost. The post Unlocking Z-Pitch Scaling For Next-Generation",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Blog Review: Dec. 16",
+      "link": "https://semiengineering.com/blog-review-dec-16-3/",
+      "date": "Wed, 16 Dec 2026 08:01:20 +0000",
+      "desc": "ADAS validation; CXL across chiplets; orbital data centers; vehicle-in-the-loop; vector search; fab cycle time. The post Blog Review: Dec. 1",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261215-TE-01호] 2026년 12월 15일 반도체 장비 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261215-te-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-15%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9E%A5%EB%B9%84-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 16 Dec 2026 00:44:16 GMT",
+      "desc": "\"반도체 제조장비 매출, 2028년까지 5년 연속 최고치 경신 전망\" (2026년 12월 15일, 연합뉴스, 김민지 기자) 원문보기: https://www.yna.co.kr/view/AKR20261215152900003?input=1195m [핵심 요",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261215-TI-01호] 2026년 12월 15일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261215-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-15%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 16 Dec 2026 00:43:54 GMT",
+      "desc": "반도체 장비허가 만료 앞둔 삼성·SK 中공장…고도화 ‘제동’ 걸리나 (2026년 12월 15일, 헤럴드경제, 신혜원 기자) 원문보기: https://biz.heraldcorp.com/article/10969798?ref=naver [핵심 요약] [1]",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Broadcom Bets on a Bigger Market for Custom AI Chips",
+      "link": "https://www.eetimes.com/broadcom-bets-on-a-bigger-market-for-custom-ai-chips/",
+      "date": "Tue, 15 Dec 2026 23:00:00 +0000",
+      "desc": "OpenAI’s Jalapeño shows why inference could drive growth in Broadcom’s custom accelerator business. The post Broadcom Bets on a Bigger Marke",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -40,6 +150,16 @@ window.NEWS_DATA = {
       "desc": "SK하이닉스가 고객 인공지능(AI) 시스템에 최적화한 메모리 제품을 개발할 수 있는 통합 기술 플랫폼을 구축한다. 고객별 메모리 요구 사양이 다양해지는 데 대응하기 위해서다.15일 SK하이닉스는 손윤익 미래기술연구원 부사장이 14일(현지시간) 미국 샌",
       "category": "memory",
       "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Power Integrations Launches Railway-Grade Gate Driver for High-Voltage IGBTs",
+      "link": "https://www.eetimes.com/power-integrations-launches-railway-grade-gate-driver-for-high-voltage-igbts/",
+      "date": "Tue, 15 Dec 2026 18:17:38 +0000",
+      "desc": "Power Integrations’ railway-grade 1SP0330V2M1R gate driver targets 4.5/6.5-kV IGBTs with plug-and-play reliability. The post Power Integrati",
+      "category": "etc",
+      "domain": "etc"
     },
     {
       "source": "디일렉",
@@ -94,7 +214,7 @@ window.NEWS_DATA = {
     {
       "source": "EE Times",
       "type": "intl",
-      "title": "EU Chips Act 2.0. Targets Demand and Supply Chain Gaps",
+      "title": "EU Chips Act 2.0 Targets Demand and Supply Chain Gaps",
       "link": "https://www.eetimes.com/eu-chips-act-2-0-targets-demand-and-supply-chain-gaps/",
       "date": "Tue, 15 Dec 2026 13:24:38 +0000",
       "desc": "As AI shakes up global chip demand, Brussels seeks to address six key industrial gaps while aligning new funding with the 2028 to 2034 EU bu",
@@ -209,6 +329,16 @@ window.NEWS_DATA = {
       "date": "Tue, 15 Dec 2026 16:59:10 +0900",
       "desc": "[지디넷코리아]올해 전 세계 반도체 제조 장비 매출이 지난해보다 35.1% 늘어난 약 1820억달러(244조원)에 달할 전망이다.15일 국제반도체장비재료협회(SEMI)에 따르면 세계 반도체 장비 매출은 2027년 2400억달러(322조원), 2028년",
       "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "SK하이닉스 뉴스룸",
+      "type": "corp",
+      "title": "“메모리 성능이 곧 AI 성능”… SK하이닉스, IEDM 2026 기조연설에서 ‘통합 AI 메모리 플랫폼’ 비전 제시",
+      "link": "https://news.skhynix.co.kr/keynote-speech-in-iedm-2026_yb/",
+      "date": "Tue, 15 Dec 2026 05:19:44 +0000",
+      "desc": "SK하이닉스 손윤익 부사장이 반도체 소자 분야 최고 학회 IEDM 2026의 기조연설자로 선정돼 AI 메모리 혁신 전략을 발표했습니다. 손 부사장은 주변회로 혁신과 DTCO를 두 축으로 고객과 워크로드에 최적화한 ‘통합 AI 메모리 플랫폼’을 제안했습",
+      "category": "research",
       "domain": "tech"
     },
     {
