@@ -1,6 +1,86 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-16T09:42:14.998Z",
+  "fetchedAt": "2026-12-17T02:02:08.060Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성전자, 美 테일러 투자 확대…파운드리 팹 총 4개에 첨단패키징까지",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66964",
+      "date": "2026-12-17 08:55:01",
+      "desc": "삼성전자가 미국 텍사스주 테일러에 파운드리 팹 2개와 어드밴스드패키징(첨단 패키징) 시설을 추가로 구축한다. 기존 팹 2개를 포함해 총 5개 반도체 제조시설을 갖춘 생산단지를 조성할 계획이다. 미국 반도체 사업 투자 규모는 기존 370억달러(약 50조",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "'엔비디아·화웨이' 반도체 활용했다더니…中 AI 비서 공개",
+      "link": "https://www.hankyung.com/article/202612175565i",
+      "date": "Thu, 17 Dec 2026 09:58:58 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261216-TI-01호] 2026년 12월 16일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261216-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-16%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 17 Dec 2026 00:50:09 GMT",
+      "desc": "\"SK하이닉스 日 반도체 공장 성사... 韓 정부 설득과 日 보조금에 달려\" (2026년 12월 16일, 파이낸셜뉴스, 서혜진 기자) 원문보기: https://www.fnnews.com/news/202612161811525680 [핵심 요약] [1] ",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261216-TT-01호] 2026년 12월 16일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261216-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-16%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 17 Dec 2026 00:49:38 GMT",
+      "desc": "韓·美, 차세대 HBM 하이브리드 본딩 '엇갈린' 전략 검토 (2026년 12월 16일, 지디넷코리아, 장경윤 기자) 원문보기: https://zdnet.co.kr/view/?no=20261216103312 [핵심 요약] [1] 마이크론의 2장씩 접합",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "이진원 하이퍼엑셀 CTO, 과기정통부 장관 표창 수상",
+      "link": "https://zdnet.co.kr/view/?no=20261217093344",
+      "date": "Thu, 17 Dec 2026 09:46:23 +0900",
+      "desc": "[지디넷코리아]AI 반도체 스타트업 하이퍼엑셀의 이진원 최고기술책임자(CTO)가 인공지능반도체 산업 발전에 기여한 공로로 부총리 겸 과학기술정보통신부 장관 표창을 받았다. 대규모 언어모델(LLM) 추론 특화 칩 개발과 데이터센터 적용 검증을 주도해 국",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "IBM Explains How Quantum Will Make Billions by 2030",
+      "link": "https://www.eetimes.com/ibm-explains-how-quantum-will-make-billions-by-2030/",
+      "date": "Wed, 16 Dec 2026 23:00:00 +0000",
+      "desc": "IBM targets $5B in quantum business by 2030, citing quantum advantage, fault tolerance, and client demand. The post IBM Explains How Quantum",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성 차세대 저전력 D램, 스마트폰보다 AI 서버서 전환 빠를 듯",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66933",
+      "date": "2026-12-16 18:43:05",
+      "desc": "스마트폰 등 모바일 기기에 주로 쓰여온 저전력 D램(LPDDR)의 세대 전환이 인공지능(AI) 서버 시장에서 더 빠르게 이뤄질 것으로 보인다.모바일 기기 제조사들이 비싼 가격 탓에 LPDDR6 채택을 부담스러워하기 때문이다.최장석 삼성전자 메모리사업부",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "TSMC to Build $22.6B Fab in Texas",
+      "link": "https://www.eetimes.com/tsmc-to-build-22-6b-fab-in-texas/",
+      "date": "Wed, 16 Dec 2026 18:37:46 +0000",
+      "desc": "TSMC’s $22.6B Texas fab is pushing U.S. chipmaking deeper into AI-driven expansion alongside Samsung and SpaceX. The post TSMC to Build $22.",
+      "category": "foundry",
+      "domain": "tech"
+    },
     {
       "source": "디일렉",
       "type": "kr",
