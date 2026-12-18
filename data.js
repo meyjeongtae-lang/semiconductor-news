@@ -1,6 +1,166 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-17T02:02:08.060Z",
+  "fetchedAt": "2026-12-18T01:12:23.384Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "딥엑스, 글로벌 기업들과 피지컬 AI 상용화 논의",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67028",
+      "date": "2026-12-18 08:47:14",
+      "desc": "딥엑스가 내년 CES에서 아마존웹서비스(AWS), 에릭슨, 가와사키중공업, 리퀴드AI와 피지컬 인공지능(AI) 상용화 방안을 논의한다.딥엑스는 내년 1월 7일 미국 라스베이거스에서 열리는 CES 파운드리에서 '피지컬 AI 풀스택: 반도체부터 현실 세계",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261217-TI-01호] 2026년 12월 17일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261217-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 18 Dec 2026 00:32:16 GMT",
+      "desc": "삼성, 파운드리 승부수… 테슬라 이어 AMD와 협력 가능성 (2026년 12월 17일, 파이낸셜뉴스, 임수빈 기자, 박소현 기자) 원문보기: https://www.fnnews.com/news/202612171831448280 [핵심 요약] [1] 미국",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "美 반도체주 폭등에 환호했는데…삼전닉스 주가 왜 주춤하나",
+      "link": "https://www.hankyung.com/article/2026121880586",
+      "date": "Fri, 18 Dec 2026 09:27:00 +0900",
+      "desc": "",
+      "category": "market",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "美 반도체 '불기둥'에도 코스피는 주춤…사흘째 상승 시험대",
+      "link": "https://www.hankyung.com/article/202612187831i",
+      "date": "Fri, 18 Dec 2026 08:37:02 +0900",
+      "desc": "",
+      "category": "market",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "\"AI 코딩은 80점짜리 초안일 뿐\"…잇다반도체, 설계자동화로 칩 개발 시간 확 줄여",
+      "link": "https://zdnet.co.kr/view/?no=20261217153332",
+      "date": "Fri, 18 Dec 2026 08:30:01 +0900",
+      "desc": "[지디넷코리아]인공지능(AI)이 코드를 대신 짜주는 시대가 열렸지만, 반도체 설계 현장에선 \"코딩과 제품화는 전혀 다른 문제\"라는 목소리가 나온다. 칩 하나를 완성하려면 수만~수십만 줄의 코드와 주변 설계 파일을 맞추고 검증해야 하는데, AI 생성물만",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
+      "link": "https://zdnet.co.kr/view/?no=20261218074044",
+      "date": "Fri, 18 Dec 2026 08:17:40 +0900",
+      "desc": "[지디넷코리아]마이크론이 미국 뉴욕주 마시 지역에 현지 첫 최첨단 패키징 시설을 건설한다. 투자 규모는 250억 달러(약 33조 5000억원)로, 고대역폭메모리(HBM) 패키징에 주력할 예정이다. 마이크론은 17일(현지시간) 공식 뉴스룸에서 이 같은 ",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "[마켓라이브] 美 반도체 '불기둥'에도 코스피는 주춤…사흘째 상승 시험대",
+      "link": "https://www.hankyung.com/article/202612187803i",
+      "date": "Fri, 18 Dec 2026 08:13:04 +0900",
+      "desc": "",
+      "category": "market",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "마이크론 매출 역대 최대…\"내년 HBM 완판\"",
+      "link": "https://www.hankyung.com/article/2026121876787",
+      "date": "Fri, 18 Dec 2026 07:41:15 +0900",
+      "desc": "",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "STMicro Hopes Its Manufacturing Expertise Will Unlock Optical Connectivity for AI",
+      "link": "https://www.eetimes.com/stmicro-hopes-its-manufacturing-expertise-will-unlock-optical-connectivity-for-ai/",
+      "date": "Thu, 17 Dec 2026 19:10:12 +0000",
+      "desc": "Acquiring Almae's laser capabilities, STMicroelectronics aims to scale InP production to meet growing demand from hyperscalers, starting wit",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Nordic Plugs Into Edge AI’s Silent Revolution",
+      "link": "https://www.eetimes.com/nordic-plugs-into-edge-ai-silent-revolution/",
+      "date": "Thu, 17 Dec 2026 15:30:09 +0000",
+      "desc": "Nordic CEO said that edge AI will come to every device. The wireless MCU company is adding NPU capabilities to all its product lines. The po",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "코아시아세미, 반도체 설계 7개 단계에 AI 적용",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66983",
+      "date": "2026-12-17 14:16:53",
+      "desc": "코아시아세미가 반도체 설계 과정에 인공지능(AI)을 적용한다. 한국과 대만 디자인센터에서 축적한 설계 경험을 데이터베이스(DB)로 만들고, 이를 활용한 자체 AI 에이전트도 개발했다.코아시아세미는 전체 18개 반도체 설계 단계 가운데 생산성 개선 효과",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "Could Hardwired Hardware Pause Frontier AI Development?",
+      "link": "https://spectrum.ieee.org/hardwired-pause-ai-frontier-models",
+      "date": "Thu, 17 Dec 2026 14:00:01 +0000",
+      "desc": "In 2023, an open letter calling for a six-month halt to training the most powerful AI models was published. It was signed by thousands of pe",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "애플, 마이크론과 85억달러 협력…미국산 D램 조달",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66968",
+      "date": "2026-12-17 13:58:08",
+      "desc": "애플과 마이크론이 85억달러(약 11조5000억원) 규모의 미국산 메모리 반도체 공급 계약을 발표했다. 애플은 마이크론으로부터 자체 개발한 5세대(5G) 이동통신 모뎀에 쓰이는 저전력 D램을 공급받는다.16일(현지시간) 애플과 마이크론은 각사 홈페이지",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "엣지에이아이, 뉴로모픽 반도체 설계 완료…2028년 양산 목표",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66973",
+      "date": "2026-12-17 13:34:52",
+      "desc": "국내 인공지능(AI) 반도체 설계업체 엣지에이아이가 인간의 뇌 신경망을 모방한 뉴로모픽 반도체 설계를 마쳤다. 수도계량기 원격 검침 시장을 겨냥한 초저전력 반도체다.17일 엣지에이아이에 따르면 이 회사는 지난달 대만 TSMC 28나노 공정용 뉴로모픽 ",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "DDR5까지 현물가 하락…내년 고정거래가격 하락 전망",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=66972",
+      "date": "2026-12-17 12:43:02",
+      "desc": "D램 현물가격 하락세가 DDR4에 이어 DDR5로 확산하고 있다. 메모리 가격 급등으로 PC와 스마트폰 등 소비자용 D램 수요가 줄어든 데다 중국 클라우드서비스사업자(CSP)의 서버용 D램 구매 수요도 둔화하고 있는 데 따른 것으로 풀이된다. 현물 가",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Consumer Memory Crunch, U.S. Manufacturing Push Behind Apple-Micron Deal",
+      "link": "https://www.eetimes.com/consumer-memory-crunch-u-s-manufacturing-push-behind-apple-micron-deal/",
+      "date": "Thu, 17 Dec 2026 10:57:10 +0000",
+      "desc": "Micron will produce LPDDR5X memory chips for Apple’s in-house cellular modems at its Virginia fab. The post Consumer Memory Crunch, U.S. Man",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -10,6 +170,96 @@ window.NEWS_DATA = {
       "desc": "삼성전자가 미국 텍사스주 테일러에 파운드리 팹 2개와 어드밴스드패키징(첨단 패키징) 시설을 추가로 구축한다. 기존 팹 2개를 포함해 총 5개 반도체 제조시설을 갖춘 생산단지를 조성할 계획이다. 미국 반도체 사업 투자 규모는 기존 370억달러(약 50조",
       "category": "foundry",
       "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "High-NA EUV: Up In Stitches",
+      "link": "https://semiengineering.com/high-na-euv-up-in-stitches/",
+      "date": "Thu, 17 Dec 2026 08:07:26 +0000",
+      "desc": "New mask sizes, design rules, and ILT aim to address high-NA EUV's half-field stitching challenge. The post High-NA EUV: Up In Stitches appe",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "The Digital Genealogy Of A Semiconductor: From Wafer X,Y To Substrate Panel X,Y",
+      "link": "https://semiengineering.com/the-digital-genealogy-of-a-semiconductor-from-wafer-xy-to-substrate-panel-xy/",
+      "date": "Thu, 17 Dec 2026 08:06:08 +0000",
+      "desc": "Using a unique 2D ID to connect a finished device's test results to its complete manufacturing history. The post The Digital Genealogy Of A ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Breaking The Memory Wall: How HBM Powers AI Data Centers",
+      "link": "https://semiengineering.com/breaking-the-memory-wall-how-hbm-powers-ai-data-centers/",
+      "date": "Thu, 17 Dec 2026 08:03:18 +0000",
+      "desc": "AI workloads are pushing system performance limits, making memory bandwidth a bottleneck. The post Breaking The Memory Wall: How HBM Powers ",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Does Photonics Have a Moore’s Law?",
+      "link": "https://semiengineering.com/does-photonics-have-a-moores-law/",
+      "date": "Thu, 17 Dec 2026 08:02:12 +0000",
+      "desc": "Electronics has scaled feature sizes. What can photonics scale? The post Does Photonics Have a Moore’s Law? appeared first on Semiconductor ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Sentaurus II: AI-Driven, Multi-Scale, Multi-Physics TCAD from Silicon to Systems",
+      "link": "https://semiengineering.com/sentaurus-ii-ai-driven-multi-scale-multi-physics-tcad-from-silicon-to-systems/",
+      "date": "Thu, 17 Dec 2026 08:01:54 +0000",
+      "desc": "Combining GPU-accelerated TCAD simulation, AI-driven workflows, and multiscale multiphysics analysis to expand design space exploration, acc",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Advanced Packaging Conference: How Power And Interconnects Are Driving AI System Performance",
+      "link": "https://semiengineering.com/advanced-packaging-conference-how-power-and-interconnects-are-driving-ai-system-performance/",
+      "date": "Thu, 17 Dec 2026 08:01:46 +0000",
+      "desc": "The center of gravity has moved from the SoC to the chiplet, and the question now is how to build at industrial scale. The post Advanced Pac",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "High-NA EUV: The Next Generation Of AI Chipmaking Emerges",
+      "link": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges/",
+      "date": "Thu, 17 Dec 2026 08:01:31 +0000",
+      "desc": "Finer features, simpler patterning, and new design possibilities could reshape the AI chip race, but bringing them into high-volume manufact",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Leading-Edge Processes For The AI Era",
+      "link": "https://semiengineering.com/leading-edge-processes-for-the-ai-era/",
+      "date": "Thu, 17 Dec 2026 08:01:06 +0000",
+      "desc": "The articles readers shared most in 2026 reveal groundbreaking changes behind sub-2nm devices, optical-electronic integration, copper-copper",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "TCAD-Aware SPICE Model Extraction With Utmost IV: From Manufacturing to Surrogate Circuit Modeling",
+      "link": "https://semiengineering.com/tcad-aware-spice-model-extraction-with-utmost-iv-from-manufacturing-to-surrogate-circuit-modeling/",
+      "date": "Thu, 17 Dec 2026 08:01:04 +0000",
+      "desc": "TCAD simulation and machine learning accelerate SPICE model extraction, enable pre-silicon PDK development, and support circuit performance ",
+      "category": "etc",
+      "domain": "etc"
     },
     {
       "source": "한국경제",
