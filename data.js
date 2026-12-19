@@ -1,6 +1,176 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-18T01:12:23.384Z",
+  "fetchedAt": "2026-12-19T01:00:43.609Z",
   "items": [
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "The Post-Quantum Era Arrived Early. Is Your Silicon Ready?",
+      "link": "https://www.eetimes.com/the-post-quantum-era-arrived-early-is-your-silicon-ready/",
+      "date": "Sat, 19 Dec 2026 01:00:00 +0000",
+      "desc": "AI-driven crypto warnings make PQC hardware urgent; audit roots of trust, secure boot, and crypto agility before deadlines hit. The post The",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "BEOL-Compatible 3D Integration Of Perovskite Optoelectronics (ETH Zurich, Empa, Emory)",
+      "link": "https://semiengineering.com/beol-compatible-3d-integration-of-perovskite-optoelectronics-eth-zurich-empa-emory/",
+      "date": "Fri, 18 Dec 2026 23:39:30 +0000",
+      "desc": "Researchers at ETH Zurich, Empa, and Emory University published a technical paper titled “Three-dimensional perovskite integration for monol",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "인텔 차세대 노트북 CPU '노바레이크' 윤곽... \"NPU 70 TOPS\"",
+      "link": "https://zdnet.co.kr/view/?no=20261218170458",
+      "date": "Sat, 19 Dec 2026 08:21:27 +0900",
+      "desc": "[지디넷코리아]인텔이 새해 1분기부터 시장에 공급할 데스크톱 PC·노트북용 차세대 프로세서 '코어 울트라 시리즈4(노바레이크)'의 AI 처리 성능을 가늠할 수 있는 일부 수치가 공개됐다.HP가 지난 주 미국에서 진행한 '앰플리파이 2026' 행사 기간",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+      "link": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+      "date": "Fri, 18 Dec 2026 23:20:02 +0000",
+      "desc": "Researchers at Google and Micron Technology published a technical paper titled “A Multi-Agent Prover-Verifier Framework for Root Cause Analy",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Automating Formal Verification On Out-Of-Order Processor Cores Using LLMs (MIT)",
+      "link": "https://semiengineering.com/automating-formal-verification-of-out-of-order-processor-cores-using-llms-mit/",
+      "date": "Fri, 18 Dec 2026 22:53:25 +0000",
+      "desc": "Researchers at MIT published a technical paper titled “Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores.” Abstract Excerpt: &#",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Low-Crosstalk Wavelength Division Multiplexers Using Co-Optimized Inverse Design (Stanford)",
+      "link": "https://semiengineering.com/low-crosstalk-wavelength-division-multiplexers-using-co-optimized-inverse-design-stanford/",
+      "date": "Fri, 18 Dec 2026 22:37:50 +0000",
+      "desc": "A new technical paper titled “High-performance wavelength division multiplexers enabled by co-optimized inverse design” was published by res",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Cell-Aware Test-Generation Framework For Detecting Cell-Embedded HW Trojans (George Mason, UF)",
+      "link": "https://semiengineering.com/cell-aware-test-generation-framework-for-detecting-cell-embedded-hw-trojans-george-mason-uf/",
+      "date": "Fri, 18 Dec 2026 22:04:56 +0000",
+      "desc": "Researchers at George Mason University and University of Florida published “Targeted Test Generation for Uncovering Cell-Embedded Hardware T",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Yield-Aware I/O Placement Optimization For Hybrid-Bonded Chiplets (UCLA, imec)",
+      "link": "https://semiengineering.com/yield-aware-i-o-placement-optimization-for-hybrid-bonded-chiplets-ucla-imec/",
+      "date": "Fri, 18 Dec 2026 21:49:00 +0000",
+      "desc": "Researchers at UCLA and imec published “Yield-Aware I/O Planning for Hybrid-Bonded Chiplets.” Abstract excerpt “As semiconductor integration",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Spain Creates One Semiconductor Company Every Month",
+      "link": "https://www.eetimes.com/spain-creates-one-semiconductor-company-every-month/",
+      "date": "Fri, 18 Dec 2026 21:00:00 +0000",
+      "desc": "More than 1,000 attendees joined CHIPNATION 2026 highlighting four years of rapid growth and scaling challenges across the semiconductor eco",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스, 기획예산처와 탄소제거 산업 육성 MOU",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67084",
+      "date": "2026-12-18 18:25:30",
+      "desc": "SK하이닉스가 18일 경기 이천캠퍼스 SUPEX센터에서 기획예산처와 '탄소제거 산업 육성을 위한 업무협약(MOU)'을 체결했다고 밝혔다. 국가 탄소중립 달성과 녹색성장에 기여하는 것이 골자다.SK하이닉스에 따르면 협약은 최태원 SK그룹 회장이 제안해 ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "The Hidden Cost of Idle Qubits",
+      "link": "https://www.eetimes.com/the-hidden-cost-of-idle-qubits/",
+      "date": "Fri, 18 Dec 2026 16:44:45 +0000",
+      "desc": "Idle qubit errors and slow measurement can erase gate-fidelity gains; design quantum hardware around full error-correction cycles. The post ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스, 정부와 용인 반도체 클러스터 상생협력 강화",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67062",
+      "date": "2026-12-18 16:00:11",
+      "desc": "SK하이닉스가 기후에너지환경부, 경기도, 안성시, 한국농어촌공사 등과 용인 반도체 클러스터 방류수 관련 상생협력 강화 협약을 체결했다고 18일 밝혔다.SK하이닉스는 내년 2월 용인 반도체 클러스터 첫 클린룸을 오픈한다. 국가첨단전략산업법에 따른 용적률",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "마이크론 \"내년 HBM 완판...D램 공급부족 2028년까지 지속\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67051",
+      "date": "2026-12-18 15:26:05",
+      "desc": "마이크론이 내년 고대역폭메모리(HBM) 생산 물량을 완판했다고 17일(현지시간) 밝혔다. D램 공급 부족은 2028년까지 올해보다 심화할 것으로 예상했다.산제이 메흐로트라 마이크론 최고경영자(CEO)는 2027회계연도 1분기 실적발표 컨퍼런스콜에서 \"",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "'원익 계열사' 티엘아이, 원익디투아이 흡수합병 재추진",
+      "link": "https://zdnet.co.kr/view/?no=20261218212308",
+      "date": "Fri, 18 Dec 2026 21:25:03 +0900",
+      "desc": "[지디넷코리아]티엘아이가 원익디투타이 흡수합병을 다시 추진한다고 18일 밝혔다. 티엘아이는 2025년 4월에도 흡수합병 계획을 발표했지만 같은 해 6월 철회했다. 철회 18개월 만에 다시 합병을 결정했다. 티엘아이와 원익디투아이 모두 원익홀딩스 팹리스",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "대덕전자, 반도체기판 5040억원 추가투자...올해만 1.8조원 투자발표",
+      "link": "https://zdnet.co.kr/view/?no=20261218203410",
+      "date": "Fri, 18 Dec 2026 20:34:10 +0900",
+      "desc": "[지디넷코리아]반도체 기판업체 대덕전자가 '반도체 제품 생산설비와 부대시설' 확보에 5040억원을 투자한다고 18일 밝혔다.투자목적은 \"반도체 시장 수요 증가에 대응하기 위한 생산설비와 부대시설 투자\"다. 투자기간은 2030년 12월까지다. 대덕전자가",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "삼성전기, 엔비디아 '루빈 GPU'용 FC-BGA 샘플 투입",
+      "link": "https://zdnet.co.kr/view/?no=20261218181943",
+      "date": "Fri, 18 Dec 2026 18:32:03 +0900",
+      "desc": "[지디넷코리아]삼성전기는 18일 세종사업장에서 엔비디아 루빈 그래픽처리장치(GPU)용 반도체 기판 플립칩(FC)-볼그리드어레이(BGA) 샘플 투입식을 개최했다고 밝혔다. 엔비디아 관계자는 세종사업장 신규 공장 공사 현장을 둘러보며 증축 상황과 향후 생",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "씨이랩, 한전기술지주 ‘직류 전력 기반 AI 데이터센터 협의체’ 참여…\"GPU 공급\"",
+      "link": "https://zdnet.co.kr/view/?no=20261218181443",
+      "date": "Fri, 18 Dec 2026 18:14:43 +0900",
+      "desc": "[지디넷코리아]AI 인프라 소프트웨어 전문기업 씨이랩(대표 윤세혁·채정환)은 한전기술지주가 17일 전남 나주에서 개최한 ‘직류기반 AI 데이터센터 기술사업화 워크숍’에 참여, 한전기술지주가 구성을 추진하는 ‘직류 전력 기반 AI 데이터센터 협의체’에서",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -9,6 +179,56 @@ window.NEWS_DATA = {
       "date": "2026-12-18 08:47:14",
       "desc": "딥엑스가 내년 CES에서 아마존웹서비스(AWS), 에릭슨, 가와사키중공업, 리퀴드AI와 피지컬 인공지능(AI) 상용화 방안을 논의한다.딥엑스는 내년 1월 7일 미국 라스베이거스에서 열리는 CES 파운드리에서 '피지컬 AI 풀스택: 반도체부터 현실 세계",
       "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "IBM, IonQ Make the Case for Enterprise Quantum Computing",
+      "link": "https://www.eetimes.com/ibm-ionq-make-the-case-for-enterprise-quantum-computing/",
+      "date": "Fri, 18 Dec 2026 08:45:00 +0000",
+      "desc": "Quantum systems are starting to go from labs to the enterprise, and that's when CIOs start to care. The post IBM, IonQ Make the Case for Ent",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Chip Industry Week In Review",
+      "link": "https://semiengineering.com/chip-industry-week-in-review-168/",
+      "date": "Fri, 18 Dec 2026 08:01:34 +0000",
+      "desc": "IEDM pushes scaling limits; U.S. chip investments surge; fab AI agents; Micron’s earnings, partnerships; new export controls on BPD; optical",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "SK하이닉스 뉴스룸",
+      "type": "corp",
+      "title": "SK하이닉스, 정부 · 안성시 등과 용인 반도체 클러스터 상생협력 강화 협약 체결",
+      "link": "https://news.skhynix.co.kr/yongin-cluster-additional-agreement-2026/",
+      "date": "Fri, 18 Dec 2026 04:30:54 +0000",
+      "desc": "▪ 고삼저수지 우회 방류 추진 및 법적 기준보다 엄격한 수질 관리 병행 ▪ 지자체 · 주민대표 참여하는 합동점검위원회 통해 공동 점검하고 결과 공개 ▪ 안성 수생태계 연구센터 신설… 수질 환경 개선 위한 공동 연구 협력 추진 SK하이닉스는 기후에너지환",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SK하이닉스 뉴스룸",
+      "type": "corp",
+      "title": "SK하이닉스-기획예산처, ‘탄소제거 산업 육성’ 업무협약 체결",
+      "link": "https://news.skhynix.co.kr/carbon-removal-industry-mou-2026/",
+      "date": "Fri, 18 Dec 2026 03:00:33 +0000",
+      "desc": "▪ 18일 MOU 체결… 온실가스 줄이는 신기술 키우고 초기 시장 연다 ▪ AI 기반 탄소 감축 · 제거 기술 보유한 기후테크 기업 발굴 · 지원… 성과 나오기 전 미리 사주는 ‘환경성과 크레딧’ 확대 ▪ “유망 기술이 시장에서 먼저 인정받도록 마중물",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261218-TI-01호] 2026년 12월 18일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261218-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-18%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Fri, 18 Dec 2026 01:24:19 GMT",
+      "desc": "美서 트럭째 털린 2억달러 엔비디아칩, 고속도로서 회수 (2026년 12월 18일, 동아일보, 최지선 기자) 원문보기: https://www.donga.com/news/Inter/article/all/20261218/135222230/2 [핵심 요약]",
+      "category": "ai-compute",
       "domain": "tech"
     },
     {
@@ -80,6 +300,16 @@ window.NEWS_DATA = {
       "desc": "",
       "category": "memory",
       "domain": "tech"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "The Backside of Future Chips Will Do More Than Deliver Power",
+      "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+      "date": "Thu, 17 Dec 2026 19:26:05 +0000",
+      "desc": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Elec",
+      "category": "etc",
+      "domain": "etc"
     },
     {
       "source": "EE Times",
@@ -260,6 +490,16 @@ window.NEWS_DATA = {
       "desc": "TCAD simulation and machine learning accelerate SPICE model extraction, enable pre-silicon PDK development, and support circuit performance ",
       "category": "etc",
       "domain": "etc"
+    },
+    {
+      "source": "SK하이닉스 뉴스룸",
+      "type": "corp",
+      "title": "AI 서비스마다 ‘최적 메모리’가 다르다… SK하이닉스, 소자부터 AI 시스템까지 잇는 차세대 HBM ‘STCO’ 플랫폼 IEDM 2026서 공개",
+      "link": "https://news.skhynix.co.kr/hbm-stco-in-iedm-2026/",
+      "date": "Thu, 17 Dec 2026 05:01:34 +0000",
+      "desc": "▪ SK하이닉스 주도 글로벌 산학 연구, 세계 최고 권위 반도체 학회 ‘IEDM 2026’에서 발표 ▪ 소자의 물리적 특성부터 16단 HBM 스택, LLM 서빙 시스템까지 단숨에 잇는 ‘STCO’ 통합 플랫폼 공개 ▪ 프리미엄 서비스엔 ‘AOS 3D ",
+      "category": "research",
+      "domain": "tech"
     },
     {
       "source": "한국경제",
@@ -1159,16 +1399,6 @@ window.NEWS_DATA = {
       "date": "Fri, 11 Dec 2026 17:06:43 +0900",
       "desc": "[지디넷코리아]DB하이텍이 한 지방자치단체의 반도체 공공 파운드리팹 투자 제안을 거절했다. 삼성전자의 2030년 8인치 파운드리 사업 철수 이후 국내 팹리스 업계 사업 불확실성을 해소할 대책이 필요하다는 목소리는 여전하다. 11일 업계에 따르면 한 지",
       "category": "foundry",
-      "domain": "tech"
-    },
-    {
-      "source": "Semiconductor Engineering",
-      "type": "intl",
-      "title": "Chip Industry Week In Review",
-      "link": "https://semiengineering.com/chip-industry-week-in-review-167/",
-      "date": "Fri, 11 Dec 2026 08:01:36 +0000",
-      "desc": "Next-gen TCAD; Intel’s 14A progress; power device verification; angstrom-scale metrology; SiC expansion; low-temp hybrid bonding; Nvidia’s m",
-      "category": "security",
       "domain": "tech"
     },
     {
