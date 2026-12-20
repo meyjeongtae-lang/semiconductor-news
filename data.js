@@ -1,6 +1,46 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-19T01:00:43.609Z",
+  "fetchedAt": "2026-12-20T00:28:54.135Z",
   "items": [
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원",
+      "link": "https://zdnet.co.kr/view/?no=20261220024538",
+      "date": "Sun, 20 Dec 2026 02:45:38 +0900",
+      "desc": "[지디넷코리아]반도체 특수가스가 주력인 원익머트리얼즈가 SK하이닉스와 극자외선(EUV) 노광 공정에 사용할 수 있는 주석 박막 소재 특허를 함께 출원(신청)했다. 두 업체가 특허를 공동 출원한 것은 이번이 처음이다.20일 업계에 따르면 원익머트리얼즈와",
+      "category": "legal",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "한미반도체, 사회단체 12곳에 1.3억원 기부",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67091",
+      "date": "2026-12-19 14:57:25",
+      "desc": "한미반도체가 국내외 사회공헌 단체 12곳에 약 1억3000만원 규모로 장학금과 기부금을 전달했다고 18일 밝혔다.한미반도체의 ESG 경영 일환이다. 회사는 2019년부터 광복회, 프로젝트 솔져, 대한적십자사, 월드비전, 굿네이버스, 홀트아동복지회 등에",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성전자, 1년 만에 연간 D램 매출 1위 탈환",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67094",
+      "date": "2026-12-19 14:56:02",
+      "desc": "삼성전자가 올해 연간 매출 기준 세계 D램 시장 1위 자리를 되찾을 전망이다. 지난해 4분기부터 D램 분기 매출 1위를 탈환한 데 이어 연간 매출에서도 SK하이닉스를 앞지를 것으로 예상된다. 18일 시장조사업체 카운터포인트리서치는 올해 세계 D램 시장",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "엔비디아 AI칩 중국에 빼돌려…폭스콘 계열사 직원 무더기 구속",
+      "link": "https://www.hankyung.com/article/2026121903517",
+      "date": "Sat, 19 Dec 2026 16:25:34 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
     {
       "source": "EE Times",
       "type": "intl",
