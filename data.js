@@ -1,6 +1,76 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-20T00:28:54.135Z",
+  "fetchedAt": "2026-12-21T00:54:37.176Z",
   "items": [
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261220-TI-01호] 2026년 12월 20일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261220-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-20%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 21 Dec 2026 00:45:02 GMT",
+      "desc": "글로벌 D램 시장 규모 내년 첫 1조달러 돌파하나 (2026년 12월 20일, 한국경제, 안정훈 기자) 원문보기: https://www.hankyung.com/article/2026122013171 [핵심 요약] [1] 내년 글로벌 D램 매출 1조달러",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261220-TE-01호] 2026년 12월 20일 반도체 장비 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261220-te-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-20%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9E%A5%EB%B9%84-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 21 Dec 2026 00:44:40 GMT",
+      "desc": "HBM 미세결함 잡는 '테라헤르츠'가 뜬다 (2026년 12월 20일, 한국경제, 성상훈 기자) 원문보기: https://www.hankyung.com/article/2026122012561 [핵심 요약] [1] 고대역폭메모리 적층 경쟁 심화로 테라헤",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "반도체 하락에 베팅한 초고수들…인버스 사고, 삼전 팔아",
+      "link": "https://www.hankyung.com/article/202612211807i",
+      "date": "Mon, 21 Dec 2026 08:54:21 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "\"2028년까지 메모리 공급 부족 지속…삼전닉스 최선호주\"-KB",
+      "link": "https://www.hankyung.com/article/2026122116686",
+      "date": "Mon, 21 Dec 2026 08:03:05 +0900",
+      "desc": "",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "미국 AI·광통신·반도체 ETF 수익률 '쑥'…자금은 지수형·파킹 상품으로",
+      "link": "https://www.hankyung.com/article/202612189348i",
+      "date": "Mon, 21 Dec 2026 07:31:49 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "CCK솔루션 \"국가지원 GPU로 기술개발해 국고보조금 지켜\"",
+      "link": "https://zdnet.co.kr/view/?no=20261220215820",
+      "date": "Sun, 20 Dec 2026 21:58:20 +0900",
+      "desc": "[지디넷코리아]과학기술정보통신부와 정보통신산업진흥원(NIPA)이 올 한해 추진한 '국가 AI데이터센터 고도화 사업'의 성과보고회가 지난 2일 전남광주특별시 북구 첨단3지구 AI집적단지 내 컨퍼런스홀에서 성황리에 끝났다.이 사업은 국내 AI기업과 대학,",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "세미콘 재팬 2026: 투자와 파트너십에 초점",
+      "link": "https://zdnet.co.kr/view/?no=20261220161003",
+      "date": "Sun, 20 Dec 2026 16:10:03 +0900",
+      "desc": "[지디넷코리아] 드레스덴, 독일, 2026년 12월 20일 /PRNewswire/ -- 독일 작센주가 지난주 일본 도쿄에서 열린 세미콘 재팬(SEMICON Japan) 2026에 참가해 유럽 최대 반도체 산업 중심지로서 매력적인 투자 및 사업 기회를 ",
+      "category": "market",
+      "domain": "business"
+    },
     {
       "source": "ZDNet Korea",
       "type": "kr",
