@@ -1,6 +1,256 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-21T00:54:37.176Z",
+  "fetchedAt": "2026-12-22T03:00:09.780Z",
   "items": [
+    {
+      "source": "삼성 뉴스룸",
+      "type": "corp",
+      "title": "삼성전자 ‘DS온 마음 시네마’ 개최, 반도체 상주 협력사 임직원 가족 6만 명에 영화 선물",
+      "link": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ds%ec%98%a8-%eb%a7%88%ec%9d%8c-%ec%8b%9c%eb%84%a4%eb%a7%88-%ea%b0%9c%ec%b5%9c-%eb%b0%98%eb%8f%84%ec%b2%b4-%ec%83%81%ec%a3%bc-%ed%98%91%eb%a0%a5",
+      "date": "Tue, 22 Dec 2026 10:20:14 +0000",
+      "desc": "삼성전자가 12월 21일부터 23일까지 반도체 상주 협력사 임직원과 가족들을 초청해 함께 영화를 관람하는 ‘DS온 마음 시네마’를 개최한다. 산업 현장에서 삼성전자와 함께 땀 흘려온 상주 협력사 164곳 임직원의 헌신과 노력에 감사하고, 버팀목이 되어",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "美하원도 中 반도체 수출통제법 가결…트럼프 서명만 남아",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67199",
+      "date": "2026-12-22 10:00:45",
+      "desc": "미국 상원에 이어 하원도 중국의 첨단 인공지능(AI) 반도체 확보와 자체 생산을 제한하는 법안을 만장일치로 통과시켰다. 도널드 트럼프 대통령이 서명하면 한국을 비롯한 주요 반도체 장비 생산국에도 미국과 같은 수준의 대중국 수출통제가 요구될 수 있다.2",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "삼성 뉴스룸",
+      "type": "corp",
+      "title": "[CES 2027 혁신상 수상작] LPDDR5X SOCAMM2: 저전력 모바일 메모리 기반 컴팩트 AI 서버용 모듈",
+      "link": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-lpddr5x-socamm2-%ec%a0%80%ec%a0%84%eb%a0%a5-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%a9%94%eb%aa%a8%eb%a6%ac-%ea%b8%b0%eb%b0%98-%ec%bb%b4",
+      "date": "Tue, 22 Dec 2026 09:37:23 +0000",
+      "desc": "앞서 CES 2027 혁신상 인터뷰 1편에서 엣지 AI 디바이스의 가능성을 넓힌 UFS 5.0의 주역들을 만나봤다면, 이번에는 거대한 AI 서버의 성능과 전력 효율을 한 단계 끌어올린 ‘Computer Hardware & Components’ 부문 수",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "美 의회 통과한 'AI칩 수출통제 강화법', 삼전닉스에 미치는 영향은?",
+      "link": "https://www.hankyung.com/article/202612224560i",
+      "date": "Tue, 22 Dec 2026 09:53:39 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261221-TI-01호] 2026년 12월 21일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261221-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-21%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Tue, 22 Dec 2026 00:48:45 GMT",
+      "desc": "\"메모리 수요 여전히 강하다\"…삼성, AI 불확실성에도 HBM 증산 (2026년 12월 21일, 한국경제, 강해령 기자) 원문보기: https://www.hankyung.com/article/2026122136691 [핵심 요약] [1] 평택 및 화성",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "美 대중 반도체 수출규제 강화에…삼전닉스 나란히 약세",
+      "link": "https://www.hankyung.com/article/2026122246096",
+      "date": "Tue, 22 Dec 2026 09:46:53 +0900",
+      "desc": "",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "[개장시황] 美 대중 반도체 수출 통제 여파...코스피 1%대 하락",
+      "link": "https://www.hankyung.com/article/202612224589i",
+      "date": "Tue, 22 Dec 2026 09:40:44 +0900",
+      "desc": "",
+      "category": "market",
+      "domain": "business"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
+      "link": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
+      "date": "Mon, 21 Dec 2026 23:00:00 +0000",
+      "desc": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge ",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Energy-Reliability Tradeoffs In Ultra-Low-Voltage CMOS Circuits For AI Inference (MIT)",
+      "link": "https://semiengineering.com/energy-reliability-tradeoffs-in-ultra-low-voltage-cmos-circuits-for-ai-inference-mit/",
+      "date": "Mon, 21 Dec 2026 18:37:33 +0000",
+      "desc": "Researchers at MIT published a technical paper titled “Energy–reliability tradeoffs at the limits of CMOS voltage scaling.” Abstract Excerpt",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "최원 어보브반도체 대표, 9개월 만에 무보수 벗어났다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67158",
+      "date": "2026-12-21 17:12:47",
+      "desc": "국내 반도체 팹리스 어보브반도체의 최원 대표가 약 9개월 만에 보수를 받을 수 있게 됐다. 어보브반도체는 매년 주주총회에서 이사 보수한도를 승인받던 방식도 바꿨다. 정관에 전체 이사의 보수한도를 명시하고 개별 이사의 보수는 이사회에서 결정하기로 했다.",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "\"삼성전자, 내년 HBM 출하 점유율 40%로 1위 전망\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67157",
+      "date": "2026-12-21 16:49:31",
+      "desc": "삼성전자가 내년 SK하이닉스를 제치고 고대역폭메모리(HBM) 출하량 선두를 차지할 것이라는 전망이 나왔다. 6세대 HBM4 공급이 본격화하면서 삼성전자의 HBM 점유율이 상승하고 있다는 점을 감안한 예측인 것으로 보인다. 21일 시장조사업체 카운터포인",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "U.S. Manufacturing Poised for Growth in 2027 Despite Cost Pressures",
+      "link": "https://www.eetimes.com/u-s-manufacturing-poised-for-growth-in-2027-despite-cost-pressures/",
+      "date": "Mon, 21 Dec 2026 16:19:49 +0000",
+      "desc": "ISM’s annual planning forecast projects 4.7% gains in manufacturing revenue and capital expenditure in 2027, with electronics and industrial",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "The Top 6 Tech Policy Stories of 2026",
+      "link": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+      "date": "Mon, 21 Dec 2026 16:00:02 +0000",
+      "desc": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "China’s Memory-Chip Makers Will Take on the World in 2027",
+      "link": "https://spectrum.ieee.org/chinese-memory-industry",
+      "date": "Mon, 21 Dec 2026 15:00:02 +0000",
+      "desc": "In September, Chinese electronics maker Xiaomi began selling a version of its premium 18 Fold smartphone , which uses an advanced memory fro",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "美, 中HBM 굴기 막는다…TC본더에 하이브리드 본더까지 수출통제 추진",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67119",
+      "date": "2026-12-21 14:44:13",
+      "desc": "미국 상원의 매치법(MATCH Act) 통과로 중국의 고대역폭메모리(HBM) 제조장비 확보에 제동이 걸릴 것으로 보인다. 첨단 열압착(TC) 본더와 하이브리드 본더가 대중국 수출통제 대상에 포함됐다. 삼성전자와 SK하이닉스의 중국 공장은 예외 조항에 ",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Agentic AI in Silicon and Systems Engineering: Multiple Paths, One Ground Truth",
+      "link": "https://www.eetimes.com/agentic-ai-in-silicon-and-systems-engineering-multiple-paths-one-ground-truth/",
+      "date": "Mon, 21 Dec 2026 13:05:07 +0000",
+      "desc": "Agentic AI can accelerate silicon and system engineering, but trusted EDA and physics solvers remain the ground truth. The post Agentic AI i",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67109",
+      "date": "2026-12-21 09:53:20",
+      "desc": "미국 상원이 중국의 첨단 인공지능(AI) 반도체 확보와 자체 생산을 제한하는 법안을 통과시켰다. 제3국을 통한 AI 반도체 우회 수출을 막고 동맹국의 반도체 제조장비 수출통제를 강화하는 것이 골자다.네덜란드 ASML의 액침식 심자외선(DUV) 노광장비",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Five Levels of Agentic AI Autonomy (eBook)",
+      "link": "https://semiengineering.com/five-levels-of-agentic-ai-autonomy/",
+      "date": "Mon, 21 Dec 2026 08:04:59 +0000",
+      "desc": "Prompt, wait, interpret, repeat. What it takes to get engineering AI past Level 3. The post Five Levels of Agentic AI Autonomy (eBook) appea",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Simulating & Optimizing RF Circuits In 3DHI Advanced Packaging",
+      "link": "https://semiengineering.com/simulating-optimizing-rf-circuits-in-3dhi-advanced-packaging/",
+      "date": "Mon, 21 Dec 2026 08:03:22 +0000",
+      "desc": "How co-simulation and co-optimization of ICs, interconnects, and antennas can improve RF performance in advanced packages. The post Simulati",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Agentic Coverage Closure",
+      "link": "https://semiengineering.com/agentic-coverage-closure/",
+      "date": "Mon, 21 Dec 2026 08:02:39 +0000",
+      "desc": "Accelerating functional verification with multi-agent AI. The post Agentic Coverage Closure appeared first on Semiconductor Engineering .",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Limiters To An AI Flow",
+      "link": "https://semiengineering.com/limiters-to-an-ai-flow/",
+      "date": "Mon, 21 Dec 2026 08:01:51 +0000",
+      "desc": "If you just use AI to automate existing tasks, the total gains will be limited. The tasks, and who performs them, need to change. The post L",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Foundry Technologies For AI-Driven Mobile Devices",
+      "link": "https://semiengineering.com/foundry-technologies-for-ai-driven-mobile-devices/",
+      "date": "Mon, 21 Dec 2026 08:01:49 +0000",
+      "desc": "Advanced process and packaging technologies deliver power efficiency, performance, connectivity, and design flexibility for next-generation ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "So Long, And Thanks For All The MIPs",
+      "link": "https://semiengineering.com/so-long-and-thanks-for-all-the-mips/",
+      "date": "Mon, 21 Dec 2026 08:01:39 +0000",
+      "desc": "After spending 45 years as a designer, EDA developer, and more recently journalist, it is time for me to pass the reins to a younger generat",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC",
+      "link": "https://semiengineering.com/coherent-vs-non-coherent-fabrics-choosing-the-right-noc-for-your-soc/",
+      "date": "Mon, 21 Dec 2026 08:01:12 +0000",
+      "desc": "Partitioning on-die transport for modern multi-core SoCs The post Coherent vs. Non-Coherent Fabrics: Choosing The Right NoC For Your SoC app",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Renesas’s Next Software Act: Buying a PLM and Digital Thread Firm",
+      "link": "https://www.eetimes.com/renesass-next-software-act-buying-a-plm-and-digital-thread-firm/",
+      "date": "Mon, 21 Dec 2026 07:01:06 +0000",
+      "desc": "The Japanese chipmaker is taking its software game to the next level after acquiring the PCB design company Altium. The post Renesas’s Next ",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "SPTA TIMES",
       "type": "digest",
