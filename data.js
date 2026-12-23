@@ -1,6 +1,136 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-22T03:00:09.780Z",
+  "fetchedAt": "2026-12-23T01:57:17.014Z",
   "items": [
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 출하 개시",
+      "link": "https://zdnet.co.kr/view/?no=20261223102650",
+      "date": "Wed, 23 Dec 2026 10:29:02 +0900",
+      "desc": "[지디넷코리아]에코프로에이치엔이 글로벌 반도체 기업 마이크론 테크놀로지(마이크론) 대상으로 온실가스 저감용 차세대 촉매인 ‘허니컴’ 촉매 출하를 개시했다.에코프로에이치엔은 충북 진천 초평사업장에서 생산한 허니컴 촉매 초도 물량을 마이크론에 출하했다고 ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Four Giants and a Wedding",
+      "link": "https://www.eetimes.com/four-giants-and-a-wedding/",
+      "date": "Wed, 23 Dec 2026 01:00:00 +0000",
+      "desc": "OpenAI, Anthropic, Synopsys, and Cadence are squeezing AI-EDA startups; defensible data, proofs, and physics may decide winners. The post Fo",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261222-TT-01호] 2026년 12월 22일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261222-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-22%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 23 Dec 2026 00:39:54 GMT",
+      "desc": "삼성, 브로드컴과 사각 패널 만든다 (2026년 12월 22일, 서울경제, 이석진 기자) 원문보기: https://www.sedaily.com/article/20129891?ref=naver [핵심 요약] [1] 브로드컴과 손잡고 AI 칩 첨단패키징 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261222-TI-01호] 2026년 12월 22일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261222-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-22%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 23 Dec 2026 00:39:37 GMT",
+      "desc": "삼성전자, 딥엑스와 파운드리 협업 성공 사례로 게재…5나노 이어 2나노 동맹 (2026년 12월 22일, 조선비즈, 황민규 기자) 원문보기: https://biz.chosun.com/it-science/ict/2026/12/22/UAT5ACO64FBB",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261222-TM-01호] 2026년 12월 22일 반도체 제조 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261222-tm-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-22%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%9C%EC%A1%B0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 23 Dec 2026 00:39:20 GMT",
+      "desc": "사각 패널, 원형 웨이퍼보다 칩 3배 더 얹어…삼성, 기흥에 PLP 생산라인 증설 검토 (2026년 12월 22일, 서울경제, 이석진 기자) 원문보기: https://www.sedaily.com/article/20129960?ref=naver [핵심 ",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261222-TE-01호] 2026년 12월 22일 반도체 장비 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261222-te-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-22%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%9E%A5%EB%B9%84-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 23 Dec 2026 00:38:57 GMT",
+      "desc": "\"지금 주문해도 1년 걸려\"…日 달려간 한국 기업들 '초비상' (2026년 12월 22일, 한국경제, 이광식 기자) 원문보기: https://www.hankyung.com/article/2026122261471 [핵심 요약] [1] 반도체 핵심 장비 ",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "인텔, 中서 AI GPU 200만개 구매 약정 확보... 엔비디아 대체재로 부상",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67262",
+      "date": "2026-12-22 21:37:52",
+      "desc": "인텔이 중국에서 최대 220억달러 규모의 인공지능(AI) 반도체 구매 약정을 확보했다. 엔비디아가 중국 수출용 AI 반도체 공급을 중단한 가운데 인텔이 대체 공급사로 부상한 것으로 풀이된다.22일 로이터통신에 따르면 바이트댄스와 알리바바, 텐센트 등 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "인피니언, 日레조낙과 8인치 SiC 에피택셜 웨이퍼 LTA 체결",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67267",
+      "date": "2026-12-22 21:33:26",
+      "desc": "독일 전력반도체 업체 인피니언이 일본 레조낙과 8인치 실리콘카바이드(SiC) 에피택셜 웨이퍼 장기공급계약(LTA)을 체결했다. 인공지능(AI) 데이터센터용 전력반도체 수요가 확대되면서 8인치 SiC 생산공정 전환을 본격화하고 있다. 인피니언은 21일(",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "젠슨 황 \"내년 AI 인프라, 우주로 확장\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67235",
+      "date": "2026-12-22 17:07:12",
+      "desc": "젠슨 황 엔비디아 최고경영자(CEO)가 임직원들에게 보낸 연말 서한에서 올해 사업 성과와 내년 경영 청사진을 제시했다. 올해 차세대 인공지능(AI) 반도체와 네트워크 제품 양산에 이어 내년에는 모듈형 데이터센터와 우주 컴퓨팅으로 AI 인프라 사업을 확",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "빚내서 코미코에 1500억원 무이자로 넣는 미코…세라믹스 합병 포석인가",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67223",
+      "date": "2026-12-22 16:33:05",
+      "desc": "미코가 외부에서 1500억원을 빌려 자회사 코미코에 무이자로 자금을 지원한다. 코미코가 발행하는 전환사채(CB)를 전량 인수하는 방식이다.미코가 연간 75억원에 달하는 이자 비용을 감수하면서까지 CB를 인수하는 것은 코미코와 미코세라믹스 간 합병에 대",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "아이언디바이스, 화면서 소리 내는 반도체 개발",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67231",
+      "date": "2026-12-22 15:45:04",
+      "desc": "아이언디바이스가 디스플레이 화면을 진동시켜 소리를 내는 '사운드 온 디스플레이'용 반도체를 개발했다. 글로벌 수요처의 성능 검증과 양산 신뢰성 평가까지 마치면서 상용화를 위한 준비를 마쳤다.아이언디바이스는 22일 필름형 세라믹 액츄에이터를 구동하는 고",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Mottronix Taps CEA-Leti to Scale Mott-RAM to 1 Mbit",
+      "link": "https://www.eetimes.com/mottronix-taps-cea-leti-to-scale-mott-ram-to-1-mbit/",
+      "date": "Tue, 22 Dec 2026 14:14:32 +0000",
+      "desc": "Mottronix is positioning its low-power Mott-RAM for in-memory computing at the edge rather than the data center. The post Mottronix Taps CEA",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "보스반도체, 반도체 인력 양성 공로로 중기부 장관 표창",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67207",
+      "date": "2026-12-22 13:21:25",
+      "desc": "보스반도체가 반도체 전문인력 양성과 산학 공동 연구개발 공로를 인정받아 중소벤처기업부 장관 표창을 받았다.보스반도체는 지난 18일 경기지방중소벤처기업청이 주관한 '2026년 산학연협력 유공 포상'에서 중기부 장관 표창을 받았다고 22일 밝혔다.보스반도",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "삼성 뉴스룸",
       "type": "corp",
@@ -28,6 +158,106 @@ window.NEWS_DATA = {
       "link": "https://news.samsung.com/kr/ces-2027-%ed%98%81%ec%8b%a0%ec%83%81-%ec%88%98%ec%83%81%ec%9e%91-lpddr5x-socamm2-%ec%a0%80%ec%a0%84%eb%a0%a5-%eb%aa%a8%eb%b0%94%ec%9d%bc-%eb%a9%94%eb%aa%a8%eb%a6%ac-%ea%b8%b0%eb%b0%98-%ec%bb%b4",
       "date": "Tue, 22 Dec 2026 09:37:23 +0000",
       "desc": "앞서 CES 2027 혁신상 인터뷰 1편에서 엣지 AI 디바이스의 가능성을 넓힌 UFS 5.0의 주역들을 만나봤다면, 이번에는 거대한 AI 서버의 성능과 전력 효율을 한 단계 끌어올린 ‘Computer Hardware & Components’ 부문 수",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "PCIM Asia New Delhi: AI Data Centers Spur Changes in Rack-Level and GPU Power Delivery",
+      "link": "https://www.eetimes.com/pcim-asia-new-delhi-ai-data-centers-spur-changes-in-rack-level-and-gpu-power-delivery/",
+      "date": "Tue, 22 Dec 2026 08:55:46 +0000",
+      "desc": "Infineon's Gerald Deboy explains how AI data centers are shifting from 48 V to 800 V DC and pushing power delivery closer to GPUs as rack lo",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "삼성전자 하반기 성과급 희비…메모리 100%, 가전 12.5%",
+      "link": "https://www.etnews.com/20261222000425",
+      "date": "Tue, 22 Dec 2026 17:20:33 +0900",
+      "desc": "삼성전자 반도체 사업을 담당하는 디바이스솔루션(DS) 부문 메모리사업부가 올해 하반기 월 기본급의 100%를 성과급으로 받는다. 반면 스마트폰과 TV, 생활가전 등 디바이스경험(DX) 부문은 실적 부진과 원가 부담 등의 영향으로 지급률이 크게 낮아졌다",
+      "category": "labor",
+      "domain": "business"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Monotonic Machine Learning Improves Full-Chip Inverse Lithography",
+      "link": "https://semiengineering.com/monotonic-machine-learning-improves-full-chip-inverse-lithography/",
+      "date": "Tue, 22 Dec 2026 08:08:11 +0000",
+      "desc": "Replace rule tables for better wafer uniformity. The post Monotonic Machine Learning Improves Full-Chip Inverse Lithography appeared first o",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "2026 In Review: Faster Design, Harder To Trust",
+      "link": "https://semiengineering.com/2026-in-review-faster-design-harder-to-trust/",
+      "date": "Tue, 22 Dec 2026 08:05:24 +0000",
+      "desc": "Multiphysics and AI-powered tools made it easier to design and build chips, but it required more formal verification and a deeper focus on s",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "A Link Is Not Architecture",
+      "link": "https://semiengineering.com/a-link-is-not-architecture/",
+      "date": "Tue, 22 Dec 2026 08:05:01 +0000",
+      "desc": "Why multi-die systems need more than die-to-die connectivity. The post A Link Is Not Architecture appeared first on Semiconductor Engineerin",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Can AI Capture Chip Design Expertise?",
+      "link": "https://semiengineering.com/can-ai-capture-chip-design-expertise/",
+      "date": "Tue, 22 Dec 2026 08:03:10 +0000",
+      "desc": "AI offers tremendous optimization potential, both in terms of finished product and time to market, but can it replace experts? The post Can ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "AI Interconnect: Scale-Up Vs. Scale-Out Explained",
+      "link": "https://semiengineering.com/ai-interconnect-scale-up-vs-scale-out-explained/",
+      "date": "Tue, 22 Dec 2026 08:02:23 +0000",
+      "desc": "Communication between agents is not necessarily what drives the most demanding accelerator interconnect requirements. The post AI Interconne",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Designing Quieter Ships With Acoustic Simulation Software",
+      "link": "https://semiengineering.com/designing-quieter-ships-with-acoustic-simulation-software/",
+      "date": "Tue, 22 Dec 2026 08:01:14 +0000",
+      "desc": "No single computational method can resolve the full frequency spectrum of marine acoustics, so a hybrid of deterministic and statistical met",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Physics Matters More In AI-Driven EDA",
+      "link": "https://semiengineering.com/physics-matters-more-in-ai-driven-eda/",
+      "date": "Tue, 22 Dec 2026 08:01:08 +0000",
+      "desc": "As AI accelerates design generation, evaluating the physical viability of designs becomes increasingly critical. The post Physics Matters Mo",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "[ET톡] AI 호황의 그늘",
+      "link": "https://www.etnews.com/20261222000231",
+      "date": "Tue, 22 Dec 2026 13:20:55 +0900",
+      "desc": "인공지능(AI) 열풍이 PC 가격을 끌어올리고 있다. HP와 레노버는 이달 중순 북미 시장에서 PC 가격을 인상했다. 양사 모두 올해 여러 차례 PC 가격을 올렸지만, 추가 인상을 피하지 못했다. 원인은 메모리 반도체를 비롯한 핵심 부품 가격 상승이다",
       "category": "memory",
       "domain": "tech"
     },
@@ -77,7 +307,7 @@ window.NEWS_DATA = {
       "title": "U.S.-Canada Semiconductor Corridor Adds Members as Cross-Border Push Meets Tariff Headwinds",
       "link": "https://www.eetimes.com/u-s-canada-semiconductor-corridor-adds-members-as-cross-border-push-meets-tariff-headwinds/",
       "date": "Mon, 21 Dec 2026 23:00:00 +0000",
-      "desc": "Twelve new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledge ",
+      "desc": "Thirteen new signatories bring the Northeast Semiconductor Manufacturing Corridor to 27 organizations, as state and provincial leaders pledg",
       "category": "policy",
       "domain": "business"
     },
@@ -667,7 +897,7 @@ window.NEWS_DATA = {
       "title": "The Backside of Future Chips Will Do More Than Deliver Power",
       "link": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
       "date": "Thu, 17 Dec 2026 19:26:05 +0000",
-      "desc": "Today’s chips are getting congested. So why not flip the wafer over, and double the available area? This week at the IEEE International Elec",
+      "desc": "Today’s chips are getting congested. So why not flip the wafer over and double the available area? This week at the IEEE International Elect",
       "category": "etc",
       "domain": "etc"
     },
