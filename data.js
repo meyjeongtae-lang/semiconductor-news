@@ -1,6 +1,166 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-23T01:57:17.014Z",
+  "fetchedAt": "2026-12-24T02:15:25.536Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "구미에 5000억 반도체 파운드리 짓는다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67346",
+      "date": "2026-12-24 09:26:32",
+      "desc": "전력반도체 기업 KEC가 경상북도, 구미시와 최대 5000억원 규모의 비메모리반도체 파운드리(위탁생산시설)를 구축한다. 기존 생산라인을 8인치로 전환하고 신규 라인 2개를 구축한다.구미시는 23일 경상북도, KEC, 지역활성화투자개발원과 비메모리반도체",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "“새해 AI 인프라 수주株 강세”…GS건설·삼성E&A 등 건설업 주목",
+      "link": "https://www.hankyung.com/article/202612240157i",
+      "date": "Thu, 24 Dec 2026 10:28:04 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "정부 GPU 새해 2월 말 배분…활용 효율도 높인다",
+      "link": "https://zdnet.co.kr/view/?no=20261224095831",
+      "date": "Thu, 24 Dec 2026 10:12:22 +0900",
+      "desc": "[지디넷코리아]정부가 인공지능(AI) 개발에 필요한 첨단 그래픽처리장치(GPU)를 새해 2월 말께 배분하는 방안을 추진한다. 최근 엔비디아 B300 GPU 시범 운영을 마친 데 이어 정기 공모를 통해 공급을 확대하고 활용률이 낮은 자원을 회수·재배분하",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "SK하이닉스, AI·반도체펀드에 13.4조 출자…자금운용 다각화",
+      "link": "https://zdnet.co.kr/view/?no=20261224094010",
+      "date": "Thu, 24 Dec 2026 09:46:13 +0900",
+      "desc": "[지디넷코리아]SK하이닉스가 새해 인공지능(AI)·반도체 펀드에 13조 4000억원(100억 달러)을 출자한다. AI 생태계 전반의 유망 기업에 분산투자해 중장기 투자기회를 확보하고, 보유 자금의 운용 효율을 높이겠다는 전략이다. SK하이닉스는 AI ",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "현대제철 'H ONE' 용접 H형강 출하…AI DC·반도체 팹 공략",
+      "link": "https://www.hankyung.com/article/202612249871i",
+      "date": "Thu, 24 Dec 2026 09:42:07 +0900",
+      "desc": "",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261223-TI-01호] 2026년 12월 23일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261223-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-23%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 24 Dec 2026 00:25:07 GMT",
+      "desc": "삼성전자, 글로벌 전략회의 돌입…HBM 증산·비메모리 경쟁력 강화에 방점 (2026년 12월 23일, 아주경제, 조성준 기자) 원문보기: https://www.ajunews.com/view/20261223133426300 [핵심 요약] [1] 하반기 ",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261223-TM-01호] 2026년 12월 23일 반도체 제조 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261223-tm-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-23%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%A0%9C%EC%A1%B0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 24 Dec 2026 00:24:42 GMT",
+      "desc": "삼성 파운드리, '1.4나노 원팀' 꾸렸다 (2026년 12월 23일, 한국경제, 강해령 기자) 원문보기: https://www.hankyung.com/article/2026122387591 [핵심 요약] [1] 반도체연구소와 양산 조직 연합해 일점 ",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Siemens Targets Chipmakers’ Homegrown Verification Burden with Breker Deal",
+      "link": "https://www.eetimes.com/siemens-targets-chipmakers-homegrown-verification-burden-with-breker-deal/",
+      "date": "Wed, 23 Dec 2026 23:00:00 +0000",
+      "desc": "As SoC interactions overwhelm internal test infrastructure, Siemens sees an opportunity to turn specialist expertise into reusable verificat",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "ADEPT FV in the AI Era: Who Checks the Proof Statement?",
+      "link": "https://semiengineering.com/adept-fv-in-the-ai-era-who-checks-the-proof-statement/",
+      "date": "Wed, 23 Dec 2026 16:04:32 +0000",
+      "desc": "AI can now write properties, models and proof scripts. A holistic formal flow has to say where the engineer’s judgement still decides. The p",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "글로벌테크놀로지, 車 스마트글래스용 초소형 패키지 개발",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67293",
+      "date": "2026-12-23 14:29:48",
+      "desc": "글로벌테크놀로지가 차량 유리에 주행 정보 등을 표시하는 스마트글래스용 초소형 패키지를 개발하고 있다. 광원과 구동 집적회로(IC)를 하나로 묶어 광원 간격을 기존 제품의 4분의 1 수준으로 줄였고 투명도는 약 70%를 확보했다.글로벌테크놀로지는 23일",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "S&P, 엔비디아 신용등급 'AA-'로 하향",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67307",
+      "date": "2026-12-23 14:23:40",
+      "desc": "국제신용평가사 스탠더드앤드푸어스(S&P)가 엔비디아의 신용등급을 한 단계 낮췄다. 인공지능(AI) 반도체 시장에서의 경쟁력과 재무 건전성은 여전히 높지만 수출통제 위반 의혹과 내부통제 부실이 향후 사업에 악영향을 미칠 수 있다고 판단했다.S&P는 22",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "파네시아, AMD와 CXL 메모리 확장 협력",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67286",
+      "date": "2026-12-23 14:22:48",
+      "desc": "파네시아가 AMD와 여러 서버 랙이 하나의 대용량 메모리를 공유할 수 있는 인공지능(AI) 데이터센터 기술을 개발한다.파네시아는 자체 개발한 'PCIe 6.4-CXL 3.2 퓨전 스위치'와 AMD의 EPYC 서버 프로세서를 연계하는 협력 방안을 모색한",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Canada’s FABrIC Funding Pushes Projects from Prototype to Production",
+      "link": "https://www.eetimes.com/canada-fabric-funding-pushes-projects-from-prototype-to-production/",
+      "date": "Wed, 23 Dec 2026 13:00:00 +0000",
+      "desc": "Canadian semiconductor companies are leveraging federal funding to cut power at the edge and expand nanoscale fabrication. The post Canada’s",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Monotonic Machine Learning For Semiconductor Mask Synthesis",
+      "link": "https://semiengineering.com/monotonic-machine-learning-for-semiconductor-mask-synthesis/",
+      "date": "Wed, 23 Dec 2026 08:01:51 +0000",
+      "desc": "Accelerating inverse lithography and curvilinear retargeting at advanced nodes. The post Monotonic Machine Learning For Semiconductor Mask S",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Chip Industry Technical Paper Roundup: Dec. 23",
+      "link": "https://semiengineering.com/chip-industry-technical-paper-roundup-dec-23-2/",
+      "date": "Wed, 23 Dec 2026 08:01:46 +0000",
+      "desc": "Ultra-low-voltage CMOS for AI inference; M3D perovskite optoelectronics; yield-aware hybrid bonded chiplets; agentic AI for fab root cause a",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Blog Review: Dec. 23",
+      "link": "https://semiengineering.com/blog-review-dec-23-2/",
+      "date": "Wed, 23 Dec 2026 08:01:00 +0000",
+      "desc": "Curvilinear mask checks; die-to-die connectivity; AI agent autonomy; open chiplets; post-quantum migration; standards. The post Blog Review:",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "ZDNet Korea",
       "type": "kr",
