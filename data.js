@@ -1,6 +1,136 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-24T02:15:25.536Z",
+  "fetchedAt": "2026-12-25T02:09:51.217Z",
   "items": [
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "AI가 바꾼 개발 생태계, 침체 벗어난 PC·콘솔 시장…K-게임 반등 기대",
+      "link": "https://zdnet.co.kr/view/?no=20261223161012",
+      "date": "Fri, 25 Dec 2026 09:04:37 +0900",
+      "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택",
+      "link": "https://www.hankyung.com/article/202612241223i",
+      "date": "Fri, 25 Dec 2026 09:04:02 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "해킹 쇼크 딛고 새해 'AI 금융' 원년맞는다",
+      "link": "https://zdnet.co.kr/view/?no=20261221101825",
+      "date": "Fri, 25 Dec 2026 08:58:42 +0900",
+      "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "美 자사주 매입 1600조 '사상 최대' 전망…빅테크 줄고 반도체 늘어",
+      "link": "https://www.hankyung.com/article/202612241526i",
+      "date": "Fri, 25 Dec 2026 08:30:01 +0900",
+      "desc": "",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "트럼프 \"수출통제법 서명\"…반도체 주춤했지만, 산타 랠리는 지속 [김현석의 월스트리트나우]",
+      "link": "https://www.hankyung.com/article/202612251783i",
+      "date": "Fri, 25 Dec 2026 07:41:21 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "'산타랠리' 기대감 커진 美 증시…반도체주는 나홀로 약세 [뉴욕증시 브리핑]",
+      "link": "https://www.hankyung.com/article/2026122517667",
+      "date": "Fri, 25 Dec 2026 07:22:53 +0900",
+      "desc": "",
+      "category": "market",
+      "domain": "business"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "TSMC, 4분기 파운드리 성장 독식",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67398",
+      "date": "2026-12-24 19:58:24",
+      "desc": "인공지능(AI) 반도체 수요 증가로 글로벌 파운드리(반도체 위탁생산) 시장이 성장하고 있지만 대만 TSMC의 독주 체제는 더욱 굳어지고 있다. 올해 3분기 TSMC가 순수 파운드리 시장 매출의 75%를 차지했다. 4분기에는 순수 파운드리 시장 매출 증",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "산타랠리 기대감…트럼프 \"수출 규제 법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+      "link": "https://www.hankyung.com/article/202612251685i",
+      "date": "Fri, 25 Dec 2026 03:20:59 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "What Do You Want to Build This Holiday?",
+      "link": "https://www.eetimes.com/what-do-you-want-to-build-this-holiday/",
+      "date": "Thu, 24 Dec 2026 17:16:22 +0000",
+      "desc": "This holiday, hands-on building—from LEGO to Raspberry Pi—keeps AI-era engineering instincts sharp. The post What Do You Want to Build This ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성, 엑시노스 2700 칩 배치 바꿔 열 잡았다",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67394",
+      "date": "2026-12-24 16:02:52",
+      "desc": "삼성전자가 2세대 2나노(nm) 공정을 적용한 차세대 모바일 애플리케이션프로세서(AP) '엑시노스 2700'의 세부 사양을 공개했다. AP와 D램의 배치 구조를 변경해 방열 성능을 개선하고 인공지능(AI) 연산 성능과 전력 효율을 높였다.24일 삼성전",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "해치텍, 국내 메모리 업체에 eSSD용 온도센서 공급",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67380",
+      "date": "2026-12-24 13:42:52",
+      "desc": "해치텍이 국내 메모리 반도체 기업에 기업용 솔리드스테이트드라이브(eSSD)용 온도센서를 공급했다. 해치텍은 24일 국내 메모리 반도체 기업에 디지털 온도센서 IC 'MXH1321'을 납품했다고 밝혔다. SSD 내부 온도를 실시간으로 측정해 발열을 관리",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67378",
+      "date": "2026-12-24 12:50:56",
+      "desc": "삼성전기가 개발한 반도체용 유리기판이 미국 브로드컴의 초기 신뢰성 평가를 통과한 것으로 24일 확인됐다.실제 인공지능(AI) 반도체 칩과 수동부품을 실장한 패키지 완제품 상태에서 성능과 전기적 특성, 내구성 등을 검증받은 것으로 전해졌다. 반도체 패키",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Spain’s Tech Investment Chief Outlines a Photonics Strategy",
+      "link": "https://www.eetimes.com/spains-tech-investment-chief-outlines-a-photonics-strategy/",
+      "date": "Thu, 24 Dec 2026 12:05:53 +0000",
+      "desc": "SETT general director Javier Ponce outlined Spain’s semiconductor strategy, emphasizing integrating its photonics capabilities with microele",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -10,6 +140,26 @@ window.NEWS_DATA = {
       "desc": "전력반도체 기업 KEC가 경상북도, 구미시와 최대 5000억원 규모의 비메모리반도체 파운드리(위탁생산시설)를 구축한다. 기존 생산라인을 8인치로 전환하고 신규 라인 2개를 구축한다.구미시는 23일 경상북도, KEC, 지역활성화투자개발원과 비메모리반도체",
       "category": "memory",
       "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261224-TI-01호] 2026년 12월 24일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261224-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-24%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 24 Dec 2026 08:28:44 GMT",
+      "desc": "중국서 29조 따냈다…‘엔비디아 공백’ 파고든 인텔 (2026년 12월 24일, 중앙일보, 김경미 기자) 원문보기: https://www.joongang.co.kr/article/25490346 [핵심 요약] [1] 중국 빅테크의 인텔 신형 AI 가속",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261224-TT-01호] 2026년 12월 24일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261224-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-24%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 24 Dec 2026 08:27:34 GMT",
+      "desc": "오픈AI 'GPT-에이다' 등장에…국내 반도체 설계 생태계 지각변동 예고 (2026년 12월 24일, 뉴시스, 염준호 기자) 원문보기: https://www.newsis.com/view/NISX20261223_0003920759 [핵심 요약] [1] ",
+      "category": "etc",
+      "domain": "etc"
     },
     {
       "source": "한국경제",
