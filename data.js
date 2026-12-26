@@ -1,6 +1,56 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-25T02:09:51.217Z",
+  "fetchedAt": "2026-12-26T02:01:38.083Z",
   "items": [
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "AI 호황의 그늘…GPU 빌려주던 기업까지 자금난",
+      "link": "https://www.hankyung.com/article/202612262824i",
+      "date": "Sat, 26 Dec 2026 07:48:40 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "\"삼성전자, 새해 HBM 매출 1위\"",
+      "link": "https://zdnet.co.kr/view/?no=20261225180934",
+      "date": "Fri, 25 Dec 2026 18:15:03 +0900",
+      "desc": "[지디넷코리아]삼성전자가 새해 SK하이닉스를 제치고 고대역폭메모리(HBM) 매출 1위를 차지할 것이란 전망이 나왔다. 며칠 전에는 삼성전자가 새해 HBM 출하량 1위에 오를 것이란 전망이 나왔다.시장조사업체 트렌드포스가 24일(현지시간) 제시한 새해 ",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
+      "link": "https://zdnet.co.kr/view/?no=20261225114854",
+      "date": "Fri, 25 Dec 2026 12:32:27 +0900",
+      "desc": "[지디넷코리아]도널드 트럼프 미국 대통령이 최근 미 상·하원을 통과한 수출통제 강화 법안 발효를 위해 조만간 서명할 것이라고 밝혔다. 단, 수출을 허용할 반도체 종류는 대통령 재량권으로 직접 결정할 전망이다.미국 상원과 하원은 각각 20일과 21일(현",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
+      "link": "https://zdnet.co.kr/view/?no=20261224223949",
+      "date": "Fri, 25 Dec 2026 12:24:31 +0900",
+      "desc": "[지디넷코리아]한국이 글로벌 산업 인공지능(AI) 시장을 선도할 무기는 이미 반도체 공장과 조선소에 있다는 진단이 나왔다.제이 앨러다이스 옥타브 최고제품책임자(CPO)는 최근 지디넷코리아와 인터뷰에서 산업 AI 시장에서는 모델 성능보다 제조 현장에서 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+      "link": "https://zdnet.co.kr/view/?no=20261225113221",
+      "date": "Fri, 25 Dec 2026 12:21:24 +0900",
+      "desc": "[지디넷코리아]싱가포르 법무장관실(AGC)이 엔비디아 GPU의 중국 우회수출 의혹을 받고 있는 데이터센터 기업 '메가스피드 인터내셔널'을 오는 28일 형사 기소할 예정이다.24일(현지시간) 채널뉴스아시아(CNA) 등 싱가포르 언론에 따르면, 싱가포르 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
     {
       "source": "ZDNet Korea",
       "type": "kr",
