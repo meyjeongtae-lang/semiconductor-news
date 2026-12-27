@@ -1,6 +1,76 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-26T02:01:38.083Z",
+  "fetchedAt": "2026-12-27T01:10:29.822Z",
   "items": [
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "AI 시대 한국은 무엇으로 먹고살까…3대 메가프로젝트에 담긴 승부수",
+      "link": "https://zdnet.co.kr/view/?no=20261224225112",
+      "date": "Sun, 27 Dec 2026 09:41:02 +0900",
+      "desc": "[지디넷코리아]인공지능(AI) 시대에도 한국은 반도체로 먹고살 수 있을까.글로벌 AI 개발 경쟁이 치열해지면서 한국 반도체 산업은 호황을 맞았다. AI 학습과 추론에 필요한 고대역폭메모리(HBM) 수요가 급증하면서 지난해 한국 전체 수출에서 반도체가 ",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "[AI 고속도로] 엔비디아는 GPU 임대, 美는 수출통제…韓 AI 업계 촉각",
+      "link": "https://zdnet.co.kr/view/?no=20261226093239",
+      "date": "Sun, 27 Dec 2026 09:31:58 +0900",
+      "desc": "[지디넷코리아]인공지능(AI) 반도체 시장에서 그래픽처리장치(GPU)를 확보하고 운영하는 방식에 변화가 예고되고 있다. 엔비디아가 차세대 GPU를 판매하는 대신 임대하는 사업 모델을 추진하는 가운데 미국도 첨단 반도체 수출통제 강화에 속도를 내면서다.",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "에이전트·커머스로 맞붙는 네이버·카카오…청소년 SNS 규제도 탄력",
+      "link": "https://zdnet.co.kr/view/?no=20261224160524",
+      "date": "Sun, 27 Dec 2026 09:19:33 +0900",
+      "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "\"엔비디아 GPU 서버, 전자폐기물로 위장해 중국 반입\"",
+      "link": "https://zdnet.co.kr/view/?no=20261226204042",
+      "date": "Sun, 27 Dec 2026 09:04:41 +0900",
+      "desc": "[지디넷코리아]엔비디아 GPU 등을 탑재한 서버 제품이 해외 데이터센터에서 불용·폐기 처리된 뒤 전자폐기물로 위장해 중국으로 반출되고 있다는 주장이 나왔다. 디인포메이션이 24일(현지시간) 이같이 보도했다.디인포메이션은 엔비디아 서버의 중국 밀수출에 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "SK하이닉스, 차세대 'HBM4E' 양산 돌입",
+      "link": "https://zdnet.co.kr/view/?no=20261227085913",
+      "date": "Sun, 27 Dec 2026 09:02:08 +0900",
+      "desc": "[지디넷코리아]SK하이닉스가 차세대 인공지능(AI)용 초고성능 D램 신제품인 ‘HBM4E’ 개발을 완료하고 조기 양산에 돌입한다. 고객 수요가 집중되는 8단 32GB(기가바이트) 제품을 선제적으로 양산해 글로벌 빅테크 공급을 확대한다는 전략이다.SK하",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란",
+      "link": "https://zdnet.co.kr/view/?no=20261226153941",
+      "date": "Sun, 27 Dec 2026 08:00:02 +0900",
+      "desc": "[지디넷코리아]미국 인공지능(AI) 반도체 기업 세레브라스(Cerebras)가 주력 칩의 실제 수명을 축소·은폐했다는 혐의로 집단소송을 당했다. IT 매체 탐스하드웨어는 세레브라스 투자자가 미국 캘리포니아 북부 연방법원에 집단소송을 제기했다고 25일(",
+      "category": "legal",
+      "domain": "business"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "Power-Hungry Data Centers Welcome Analog Chips in 2027",
+      "link": "https://spectrum.ieee.org/analog-ai-chips",
+      "date": "Sat, 26 Dec 2026 15:00:02 +0000",
+      "desc": "In 2027, chipmaker Mythic AI will launch Vanguard , a data-processing device designed for the hefty workloads of large language models. AI a",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "한국경제",
       "type": "kr",
