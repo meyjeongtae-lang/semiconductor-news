@@ -1,6 +1,26 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-27T01:10:29.822Z",
+  "fetchedAt": "2026-12-28T01:56:47.247Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+      "date": "2026-12-27 12:44:20",
+      "desc": "SK하이닉스가 7세대 고대역폭메모리(HBM)인 HBM4E 개발을 완료하고 당초 계획보다 일찍 양산에 돌입했다고 밝혔다. 12단보다 8단 제품이 먼저다. 경쟁사인 삼성전자를 의식한 듯 기술적 우위도 구체적으로 강조했다.SK하이닉스는 27일 HBM4E 개",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제 20261227-AI-01호] 2026년 12월 4주차 글로벌 반도체산업 관련 기사 분석",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C-20261227-ai-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-4%EC%A3%BC%EC%B0%A8-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EA%B8%B0%EC%82%AC-%EB%B6%84%EC%84%9D",
+      "date": "Sun, 27 Dec 2026 02:01:49 GMT",
+      "desc": "AI 반도체 패권 경쟁의 새로운 국면: 메모리 증설, 턴키 공급, 첨단패키징 그리고 반도체 수출통제의 충돌 글쓴이: 이종욱 2026년 12월 4주차 글로벌 반도체산업의 핵심 흐름은 AI 반도체 시장의 성장에 대한 확신과 기술·공급망을 둘러싼 불확실성이",
+      "category": "memory",
+      "domain": "tech"
+    },
     {
       "source": "ZDNet Korea",
       "type": "kr",
@@ -48,6 +68,16 @@ window.NEWS_DATA = {
       "link": "https://zdnet.co.kr/view/?no=20261227085913",
       "date": "Sun, 27 Dec 2026 09:02:08 +0900",
       "desc": "[지디넷코리아]SK하이닉스가 차세대 인공지능(AI)용 초고성능 D램 신제품인 ‘HBM4E’ 개발을 완료하고 조기 양산에 돌입한다. 고객 수요가 집중되는 8단 32GB(기가바이트) 제품을 선제적으로 양산해 글로벌 빅테크 공급을 확대한다는 전략이다.SK하",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SK하이닉스 뉴스룸",
+      "type": "corp",
+      "title": "SK하이닉스, ‘HBM4E’ 개발 완료하고 양산 개시",
+      "link": "https://news.skhynix.co.kr/mass-production-hbm4e/",
+      "date": "Sat, 26 Dec 2026 23:30:10 +0000",
+      "desc": "▪ 고객 수요 변화 선제적 대응 위해 32Gb 기반 HBM4E 8단 제품 조기 양산 ▪ 핀당 16Gbps 이상 업계 최고 속도 구현, 전력 효율 20% 이상 개선 ▪ 1c D램 · 12나노 베이스 다이 · 어드밴스드 MR-MUF 최적 조합… 성능 출처",
       "category": "memory",
       "domain": "tech"
     },
