@@ -1,6 +1,226 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-28T01:56:47.247Z",
+  "fetchedAt": "2026-12-29T04:07:24.037Z",
   "items": [
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "손경식 경총 회장 \"반도체 호황 안주할 때 아냐…노동시장 규제 풀어야\"",
+      "link": "https://zdnet.co.kr/view/?no=20261229111359",
+      "date": "Tue, 29 Dec 2026 12:00:07 +0900",
+      "desc": "[지디넷코리아]손경식 한국경영자총협회 회장이 일률적인 법정 정년 연장과 영업이익 연동 성과급 요구 확산에 우려를 표하며 노동시장 규제 완화와 노사관계 제도 개선을 촉구했다.손 회장은 29일 새해 신년사에서 \"높은 임금 연공성과 고용 경직성을 그대로 둔",
+      "category": "labor",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "윤진식 무협 회장 \"AI 대전환, 한국 무역에 또 한 번 도약 기회\"",
+      "link": "https://zdnet.co.kr/view/?no=20261228222947",
+      "date": "Tue, 29 Dec 2026 12:00:04 +0900",
+      "desc": "[지디넷코리아]윤진식 한국무역협회 회장이 인공지능(AI) 산업 확산으로 반도체에 이어 전력기기와 에너지 설비 등으로 수출 성장 동력이 확대될 것으로 전망했다.윤 회장은 29일 공개한 새해 신년사에서 \"올해는 세계 경제와 교역이 다소 활기를 띠면서 우리",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "\"정년만 늘렸다간…\" 반도체 호황 속 '뼈있는 쓴소리'",
+      "link": "https://www.hankyung.com/article/202612298136g",
+      "date": "Tue, 29 Dec 2026 12:00:03 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "\"HBM 수요 35배\" 대박 전망…삼전닉스, 내년 승부처는?",
+      "link": "https://www.hankyung.com/article/202612298051g",
+      "date": "Tue, 29 Dec 2026 11:18:50 +0900",
+      "desc": "",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "미국이 AI칩 조이자 희토류주 19% 급등…몸값 높아진 자석 [오기자의 미주ㅊㅊ]",
+      "link": "https://www.hankyung.com/article/202612297710i",
+      "date": "Tue, 29 Dec 2026 10:24:00 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "엔비디아, AI칩 검사조직 개편…복잡해진 GPU 품질 검증 강화",
+      "link": "https://www.hankyung.com/article/202612297862i",
+      "date": "Tue, 29 Dec 2026 10:20:56 +0900",
+      "desc": "",
+      "category": "security",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261228-TI-01호] 2026년 12월 28일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261228-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-28%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Tue, 29 Dec 2026 00:41:43 GMT",
+      "desc": "美 반도체 수출통제법 발효 초읽기...삼성·SK, 새해부터 中 공장 '설비 족쇄 (2026년 12월 28일, 아주경제, 김나윤 기자) 원문보기: https://www.ajunews.com/view/20261228151852213 [핵심 요약] [1] ",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261228-TT-01호] 2026년 12월 28일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261228-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-28%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Tue, 29 Dec 2026 00:41:09 GMT",
+      "desc": "삼성전자, 차세대 이미지센서 '아이소셀 HPU' 공개…中비보 첫 적용 유력 (2026년 12월 28일, 지디넷코리아, 장경윤 기자) 원문보기: https://zdnet.co.kr/view/?no=20261228141939 [핵심 요약] [1] 삼성전자",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "AI-Enabled Digital Twin For Atomic Layer Deposition Process Monitoring (Purdue et al.)",
+      "link": "https://semiengineering.com/ai-enabled-digital-twin-for-atomic-layer-deposition-process-monitoring-purdue-et-al/",
+      "date": "Mon, 28 Dec 2026 22:41:38 +0000",
+      "desc": "A new technical paper titled “ALDTwin &#8211; A Hybrid Physics-Based and Data-Driven Digital Twin of Atomic Layer Deposition Process for Sem",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Improving LLM Serving Performance On Chiplet-Based GPUs (UW-Madison, UC Davis)",
+      "link": "https://semiengineering.com/improving-llm-serving-performance-on-chiplet-based-gpus-uw-madison-uc-davis/",
+      "date": "Mon, 28 Dec 2026 22:32:18 +0000",
+      "desc": "A new technical paper titled “Characterizing and Optimizing LLM Serving on Chiplet GPUs” was published by researchers at University of Wisco",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Quantifying Copper Grain Intermixing For Hybrid Bonding Using Image-Based Metrology (Lam Research)",
+      "link": "https://semiengineering.com/quantifying-copper-grain-intermixing-for-hybrid-bonding-using-image-based-metrology-lam-research/",
+      "date": "Mon, 28 Dec 2026 22:22:59 +0000",
+      "desc": "A new technical paper titled “Cu–Cu Grain Intermixing Quantification for Hybrid Bonding Applications” was published by researchers at Lam Re",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Detecting Cache Side-Channel Leakage Through Microarchitectural Modeling (UCLA)",
+      "link": "https://semiengineering.com/detecting-cache-side-channel-leakage-through-microarchitectural-modeling-ucla/",
+      "date": "Mon, 28 Dec 2026 22:16:42 +0000",
+      "desc": "A new technical paper titled “CMACS: Concrete Microarchitecture-Aware Cache Side-Channel Analysis Framework” was published by researchers at",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Balancing Compute And Memory Demands For Efficient LLM Decoding (Duke, Meta)",
+      "link": "https://semiengineering.com/balancing-compute-and-memory-demands-for-efficient-llm-decoding-duke-meta/",
+      "date": "Mon, 28 Dec 2026 22:08:54 +0000",
+      "desc": "A new technical paper titled “Duet: Harmonizing Compute and Memory Demands for LLM Decoding” was published by researchers at Duke University",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Improving Coverage Closure In Functional Verification Using Reinforcement Learning (USC)",
+      "link": "https://semiengineering.com/improving-coverage-closure-in-functional-verification-using-reinforcement-learning-usc/",
+      "date": "Mon, 28 Dec 2026 21:56:34 +0000",
+      "desc": "A new technical paper titled “StimForge: Branched Simulator-in-the-Loop Reinforcement Learning for Coverage Closure” was published by resear",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Variable-Granularity HBM For More Efficient LLM Decoding (SNU)",
+      "link": "https://semiengineering.com/variable-granularity-hbm-for-more-efficient-llm-decoding-snu/",
+      "date": "Mon, 28 Dec 2026 21:46:35 +0000",
+      "desc": "A new technical paper titled “VG-HBM: A Variable-Granularity High Bandwidth Memory for Heterogeneous Spatial Locality” was published by rese",
+      "category": "research",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "우노실리콘, 스케일업 팁스 선정…산업용 센서 MCU 시장 진출",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67471",
+      "date": "2026-12-28 17:06:22",
+      "desc": "반도체 디자인하우스 우노실리콘이 정부 연구개발(R&D) 자금 20억원을 지원받아 산업용 센서 마이크로컨트롤러유닛(MCU) 시장에 진출한다.우노실리콘은 중소벤처기업부의 올해 스케일업 팁스(TIPS) 연구개발 과제에 선정돼 협약을 체결했다고 28일 밝혔다",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "MacDermid Alpha Brings SiC, GaN Packaging Materials to India",
+      "link": "https://www.eetimes.com/macdermid-alpha-brings-sic-gan-packaging-materials-to-india/",
+      "date": "Mon, 28 Dec 2026 16:00:00 +0000",
+      "desc": "MacDermid Alpha’s Bengaluru applications lab and localization plans aim to serve demand from EVs, data centers, and renewable energy. The po",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "The Top 5 Semiconductor Stories of 2026",
+      "link": "https://spectrum.ieee.org/top-semiconductor-news-2026",
+      "date": "Mon, 28 Dec 2026 14:00:02 +0000",
+      "desc": "I saw a lot of presentations on new semiconductor R&D this year . As you might expect, most of them had something to do with AI. As a techno",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "From Silicon Fabs to AI Factories: Moore’s Law and the Economics of Capital Replacement",
+      "link": "https://www.eetimes.com/from-silicon-fabs-to-ai-factories-moores-law-and-the-economics-of-capital-replacement/",
+      "date": "Mon, 28 Dec 2026 09:15:42 +0000",
+      "desc": "Semiconductor manufacturing history offers a framework for understanding hardware replacement cycles, economic depreciation, and capital pro",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "내년 산업 기상도…반도체 '맑음', 자동차·철강 '흐림'",
+      "link": "https://www.etnews.com/20261228000184",
+      "date": "Mon, 28 Dec 2026 12:00:00 +0900",
+      "desc": "새해 국내 산업은 반도체·배터리·조선 등을 중심으로 성장세가 이어질 전망이다. 반면, 자동차·철강·기계 등은 수출 여건 악화로 어려움을 겪을 것으로 예상된다. 대한상공회의소(대한상의)는 11개 주요 업종별 협회와 분석한 '2027년 산업 기상도'에서 ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261227-TI-01호] 2026년 12월 27일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261227-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-27%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 28 Dec 2026 02:22:09 GMT",
+      "desc": "삼성, HBM 공급 다각화…\"내년 시장 점유율 선두\" (2026년 12월 27일, 한국경제, 김인엽 기자) 원문보기: https://www.hankyung.com/article/2026122741071 [핵심 요약] [1] 엔비디아의 HBM 수요 비중",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261227-TT-01호] 2026년 12월 27일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261227-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-27%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Mon, 28 Dec 2026 02:21:51 GMT",
+      "desc": "네패스, 12인치 패키징 추가 증설 검토…고부가 시장 공략 (2026년 12월 27일, 전자신문, 박유민 기자) 원문보기: https://www.etnews.com/20261223000332 [핵심 요약] [1] 새해 12인치 웨이퍼 기반 패키징 생산",
+      "category": "foundry",
+      "domain": "tech"
+    },
     {
       "source": "디일렉",
       "type": "kr",
