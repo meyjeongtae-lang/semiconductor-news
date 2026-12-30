@@ -1,6 +1,136 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-29T04:07:24.037Z",
+  "fetchedAt": "2026-12-30T02:26:00.264Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "큐알티, 고려대와 반도체 신뢰성 인재 양성",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67601",
+      "date": "2026-12-30 10:27:51",
+      "desc": "큐알티가 고려대 세종캠퍼스와 반도체 전문인력을 양성한다. 학생들에게 실제 반도체 시험, 평가 업무를 경험할 수 있는 현장실습 기회를 제공한다.큐알티는 교육부의 '2026년 초광역 성장엔진 인재육성 사업'의 일환으로 고려대 학생 대상 현장실습 프로그램을",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "망고부스트 \"내년 매출 목표 1000억원\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67598",
+      "date": "2026-12-30 10:27:11",
+      "desc": "국민성장펀드의 첫 외국계 투자 대상으로 선정된 망고부스트가 내년 매출 1000억원 이상을 목표로 잡았다. 올해 매출 목표치의 10배다. 인공지능(AI) 반도체 개발에서 서버 판매와 AI 추론 서비스로 사업 영역을 확대하고 자체 데이터센터도 구축한다.망",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "최태원 회장 \"수출 성과, 기술과 인재에 재투자\"",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67583",
+      "date": "2026-12-30 03:18:58",
+      "desc": "최태원 대한상공회의소 회장이 29일 신년사에서 \"우리 경제계는 수출에서 거둔 성과를 기술과 인재에 재투자하겠다\"고 말했다. 인공지능(AI) 시대에 맞춰 기업의 업무 방식을 혁신하고 임직원 역량 강화를 위한 투자를 확대한다는 방침이다.최 회장은 성장세를",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "흔들리는 '엔비디아 천하'…구글, 내년 AI 반도체 생산량 따라잡는다",
+      "link": "https://www.hankyung.com/article/202612300520i",
+      "date": "Wed, 30 Dec 2026 10:52:13 +0900",
+      "desc": "",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261229-TI-01호] 2026년 12월 29일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261229-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-29%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 30 Dec 2026 00:56:41 GMT",
+      "desc": "\"삼성전자·SK하이닉스 HBM 경쟁, 전송 속도 이어 용량이 승부처\" (2026년 12월 29일, 조선비즈, 정두용 기자) 원문보기: https://biz.chosun.com/it-science/ict/2026/12/29/YN5DYEX2RBEJ5F75",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261229-TT-01호] 2026년 12월 29일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261229-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-29%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Wed, 30 Dec 2026 00:55:57 GMT",
+      "desc": "\"AI 반도체 병목 없애\"...DFC 담은 GPU·NPU 통합 칩 'GPNPU' 첫 시연 (2026년 12월 29일, 지디넷코리아, 방은주 기자) 원문보기: https://zdnet.co.kr/view/?no=20261229211049 [핵심 요약] ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "AI Speeds Up Fab Investigations, but Engineers Still Determine the Root Cause",
+      "link": "https://spectrum.ieee.org/spotlight-ai-semiconductor-fab-investigations",
+      "date": "Tue, 29 Dec 2026 23:09:36 +0000",
+      "desc": "This article is brought to you by Spotfire . Root-cause analysis (RCA) of a yield excursion costs more the longer the investigation runs. Fa",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SFA반도체, 834억원 투입해 생산능력 확대",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67565",
+      "date": "2026-12-29 17:05:57",
+      "desc": "SFA반도체가 고객 요구에 따라 일부 제품 생산능력을 기존 7배 수준으로 확대한다. 투자 규모는 지난해 본사 증설 투자액의 약 6.4배에 달한다.29일 SFA반도체는 생산능력 확대를 위한 시설투자를 결정했다고 공시했다. 투자 규모는 약 834억원으로 ",
+      "category": "earnings",
+      "domain": "business"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Post-Quantum Deadlines Are Moving Up. How Fast Can Systems Migrate?",
+      "link": "https://www.eetimes.com/post-quantum-deadlines-are-moving-up-how-fast-can-systems-migrate/",
+      "date": "Tue, 29 Dec 2026 16:00:00 +0000",
+      "desc": "A Wells Fargo test showed how a certificate change can expose dependencies engineers hadn’t counted on. The post Post-Quantum Deadlines Are ",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "AI Demand Pushes Lead Times for Motion Control Components to 12 Months",
+      "link": "https://www.eetimes.com/ai-demand-pushes-lead-times-for-motion-control-components-to-12-months/",
+      "date": "Tue, 29 Dec 2026 09:00:00 +0000",
+      "desc": "Chip tool makers wait on encoders and bearings as AI demand outpaces suppliers. The post AI Demand Pushes Lead Times for Motion Control Comp",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Semiconductor Engineering’s Top Tech Videos",
+      "link": "https://semiengineering.com/top-chip-industry-tech-videos-in-2026/",
+      "date": "Tue, 29 Dec 2026 08:01:00 +0000",
+      "desc": "Industry experts drill down on the shift to chiplets, new approaches to memory and data movement, and AI’s growing role in design, manufactu",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "[2026년 국내 10대뉴스] 반도체 초호황… 삼성전자·SK하이닉스 최대 실적",
+      "link": "https://www.etnews.com/20261228000383",
+      "date": "Tue, 29 Dec 2026 17:00:00 +0900",
+      "desc": "2026년 국내 산업계에서 가장 주목받은 건 반도체 초호황이었다. 글로벌 인공지능(AI) 인프라 투자 경쟁으로 메모리 시장이 전례 없던 슈퍼사이클에 진입했다. 고대역폭메모리(HBM)에 이어 범용 D램과 낸드플래시 가격까지 치솟았다. 옴디아는 올해 세계",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "[뉴스줌인] 김건수 존슨콘트롤즈코리아 대표 “AI 데이터센터, 냉각 효율이 연산 경쟁력 좌우”",
+      "link": "https://www.etnews.com/20261229000281",
+      "date": "Tue, 29 Dec 2026 16:00:00 +0900",
+      "desc": "“전력이 AI 인프라 구축의 핵심 제약으로 부상하면서 경쟁력은 확보한 에너지를 얼마나 생산적으로 활용하느냐에 따라 좌우될 것입니다.” 김건수 존슨콘트롤즈코리아 대표는 인공지능(AI) 데이터센터의 경쟁력을 좌우할 핵심 기술로 고효율 냉각과 통합 열관리를",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
     {
       "source": "ZDNet Korea",
       "type": "kr",
