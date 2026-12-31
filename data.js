@@ -1,6 +1,106 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-30T02:26:00.264Z",
+  "fetchedAt": "2026-12-31T02:09:01.342Z",
   "items": [
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "SK하이닉스, ASML서 9.3조원 규모 DUV 노광장비 도입",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67630",
+      "date": "2026-12-31 09:14:13",
+      "desc": "SK하이닉스가 네덜란드 반도체 노광장비업체 ASML로부터 9조3135억원 규모의 심자외선(DUV) 노광장비를 도입한다. 중장기 메모리 반도체 수요에 대응하기 위해 향후 2년간 장비를 순차적으로 반입한다.SK하이닉스는 ASML 네덜란드 법인으로부터 65",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "문체부 예산 9조원 시대…AI가 K콘텐츠 성장 공식 바꾼다",
+      "link": "https://zdnet.co.kr/view/?no=20261211164020",
+      "date": "Thu, 31 Dec 2026 09:40:29 +0900",
+      "desc": "[지디넷코리아]2026년 한국 ICT 산업은 AI가 실험실을 벗어나 산업 현장과 일상을 재편한 대전환의 원년이었다. AI 반도체와 클라우드, 피지컬 AI(로봇)가 미래 성장축으로 급부상한 가운데, 플랫폼·소프트웨어·모빌리티·유통·금융 등 전 영역은 스",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261231-TI-01호] 2026년 12월 31일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261231-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-31%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 31 Dec 2026 00:28:21 GMT",
+      "desc": "AI 구독료 100만원 내면 75만원은 인프라로…지역에 남는 건 '고용 수십명' (2026년 12월 31일, 머니투데이, 이정현 기자) 원문보기: https://www.mt.co.kr/tech/2026/12/31/2026122110414288822 [",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261230-TT-01호] 2026년 12월 30일 반도체 기술 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261230-tt-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-30%EC%9D%BC-%EB%B0%98%EB%8F%84%EC%B2%B4-%EA%B8%B0%EC%88%A0-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 31 Dec 2026 00:27:39 GMT",
+      "desc": "동그란 웨이퍼 대신 네모난 판…삼성·TSMC가 ‘패널’에 꽂힌 이유 (2026년 12월 30일, 헤럴드경제, 신혜원 기자) 원문보기: https://biz.heraldcorp.com/article/10984468?ref=naver [핵심 요약] [1]",
+      "category": "foundry",
+      "domain": "tech"
+    },
+    {
+      "source": "SPTA TIMES",
+      "type": "digest",
+      "title": "[제20261230-TI-01호] 2026년 12월 30일 글로벌 반도체 산업 관련 주요 뉴스 요약",
+      "link": "https://www.sptatimeskorea.com/post/%EC%A0%9C20261230-ti-01%ED%98%B8-2026%EB%85%84-12%EC%9B%94-30%EC%9D%BC-%EA%B8%80%EB%A1%9C%EB%B2%8C-%EB%B0%98%EB%8F%84%EC%B2%B4-%EC%82%B0%EC%97%85-%EA%B4%80%EB%A0%A8-%EC%A3%BC%EC%9A%94-%EB%89%B4%EC%8A%A4-%EC%9A%94%EC%95%BD",
+      "date": "Thu, 31 Dec 2026 00:26:54 GMT",
+      "desc": "SK하이닉스, ASML서 9.3조 DUV 장비 산다 (2026년 12월 30일, 한국경제, 강해령 기자) 원문보기: https://www.hankyung.com/article/2026123021061 [핵심 요약] [1] 에스케이하이닉스 에스엠엘 디유",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "테슬라 이어 샤오펑·니오도 완성차 자율주행 반도체 내재화 속도↑",
+      "link": "https://zdnet.co.kr/view/?no=20261230104059",
+      "date": "Thu, 31 Dec 2026 08:30:01 +0900",
+      "desc": "[지디넷코리아]글로벌 완성차 업체들이 자율주행 인공지능(AI) 반도체 내재화에 속도를 내고 있다. 미국 테슬라에 이어 중국 샤오펑과 니오도 자체 개발한 반도체를 양산차에 적용 중이다. 엔비디아 등 외부 업체에 대한 의존도를 낮추고 생산 원가 절감과 자",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Can GlobalFoundries Take European-Developed FDX to North America?",
+      "link": "https://www.eetimes.com/can-globalfoundries-take-european-developed-fdx-to-north-america/",
+      "date": "Wed, 30 Dec 2026 18:00:00 +0000",
+      "desc": "FDX Fusion could find its first North American markets outside physical AI, while raising new questions about European value capture. The po",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "삼성전자, GaN 생산장비 DB하이텍에 매각 검토",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67600",
+      "date": "2026-12-30 16:55:39",
+      "desc": "삼성전자가 차세대 성장동력으로 육성해 온 질화갈륨(GaN) 전력반도체 파운드리 사업 철수 수순을 밟고 있다. 시장 진출을 공식화한 지 3년여 만이다. 아직 양산 가동하지 못한 GaN 전력반도체 생산라인의 제조장비는 DB하이텍에 일괄 매각하는 방안을 검",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "11 Engineering Milestones to Expect in 2027",
+      "link": "https://spectrum.ieee.org/engineering-milestones-in-2027",
+      "date": "Wed, 30 Dec 2026 15:00:03 +0000",
+      "desc": "Sunlike Fusion Reactors Practical fusion reactors have been an elusive goal for decades. But in 2027, two test facilities may finally demons",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Barcelona Researchers Press for Sovereign RISC-V Supercomputers",
+      "link": "https://www.eetimes.com/barcelona-researchers-press-for-sovereign-risc-v-supercomputers/",
+      "date": "Wed, 30 Dec 2026 11:03:30 +0000",
+      "desc": "BSC researchers push for sovereign European RISC-V supercomputers, unveiling the Sargantana 4.0 processor and a silicon development pipeline",
+      "category": "etc",
+      "domain": "etc"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -20,6 +120,26 @@ window.NEWS_DATA = {
       "desc": "국민성장펀드의 첫 외국계 투자 대상으로 선정된 망고부스트가 내년 매출 1000억원 이상을 목표로 잡았다. 올해 매출 목표치의 10배다. 인공지능(AI) 반도체 개발에서 서버 판매와 AI 추론 서비스로 사업 영역을 확대하고 자체 데이터센터도 구축한다.망",
       "category": "ai-compute",
       "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "What This Year’s Special Reports Say About Where Chips Are Headed",
+      "link": "https://semiengineering.com/what-2026s-special-reports-say-about-where-chips-are-headed/",
+      "date": "Wed, 30 Dec 2026 08:01:20 +0000",
+      "desc": "Breakthroughs, bottlenecks, and open questions chip engineers will carry into 2027. The post What This Year&#8217;s Special Reports Say Abou",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "전자신문",
+      "type": "kr",
+      "title": "한국엡손, 엔지니어링 가치 조명",
+      "link": "https://www.etnews.com/20261230000227",
+      "date": "Wed, 30 Dec 2026 16:00:00 +0900",
+      "desc": "AI를 비롯한 첨단기술이 산업 전반의 변화를 이끌면서 제조와 업무 환경은 물론 반도체와 데이터센터 등 관련 산업에도 새로운 성장 기회가 열리고 있다. AI 기반 자동화와 데이터 활용이 활발해지는 가운데 딥페이크와 허위정보, 개인정보 침해 등 기술 오남",
+      "category": "legal",
+      "domain": "business"
     },
     {
       "source": "디일렉",
