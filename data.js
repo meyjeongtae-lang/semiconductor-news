@@ -1,6 +1,66 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2026-12-31T02:09:01.342Z",
+  "fetchedAt": "2027-01-01T02:27:03.597Z",
   "items": [
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "[속보] 12월 반도체 수출 745억달러…월간 첫 700달러 돌파",
+      "link": "https://www.hankyung.com/article/2027010147367",
+      "date": "Fri, 01 Jan 2027 09:06:41 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "[속보] 작년 반도체 수출 5342억달러로 208%↑…역대 최대",
+      "link": "https://www.hankyung.com/article/2027010147347",
+      "date": "Fri, 01 Jan 2027 09:05:59 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "'피지컬 AI'로 옮겨붙은 칩 전쟁…온디바이스·로보틱스 반도체 각축전",
+      "link": "https://zdnet.co.kr/view/?no=20261231190353",
+      "date": "Fri, 01 Jan 2027 08:00:03 +0900",
+      "desc": "[지디넷코리아]인공지능(AI) 활용범위가 클라우드 학습·추론에서 물리적 기기로 넓어지면서 반도체 업계 시선이 '피지컬 AI'로 향하고 있다. 휴머노이드 로봇과 스마트 가전, 자율주행차 등 완제품 경쟁 이면에서 실시간 연산과 전력 효율을 책임지는 칩 확",
+      "category": "robotics",
+      "domain": "tech"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "2026 in Review: 10 Major Semiconductor and Electronics Acquisitions",
+      "link": "https://www.eetimes.com/2026-in-review-10-major-semiconductor-and-electronics-acquisitions/",
+      "date": "Thu, 31 Dec 2026 20:00:00 +0000",
+      "desc": "See 2026’s top chip acquisitions as AI infrastructure, photonics, edge AI, and software reshaped semiconductor strategy. The post 2026 in Re",
+      "category": "deals",
+      "domain": "business"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "2026 in Review: Readers’ Top 10 Articles",
+      "link": "https://www.eetimes.com/2026-in-review-readers-top-10-articles/",
+      "date": "Thu, 31 Dec 2026 15:39:42 +0000",
+      "desc": "Explore 2026’s top 10 reader picks, from RISC-V CPUs and AI chips to ROCm, EV motors, chip cooling, and laser ignition. The post 2026 in Rev",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "EE Times",
+      "type": "intl",
+      "title": "Teradyne Expands in Bengaluru, Targets India’s Chip Testing and Robotics Growth",
+      "link": "https://www.eetimes.com/teradyne-expands-in-bengaluru-targets-india-chip-testing-and-robotics-growth/",
+      "date": "Thu, 31 Dec 2026 09:30:00 +0000",
+      "desc": "Teradyne expands Bengaluru test and robotics hubs to tap India’s OSAT, power chip, and advanced packaging growth. The post Teradyne Expands ",
+      "category": "robotics",
+      "domain": "tech"
+    },
     {
       "source": "디일렉",
       "type": "kr",
@@ -9,6 +69,46 @@ window.NEWS_DATA = {
       "date": "2026-12-31 09:14:13",
       "desc": "SK하이닉스가 네덜란드 반도체 노광장비업체 ASML로부터 9조3135억원 규모의 심자외선(DUV) 노광장비를 도입한다. 중장기 메모리 반도체 수요에 대응하기 위해 향후 2년간 장비를 순차적으로 반입한다.SK하이닉스는 ASML 네덜란드 법인으로부터 65",
       "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "정부, 산학연에 첨단 GPU 3072장 활용 지원한다",
+      "link": "https://zdnet.co.kr/view/?no=20261231175124",
+      "date": "Thu, 31 Dec 2026 17:51:24 +0900",
+      "desc": "[지디넷코리아]과학기술정보통신부는 인공지능(AI) 연구개발을 지원하기 위해 새해 1월31일까지 첨단 GPU 3072장 규모의 산학연 과제를 공모한다고 밝혔다.정부는 새해 산학연에 첨단 GPU 1만장을 배분할 계획이다. 우선 1000장을 공급하고 정부 ",
+      "category": "ai-compute",
+      "domain": "tech"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "\"중국 반도체, 해외장비 의존 여전\"...美 새 규제 임박",
+      "link": "https://zdnet.co.kr/view/?no=20261231164533",
+      "date": "Thu, 31 Dec 2026 17:22:59 +0900",
+      "desc": "[지디넷코리아]중국 반도체 업체가 여전히 해외 장비와 기술에 크게 의존하고 있다고 로이터가 31일(현지시간) 보도했다. 로이터는 그간 보도되지 않은 중국 관련 문서 50여 건을 검토한 결과, 일본 업체에 대한 장비 발주와 기존 취득원가를 크게 웃도는 ",
+      "category": "equipment",
+      "domain": "tech"
+    },
+    {
+      "source": "Semiconductor Engineering",
+      "type": "intl",
+      "title": "Chip Industry Two Weeks In Review",
+      "link": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+      "date": "Thu, 31 Dec 2026 08:01:40 +0000",
+      "desc": "Google challenges Nvidia; Intel eyes China’s AI chip market; sweeping U.S. export controls unsettle global supply chains; SK hynix ramps HBM",
+      "category": "policy",
+      "domain": "business"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "오라클, 오픈AI 자체 칩 구매에 157억 달러 조달 추진…엔비디아 의존도 낮추나",
+      "link": "https://zdnet.co.kr/view/?no=20261231161758",
+      "date": "Thu, 31 Dec 2026 16:18:06 +0900",
+      "desc": "[지디넷코리아]오라클이 오픈AI의 자체 인공지능(AI) 반도체 구매를 위해 브로드컴으로부터 최대 157억 달러를 조달한다. 오픈AI가 초기 투자 부담을 줄이면서 자체 설계한 반도체를 대규모로 활용할 기반을 마련해 엔비디아 그래픽처리장치(GPU) 의존도",
+      "category": "ai-compute",
       "domain": "tech"
     },
     {
