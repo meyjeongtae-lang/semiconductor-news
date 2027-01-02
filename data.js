@@ -1,6 +1,66 @@
 window.NEWS_DATA = {
-  "fetchedAt": "2027-01-01T02:27:03.597Z",
+  "fetchedAt": "2027-01-02T02:25:22.936Z",
   "items": [
+    {
+      "source": "한국경제",
+      "type": "kr",
+      "title": "반도체 ETF 20% 손실…3000만원으로 물타기할까, 빚 갚을까",
+      "link": "https://www.hankyung.com/article/202612313141i",
+      "date": "Sat, 02 Jan 2027 10:00:01 +0900",
+      "desc": "",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "곽노정 SK하이닉스 사장 \"AI 속도보다 우리 변화가 더 빨라야\"",
+      "link": "https://zdnet.co.kr/view/?no=20270102084305",
+      "date": "Sat, 02 Jan 2027 09:27:20 +0900",
+      "desc": "[지디넷코리아]AI가 메모리 반도체 산업 구조를 크게 뒤흔드는 가운데, 곽노정 SK하이닉스 사장이 구성원들에게 발빠른 실행력을 주문했다.1일 SK하이닉스는 공식 뉴스룸을 통해 이 같은 내용을 담은 곽 사장의 신년사를 게재했다.곽 사장은 \"AI 산업 발",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "PC D램 가격 상승세 멈춰...범용 낸드 가격은 두 달 연속 하락",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67648",
+      "date": "2027-01-01 15:44:19",
+      "desc": "8개월 연속 이어진 PC용 D램 가격 상승세가 멈췄다는 시장조사 결과가 나왔다. 메모리카드와 USB 저장장치용 낸드플래시 가격은 두 달 연속 하락했다. 서버용 D램은 올해 1분기에도 가격 상승세를 이어가겠지만 그 폭은 줄어들 것으로 전망됐다.1일 시장",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "디일렉",
+      "type": "kr",
+      "title": "최태원 SK 회장, 메모리 경쟁력 기반 AI 사업 확장 주문",
+      "link": "https://www.thelec.kr/news/articleView.html?idxno=67651",
+      "date": "2027-01-01 15:39:13",
+      "desc": "최태원 SK그룹 회장이 신년사에서 메모리 반도체 경쟁력을 기반으로 인공지능(AI) 사업 영역을 넓힐 것을 주문하며 '상득익창(相得益彰)'의 지혜를 강조했다. 상득익창은 서로 어우러져 각자의 가치가 더욱 빛난다는 뜻의 사자성어다. 최 회장은 1일 SK그",
+      "category": "memory",
+      "domain": "tech"
+    },
+    {
+      "source": "IEEE Spectrum",
+      "type": "intl",
+      "title": "The Trillion-Dollar Dead Heat in R&D Spending",
+      "link": "https://spectrum.ieee.org/rd-spending",
+      "date": "Fri, 01 Jan 2027 14:00:02 +0000",
+      "desc": "The two largest economies in the world are those of the United States and China, whose economy overtook Japan’s around 2010. Not surprisingl",
+      "category": "etc",
+      "domain": "etc"
+    },
+    {
+      "source": "ZDNet Korea",
+      "type": "kr",
+      "title": "박정원 \"AI 시대, 두산에 기회\"…반도체·전자소재 역대 최대 투자",
+      "link": "https://zdnet.co.kr/view/?no=20270101124127",
+      "date": "Fri, 01 Jan 2027 12:41:27 +0900",
+      "desc": "[지디넷코리아]박정원 두산그룹 회장이 인공지능(AI) 산업 확산을 새로운 성장 기회로 보고 반도체와 전자소재 분야에 역대 최대 규모 투자를 예고했다.박 회장은 1일 신년사에서 \"AI 산업에 대한 전망이 엇갈리는 가운데서도 주도권 확보를 위한 투자는 지",
+      "category": "earnings",
+      "domain": "business"
+    },
     {
       "source": "한국경제",
       "type": "kr",
